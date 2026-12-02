@@ -1,0 +1,515 @@
+{
+  "meta": {
+    "schemaVersion": 1,
+    "season": "Current",
+    "snapshotDate": "2026-12-02",
+    "kind": "derived-ranking-history",
+    "sourceName": "Pokémon Champions Battle Data"
+  },
+  "defaultWeights": {
+    "singles": 20,
+    "doubles": 80
+  },
+  "ranking": [
+    {
+      "id": "rillaboom",
+      "combinedRank": 1,
+      "linearScore": 2
+    },
+    {
+      "id": "heatran",
+      "combinedRank": 2,
+      "linearScore": 2.2
+    },
+    {
+      "id": "garchomp",
+      "combinedRank": 3,
+      "linearScore": 7.4
+    },
+    {
+      "id": "basculegion",
+      "combinedRank": 4,
+      "linearScore": 8.6
+    },
+    {
+      "id": "primarina",
+      "combinedRank": 5,
+      "linearScore": 10.8
+    },
+    {
+      "id": "charizard",
+      "combinedRank": 6,
+      "linearScore": 11.2
+    },
+    {
+      "id": "regieleki",
+      "combinedRank": 7,
+      "linearScore": 11.2
+    },
+    {
+      "id": "dondozo",
+      "combinedRank": 8,
+      "linearScore": 14.2
+    },
+    {
+      "id": "raichu",
+      "combinedRank": 9,
+      "linearScore": 14.2
+    },
+    {
+      "id": "sneasler",
+      "combinedRank": 10,
+      "linearScore": 14.8
+    },
+    {
+      "id": "salamence",
+      "combinedRank": 11,
+      "linearScore": 16.6
+    },
+    {
+      "id": "regidrago",
+      "combinedRank": 12,
+      "linearScore": 18.4
+    },
+    {
+      "id": "gholdengo",
+      "combinedRank": 13,
+      "linearScore": 20.2
+    },
+    {
+      "id": "kingambit",
+      "combinedRank": 14,
+      "linearScore": 21.2
+    },
+    {
+      "id": "floetteeternal",
+      "combinedRank": 15,
+      "linearScore": 22.6
+    },
+    {
+      "id": "whimsicott",
+      "combinedRank": 16,
+      "linearScore": 23
+    },
+    {
+      "id": "latias",
+      "combinedRank": 17,
+      "linearScore": 25
+    },
+    {
+      "id": "tatsugiri",
+      "combinedRank": 18,
+      "linearScore": 26.6
+    },
+    {
+      "id": "golisopod",
+      "combinedRank": 19,
+      "linearScore": 27.2
+    },
+    {
+      "id": "staraptor",
+      "combinedRank": 20,
+      "linearScore": 27.8
+    },
+    {
+      "id": "metagross",
+      "combinedRank": 21,
+      "linearScore": 28
+    },
+    {
+      "id": "gengar",
+      "combinedRank": 22,
+      "linearScore": 28.8
+    },
+    {
+      "id": "latios",
+      "combinedRank": 23,
+      "linearScore": 29.8
+    },
+    {
+      "id": "incineroar",
+      "combinedRank": 24,
+      "linearScore": 30.2
+    },
+    {
+      "id": "glimmora",
+      "combinedRank": 25,
+      "linearScore": 31.8
+    },
+    {
+      "id": "tyranitar",
+      "combinedRank": 26,
+      "linearScore": 32.2
+    },
+    {
+      "id": "archaludon",
+      "combinedRank": 27,
+      "linearScore": 32.2
+    },
+    {
+      "id": "froslass",
+      "combinedRank": 28,
+      "linearScore": 32.6
+    },
+    {
+      "id": "terrakion",
+      "combinedRank": 29,
+      "linearScore": 32.8
+    },
+    {
+      "id": "dragonite",
+      "combinedRank": 30,
+      "linearScore": 35.2
+    },
+    {
+      "id": "sylveon",
+      "combinedRank": 31,
+      "linearScore": 35.6
+    },
+    {
+      "id": "gardevoir",
+      "combinedRank": 32,
+      "linearScore": 38.6
+    },
+    {
+      "id": "indeedee",
+      "combinedRank": 33,
+      "linearScore": 39.6
+    },
+    {
+      "id": "milotic",
+      "combinedRank": 34,
+      "linearScore": 39.8
+    },
+    {
+      "id": "zangoose",
+      "combinedRank": 35,
+      "linearScore": 40.8
+    },
+    {
+      "id": "maushold",
+      "combinedRank": 36,
+      "linearScore": 43
+    },
+    {
+      "id": "armarouge",
+      "combinedRank": 37,
+      "linearScore": 43.6
+    },
+    {
+      "id": "indeedeef",
+      "combinedRank": 38,
+      "linearScore": 44.4
+    },
+    {
+      "id": "excadrill",
+      "combinedRank": 39,
+      "linearScore": 44.8
+    },
+    {
+      "id": "meganium",
+      "combinedRank": 40,
+      "linearScore": 44.8
+    },
+    {
+      "id": "sinistcha",
+      "combinedRank": 41,
+      "linearScore": 45
+    },
+    {
+      "id": "pelipper",
+      "combinedRank": 42,
+      "linearScore": 45
+    },
+    {
+      "id": "dragapult",
+      "combinedRank": 43,
+      "linearScore": 47.6
+    },
+    {
+      "id": "meowscarada",
+      "combinedRank": 44,
+      "linearScore": 47.6
+    },
+    {
+      "id": "tatsugiridroopy",
+      "combinedRank": 45,
+      "linearScore": 47.8
+    },
+    {
+      "id": "ninetalesalola",
+      "combinedRank": 46,
+      "linearScore": 48.2
+    },
+    {
+      "id": "rotomheat",
+      "combinedRank": 47,
+      "linearScore": 48.6
+    },
+    {
+      "id": "grimmsnarl",
+      "combinedRank": 48,
+      "linearScore": 50.4
+    },
+    {
+      "id": "greninjabond",
+      "combinedRank": 49,
+      "linearScore": 50.8
+    },
+    {
+      "id": "venusaur",
+      "combinedRank": 50,
+      "linearScore": 51.4
+    },
+    {
+      "id": "talonflame",
+      "combinedRank": 51,
+      "linearScore": 53.8
+    },
+    {
+      "id": "volcarona",
+      "combinedRank": 52,
+      "linearScore": 54.6
+    },
+    {
+      "id": "annihilape",
+      "combinedRank": 53,
+      "linearScore": 56.8
+    },
+    {
+      "id": "farigiraf",
+      "combinedRank": 54,
+      "linearScore": 57.4
+    },
+    {
+      "id": "swampert",
+      "combinedRank": 55,
+      "linearScore": 58.4
+    },
+    {
+      "id": "registeel",
+      "combinedRank": 56,
+      "linearScore": 61.6
+    },
+    {
+      "id": "lucario",
+      "combinedRank": 57,
+      "linearScore": 62.8
+    },
+    {
+      "id": "mawile",
+      "combinedRank": 58,
+      "linearScore": 63
+    },
+    {
+      "id": "flamigo",
+      "combinedRank": 59,
+      "linearScore": 63.2
+    },
+    {
+      "id": "greninja",
+      "combinedRank": 60,
+      "linearScore": 63.4
+    },
+    {
+      "id": "blaziken",
+      "combinedRank": 61,
+      "linearScore": 63.8
+    },
+    {
+      "id": "tatsugiristretchy",
+      "combinedRank": 62,
+      "linearScore": 64.2
+    },
+    {
+      "id": "mamoswine",
+      "combinedRank": 63,
+      "linearScore": 65.8
+    },
+    {
+      "id": "gallade",
+      "combinedRank": 64,
+      "linearScore": 66.2
+    },
+    {
+      "id": "regice",
+      "combinedRank": 65,
+      "linearScore": 68.2
+    },
+    {
+      "id": "clefable",
+      "combinedRank": 66,
+      "linearScore": 68.2
+    },
+    {
+      "id": "camerupt",
+      "combinedRank": 67,
+      "linearScore": 69
+    },
+    {
+      "id": "regigigas",
+      "combinedRank": 68,
+      "linearScore": 70.2
+    },
+    {
+      "id": "toxapex",
+      "combinedRank": 69,
+      "linearScore": 70.4
+    },
+    {
+      "id": "torkoal",
+      "combinedRank": 70,
+      "linearScore": 71.2
+    },
+    {
+      "id": "corviknight",
+      "combinedRank": 71,
+      "linearScore": 71.4
+    },
+    {
+      "id": "starmie",
+      "combinedRank": 72,
+      "linearScore": 72.4
+    },
+    {
+      "id": "hatterene",
+      "combinedRank": 73,
+      "linearScore": 73.2
+    },
+    {
+      "id": "absol",
+      "combinedRank": 74,
+      "linearScore": 74.2
+    },
+    {
+      "id": "sableye",
+      "combinedRank": 75,
+      "linearScore": 74.4
+    },
+    {
+      "id": "politoed",
+      "combinedRank": 76,
+      "linearScore": 76.2
+    },
+    {
+      "id": "slowkinggalar",
+      "combinedRank": 77,
+      "linearScore": 76.4
+    },
+    {
+      "id": "tsareena",
+      "combinedRank": 78,
+      "linearScore": 76.6
+    },
+    {
+      "id": "pawmot",
+      "combinedRank": 79,
+      "linearScore": 76.8
+    },
+    {
+      "id": "basculegionf",
+      "combinedRank": 80,
+      "linearScore": 77.2
+    },
+    {
+      "id": "scizor",
+      "combinedRank": 81,
+      "linearScore": 78
+    },
+    {
+      "id": "delphox",
+      "combinedRank": 82,
+      "linearScore": 79.8
+    },
+    {
+      "id": "rotomwash",
+      "combinedRank": 83,
+      "linearScore": 81
+    },
+    {
+      "id": "aggron",
+      "combinedRank": 84,
+      "linearScore": 81.8
+    },
+    {
+      "id": "arcaninehisui",
+      "combinedRank": 85,
+      "linearScore": 83.8
+    },
+    {
+      "id": "porygonz",
+      "combinedRank": 86,
+      "linearScore": 83.8
+    },
+    {
+      "id": "taurospaldeaaqua",
+      "combinedRank": 87,
+      "linearScore": 84.2
+    },
+    {
+      "id": "grafaiai",
+      "combinedRank": 88,
+      "linearScore": 84.2
+    },
+    {
+      "id": "kleavor",
+      "combinedRank": 89,
+      "linearScore": 85.2
+    },
+    {
+      "id": "mausholdfour",
+      "combinedRank": 90,
+      "linearScore": 86.8
+    },
+    {
+      "id": "banette",
+      "combinedRank": 91,
+      "linearScore": 86.8
+    },
+    {
+      "id": "gliscor",
+      "combinedRank": 92,
+      "linearScore": 87
+    },
+    {
+      "id": "bellibolt",
+      "combinedRank": 93,
+      "linearScore": 90.4
+    },
+    {
+      "id": "regirock",
+      "combinedRank": 94,
+      "linearScore": 90.8
+    },
+    {
+      "id": "cobalion",
+      "combinedRank": 95,
+      "linearScore": 91.4
+    },
+    {
+      "id": "vileplume",
+      "combinedRank": 96,
+      "linearScore": 93.6
+    },
+    {
+      "id": "hippowdon",
+      "combinedRank": 97,
+      "linearScore": 93.6
+    },
+    {
+      "id": "gyarados",
+      "combinedRank": 98,
+      "linearScore": 94.2
+    },
+    {
+      "id": "conkeldurr",
+      "combinedRank": 99,
+      "linearScore": 95
+    },
+    {
+      "id": "hydreigon",
+      "combinedRank": 100,
+      "linearScore": 96
+    }
+  ]
+}
