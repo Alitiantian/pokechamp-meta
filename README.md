@@ -12,7 +12,7 @@ https://pokechamp-meta.vercel.app
 
 ## 数据结构
 
-- `data/current.json`：网站使用的最新缓存。
+- `data/current.json`：最新缓存。混合权重继续使用 `pokemon`，100% 单打或双打改用 `pureRankings`，按上游对应榜单显示并列与原始顺序。
 - `data/history/YYYY-MM-DD.json`：仅保存默认 20/80 的衍生历史排名，不镜像上游完整原始数据库。
 - `data/name-map.zh-CN.json`：中文名映射；没有映射时自动回退英文名。
 
@@ -41,9 +41,10 @@ http://localhost:4173
 ```bash
 npm run refresh:data
 npm run validate
+node scripts/test-pure-rankings.mjs
 ```
 
-刷新脚本首先读取上游 API index；如果当前 index 结构无法解析排名，会退回读取上游的 Pokémon usage index 页面。若完整排名少于 100 条，脚本直接失败并保留旧快照。
+刷新脚本保留原有综合榜算法，另读取上游 Rankings API 来构建两个纯榜。纯榜不完整时，中止刷新并保留旧快照。
 
 ## 自动维护
 

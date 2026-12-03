@@ -70,11 +70,31 @@ function daysOld(dateString) {
   return Math.max(0, Math.floor((Date.now() - t) / 86400000));
 }
 
+function pureFormat() {
+  if (state.singleWeight === 100) return 'singles';
+  if (state.singleWeight === 0) return 'doubles';
+  return null;
+}
+
 function currentRows() {
   const sw = state.singleWeight / 100;
   const dw = 1 - sw;
   const cfg = modeConfig[state.mode];
   const q = state.query.trim().toLowerCase();
+
+  const format = pureFormat();
+  const matches = (p) => !q || p.nameZh.toLowerCase().includes(q) || p.nameEn.toLowerCase().includes(q);
+  if (format) {
+    const rankings = state.data.pureRankings;
+    if (!rankings) return [];
+    const otherRanks = new Map(rankings[format === 'singles' ? 'doubles' : 'singles'].map((p) => [p.id, p.position]));
+    return rankings[format].filter(matches).slice(0, state.limit).map((p) => ({
+      ...p,
+      combinedRank: p.position,
+      singlesRank: format === 'singles' ? p.position : otherRanks.get(p.id),
+      doublesRank: format === 'doubles' ? p.position : otherRanks.get(p.id),
+    }));
+  }
 
   return state.data.pokemon
     .map((p) => ({ ...p, score: scoreFor(p, state.mode, sw, dw) }))
@@ -83,7 +103,7 @@ function currentRows() {
       return primary || a.doublesRank - b.doublesRank || a.singlesRank - b.singlesRank;
     })
     .map((p, index) => ({ ...p, combinedRank: index + 1 }))
-    .filter((p) => !q || p.nameZh.toLowerCase().includes(q) || p.nameEn.toLowerCase().includes(q))
+    .filter(matches)
     .slice(0, state.limit);
 }
 
@@ -101,7 +121,15 @@ function render() {
   const meta = state.data.meta;
   const rows = currentRows();
   const cfg = modeConfig[state.mode];
-  const staleDays = daysOld(meta.snapshotDate);
+  const format = pureFormat();
+  const pure = state.data.pureRankings;
+  const formatLabel = format === 'singles' ? '单打' : '双打';
+  const boardTitle = format ? `${formatLabel}原始榜` : `${cfg.label}排行榜`;
+  const boardNote = format ? '按上游顺序显示，保留并列名次；另一赛制未上榜时显示为 —。'
+    : `${cfg.higherIsBetter ? '指数越高排名越高' : '分数越低排名越高'} · 同分优先比较双打名次`;
+  const rankingLabel = [pure?.regulation, pure?.season].filter(Boolean).join(' · ') || meta.season;
+  const dateShown = (format && pure?.generatedAt?.slice(0, 10)) || meta.snapshotDate;
+  const staleDays = daysOld(dateShown);
   const staleText = staleDays === null ? '未知' : staleDays === 0 ? '今天' : `${staleDays} 天前`;
   const freshnessClass = staleDays !== null && staleDays > 3 ? 'warning' : 'ok';
   const doubleWeight = 100 - state.singleWeight;
@@ -116,8 +144,8 @@ function render() {
         </div>
       </div>
       <div class="header-meta">
-        <span class="season-chip">${escapeHtml(meta.season)}</span>
-        <div><span>数据快照</span><strong>${escapeHtml(meta.snapshotDate)}</strong></div>
+        <span class="season-chip">${escapeHtml(rankingLabel)}</span>
+        <div><span>数据快照</span><strong>${escapeHtml(dateShown)}</strong></div>
       </div>
     </header>
 
@@ -165,17 +193,17 @@ function render() {
 
       <main class="main-panel">
         <section class="summary-grid">
-          <article><span>当前算法</span><strong>${cfg.label}</strong><small>${state.singleWeight}% / ${doubleWeight}%</small></article>
-          <article><span>数据规模</span><strong>${state.data.pokemon.length}</strong><small>当前快照记录</small></article>
-          <article><span>数据新鲜度</span><strong class="freshness ${freshnessClass}">${staleText}</strong><small>${escapeHtml(meta.snapshotDate)}</small></article>
+          <article><span>当前算法</span><strong>${format ? '上游原始排名' : cfg.label}</strong><small>${state.singleWeight}% / ${doubleWeight}%</small></article>
+          <article><span>数据规模</span><strong>${format ? (pure?.[format]?.length ?? 0) : state.data.pokemon.length}</strong><small>当前快照记录</small></article>
+          <article><span>数据新鲜度</span><strong class="freshness ${freshnessClass}">${staleText}</strong><small>${escapeHtml(dateShown)}</small></article>
           <article><span>默认侧重</span><strong>${doubleWeight >= state.singleWeight ? '双打' : '单打'}</strong><small>拖动权重即时重排</small></article>
         </section>
 
         <section class="ranking-card">
           <div class="ranking-head">
             <div>
-              <h2>${cfg.label}排行榜</h2>
-              <p>${cfg.higherIsBetter ? '指数越高排名越高' : '分数越低排名越高'} · 同分优先比较双打名次</p>
+              <h2>${boardTitle}</h2>
+              <p>${boardNote}</p>
             </div>
             <span class="top-chip">Top ${state.limit}</span>
           </div>
@@ -188,7 +216,7 @@ function render() {
                   <th>宝可梦</th>
                   <th>单打</th>
                   <th>双打</th>
-                  <th>${cfg.scoreLabel}</th>
+                  ${format ? '' : `<th>${cfg.scoreLabel}</th>`}
                 </tr>
               </thead>
               <tbody>
@@ -198,11 +226,11 @@ function render() {
                     <td>
                       <div class="pokemon-name"><strong>${escapeHtml(row.nameZh)}</strong><span>${escapeHtml(row.nameEn)}</span></div>
                     </td>
-                    <td>${row.singlesRank}</td>
-                    <td>${row.doublesRank}</td>
-                    <td class="score-cell">${scoreText(row)}</td>
+                    <td>${row.singlesRank ?? '—'}</td>
+                    <td>${row.doublesRank ?? '—'}</td>
+                    ${format ? '' : `<td class="score-cell">${scoreText(row)}</td>`}
                   </tr>
-                `).join('') || `<tr><td colspan="5" class="empty-state">没有匹配的宝可梦</td></tr>`}
+                `).join('') || `<tr><td colspan="${format ? 4 : 5}" class="empty-state">${format && !pure ? "上游纯榜暂未更新" : "没有匹配的宝可梦"}</td></tr>`}
               </tbody>
             </table>
           </div>
@@ -212,7 +240,7 @@ function render() {
 
     <footer class="site-footer">
       <div>Battle data provided by <a href="${escapeHtml(meta.source.url)}" target="_blank" rel="noreferrer">Pokémon Champions Battle Data</a>.</div>
-      <div>非官方社区项目 · 当前为 ${escapeHtml(meta.season)} 快照 · <a href="${escapeHtml(meta.source.apiGuide)}" target="_blank" rel="noreferrer">API 说明</a></div>
+      <div>非官方社区项目 · 当前为 ${escapeHtml(rankingLabel)} 快照 · <a href="${escapeHtml(meta.source.apiGuide)}" target="_blank" rel="noreferrer">API 说明</a></div>
     </footer>
   `;
 

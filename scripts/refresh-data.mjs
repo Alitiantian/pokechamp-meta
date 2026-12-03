@@ -1,5 +1,6 @@
 import fs from 'node:fs/promises';
 import path from 'node:path';
+import { buildPureRankings, localizedForm, rankingPath } from './pure-rankings.mjs';
 import { fileURLToPath } from 'node:url';
 
 const here = path.dirname(fileURLToPath(import.meta.url));
@@ -210,7 +211,7 @@ async function loadCanonicalSpeciesTranslations() {
 }
 
 function resolveChineseName(row, canonicalSpecies) {
-  const auditedForm = specialFormOverrides.get(row.id);
+  const auditedForm = localizedForm(row.id) ?? specialFormOverrides.get(row.id);
   if (auditedForm) return auditedForm;
 
   const exact = canonicalSpecies.get(normalizeId(row.nameEn));
@@ -222,7 +223,10 @@ function resolveChineseName(row, canonicalSpecies) {
   return row.nameEn;
 }
 
-const html = await fetchText(POKEMON_PAGE);
+const [html, apiText] = await Promise.all([
+  fetchText(POKEMON_PAGE),
+  fetchText(`${BASE}${rankingPath}`),
+]);
 const parsed = parsePokemonIndex(html);
 
 const seen = new Set();
@@ -271,6 +275,7 @@ const current = {
     note: 'Ranks come from the upstream Pokémon index table. Simplified Chinese species names come from PokeAPI zh-hans data; special forms use audited local overrides rather than automatic label composition.',
   },
   pokemon,
+  pureRankings: buildPureRankings(JSON.parse(apiText), (row) => resolveChineseName(row, canonicalSpecies)),
 };
 
 await fs.writeFile(path.join(root, 'data', 'current.json'), `${JSON.stringify(current, null, 2)}\n`);

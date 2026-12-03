@@ -53,6 +53,25 @@ if (data.pokemon?.length >= 100) {
   }
 }
 
+const pure = data.pureRankings;
+if (!Number.isFinite(Date.parse(pure?.generatedAt))) errors.push('纯榜时间无效');
+for (const format of ['singles', 'doubles']) {
+  const rows = pure?.[format];
+  if (!Array.isArray(rows) || rows.length < 100) {
+    errors.push(`纯榜 ${format} 数据不足 100 条`);
+    continue;
+  }
+  const found = new Set();
+  let previous = 0;
+  for (const p of rows) {
+    if (!p.id || found.has(p.id) || !p.nameZh || !p.nameEn || !Number.isInteger(p.position)
+      || p.position < Math.max(1, previous)) errors.push(`纯榜 ${format} 条目无效：${p.id}`);
+    found.add(p.id);
+    previous = p.position;
+  }
+  if (rows[0].position !== 1) errors.push(`纯榜 ${format} 缺少第 1 名`);
+}
+
 if (errors.length) {
   console.error('数据校验失败：');
   for (const error of errors) console.error(`- ${error}`);
