@@ -2,8 +2,8 @@
   "meta": {
     "schemaVersion": 2,
     "season": "Current",
-    "snapshotDate": "2026-12-10",
-    "generatedAt": "2026-12-10T14:24:29.342Z",
+    "snapshotDate": "2026-12-11",
+    "generatedAt": "2026-12-11T14:58:09.887Z",
     "source": {
       "name": "Pokémon Champions Battle Data",
       "url": "https://championsbattledata.com",
@@ -29,31 +29,31 @@
       "doublesRank": 1
     },
     {
+      "id": "sneasler",
+      "nameZh": "大狃拉",
+      "nameEn": "Sneasler",
+      "singlesRank": 43,
+      "doublesRank": 2
+    },
+    {
       "id": "heatran",
       "nameZh": "席多蓝恩",
       "nameEn": "Heatran",
       "singlesRank": 4,
-      "doublesRank": 2
-    },
-    {
-      "id": "sneasler",
-      "nameZh": "大狃拉",
-      "nameEn": "Sneasler",
-      "singlesRank": 44,
       "doublesRank": 3
     },
     {
       "id": "whimsicott",
       "nameZh": "风妖精",
       "nameEn": "Whimsicott",
-      "singlesRank": 99,
+      "singlesRank": 100,
       "doublesRank": 4
     },
     {
       "id": "regidrago",
       "nameZh": "雷吉铎拉戈",
       "nameEn": "Regidrago",
-      "singlesRank": 78,
+      "singlesRank": 79,
       "doublesRank": 5
     },
     {
@@ -67,7 +67,7 @@
       "id": "regieleki",
       "nameZh": "雷吉艾勒奇",
       "nameEn": "Regieleki",
-      "singlesRank": 19,
+      "singlesRank": 20,
       "doublesRank": 7
     },
     {
@@ -81,28 +81,28 @@
       "id": "froslass",
       "nameZh": "雪妖女",
       "nameEn": "Froslass",
-      "singlesRank": 96,
+      "singlesRank": 95,
       "doublesRank": 9
     },
     {
       "id": "raichu",
       "nameZh": "雷丘",
       "nameEn": "Raichu",
-      "singlesRank": 53,
+      "singlesRank": 54,
       "doublesRank": 10
     },
     {
       "id": "incineroar",
       "nameZh": "炽焰咆哮虎",
       "nameEn": "Incineroar",
-      "singlesRank": 104,
+      "singlesRank": 102,
       "doublesRank": 11
     },
     {
       "id": "basculegion",
       "nameZh": "幽尾玄鱼♂",
       "nameEn": "Basculegion",
-      "singlesRank": 15,
+      "singlesRank": 16,
       "doublesRank": 12
     },
     {
@@ -116,28 +116,28 @@
       "id": "charizard",
       "nameZh": "喷火龙",
       "nameEn": "Charizard",
-      "singlesRank": 16,
+      "singlesRank": 15,
       "doublesRank": 14
     },
     {
       "id": "indeedeef",
       "nameZh": "爱管侍♀",
       "nameEn": "Indeedee-F",
-      "singlesRank": 163,
+      "singlesRank": 164,
       "doublesRank": 15
-    },
-    {
-      "id": "gholdengo",
-      "nameZh": "赛富豪",
-      "nameEn": "Gholdengo",
-      "singlesRank": 21,
-      "doublesRank": 16
     },
     {
       "id": "kingambit",
       "nameZh": "仆刀将军",
       "nameEn": "Kingambit",
       "singlesRank": 37,
+      "doublesRank": 16
+    },
+    {
+      "id": "gholdengo",
+      "nameZh": "赛富豪",
+      "nameEn": "Gholdengo",
+      "singlesRank": 21,
       "doublesRank": 17
     },
     {
@@ -151,7 +151,7 @@
       "id": "staraptor",
       "nameZh": "姆克鹰",
       "nameEn": "Staraptor",
-      "singlesRank": 49,
+      "singlesRank": 48,
       "doublesRank": 19
     },
     {
@@ -165,7 +165,7 @@
       "id": "floetteeternal",
       "nameZh": "花叶蒂（永恒之花）",
       "nameEn": "Floette-Eternal",
-      "singlesRank": 50,
+      "singlesRank": 51,
       "doublesRank": 21
     },
     {
@@ -176,45 +176,45 @@
       "doublesRank": 22
     },
     {
-      "id": "sylveon",
-      "nameZh": "仙子伊布",
-      "nameEn": "Sylveon",
-      "singlesRank": 70,
-      "doublesRank": 23
-    },
-    {
       "id": "archaludon",
       "nameZh": "铝钢桥龙",
       "nameEn": "Archaludon",
       "singlesRank": 13,
-      "doublesRank": 24
+      "doublesRank": 23
     },
     {
       "id": "metagross",
       "nameZh": "巨金怪",
       "nameEn": "Metagross",
-      "singlesRank": 23,
-      "doublesRank": 25
+      "singlesRank": 22,
+      "doublesRank": 24
     },
     {
       "id": "pelipper",
       "nameZh": "大嘴鸥",
       "nameEn": "Pelipper",
       "singlesRank": 72,
-      "doublesRank": 26
+      "doublesRank": 25
     },
     {
-      "id": "tatsugiri",
-      "nameZh": "米立龙（上弓姿势）",
-      "nameEn": "Tatsugiri",
-      "singlesRank": 74,
-      "doublesRank": 27
+      "id": "sylveon",
+      "nameZh": "仙子伊布",
+      "nameEn": "Sylveon",
+      "singlesRank": 71,
+      "doublesRank": 26
     },
     {
       "id": "tyranitar",
       "nameZh": "班基拉斯",
       "nameEn": "Tyranitar",
-      "singlesRank": 31,
+      "singlesRank": 33,
+      "doublesRank": 27
+    },
+    {
+      "id": "golisopod",
+      "nameZh": "具甲武者",
+      "nameEn": "Golisopod",
+      "singlesRank": 3,
       "doublesRank": 28
     },
     {
@@ -225,10 +225,10 @@
       "doublesRank": 29
     },
     {
-      "id": "golisopod",
-      "nameZh": "具甲武者",
-      "nameEn": "Golisopod",
-      "singlesRank": 3,
+      "id": "tatsugiri",
+      "nameZh": "米立龙（上弓姿势）",
+      "nameEn": "Tatsugiri",
+      "singlesRank": 76,
       "doublesRank": 30
     },
     {
@@ -249,7 +249,7 @@
       "id": "sinistcha",
       "nameZh": "来悲粗茶",
       "nameEn": "Sinistcha",
-      "singlesRank": 117,
+      "singlesRank": 114,
       "doublesRank": 32
     },
     {
@@ -260,38 +260,38 @@
       "doublesRank": 33
     },
     {
+      "id": "milotic",
+      "nameZh": "美纳斯",
+      "nameEn": "Milotic",
+      "singlesRank": 50,
+      "doublesRank": 34
+    },
+    {
       "id": "gardevoir",
       "nameZh": "沙奈朵",
       "nameEn": "Gardevoir",
       "singlesRank": 91,
-      "doublesRank": 34
-    },
-    {
-      "id": "milotic",
-      "nameZh": "美纳斯",
-      "nameEn": "Milotic",
-      "singlesRank": 51,
       "doublesRank": 35
-    },
-    {
-      "id": "terrakion",
-      "nameZh": "代拉基翁",
-      "nameEn": "Terrakion",
-      "singlesRank": 66,
-      "doublesRank": 36
     },
     {
       "id": "excadrill",
       "nameZh": "龙头地鼠",
       "nameEn": "Excadrill",
-      "singlesRank": 82,
+      "singlesRank": 83,
+      "doublesRank": 36
+    },
+    {
+      "id": "terrakion",
+      "nameZh": "代拉基翁",
+      "nameEn": "Terrakion",
+      "singlesRank": 69,
       "doublesRank": 37
     },
     {
       "id": "gengar",
       "nameZh": "耿鬼",
       "nameEn": "Gengar",
-      "singlesRank": 29,
+      "singlesRank": 26,
       "doublesRank": 38
     },
     {
@@ -302,24 +302,24 @@
       "doublesRank": 39
     },
     {
-      "id": "zangoose",
-      "nameZh": "猫鼬斩",
-      "nameEn": "Zangoose",
-      "singlesRank": 25,
-      "doublesRank": 40
-    },
-    {
       "id": "grimmsnarl",
       "nameZh": "长毛巨魔",
       "nameEn": "Grimmsnarl",
-      "singlesRank": 47,
-      "doublesRank": 41
+      "singlesRank": 49,
+      "doublesRank": 40
     },
     {
       "id": "glimmora",
       "nameZh": "晶光花",
       "nameEn": "Glimmora",
       "singlesRank": 42,
+      "doublesRank": 41
+    },
+    {
+      "id": "zangoose",
+      "nameZh": "猫鼬斩",
+      "nameEn": "Zangoose",
+      "singlesRank": 28,
       "doublesRank": 42
     },
     {
@@ -333,7 +333,7 @@
       "id": "dragonite",
       "nameZh": "快龙",
       "nameEn": "Dragonite",
-      "singlesRank": 10,
+      "singlesRank": 9,
       "doublesRank": 44
     },
     {
@@ -347,56 +347,56 @@
       "id": "annihilape",
       "nameZh": "弃世猴",
       "nameEn": "Annihilape",
-      "singlesRank": 79,
+      "singlesRank": 78,
       "doublesRank": 46
     },
     {
       "id": "sableye",
       "nameZh": "勾魂眼",
       "nameEn": "Sableye",
-      "singlesRank": 85,
+      "singlesRank": 86,
       "doublesRank": 47
-    },
-    {
-      "id": "indeedee",
-      "nameZh": "爱管侍♂",
-      "nameEn": "Indeedee",
-      "singlesRank": 41,
-      "doublesRank": 48
-    },
-    {
-      "id": "swampert",
-      "nameZh": "巨沼怪",
-      "nameEn": "Swampert",
-      "singlesRank": 48,
-      "doublesRank": 49
     },
     {
       "id": "dragapult",
       "nameZh": "多龙巴鲁托",
       "nameEn": "Dragapult",
       "singlesRank": 55,
-      "doublesRank": 50
+      "doublesRank": 48
     },
     {
-      "id": "flamigo",
-      "nameZh": "缠红鹤",
-      "nameEn": "Flamigo",
-      "singlesRank": 158,
-      "doublesRank": 51
+      "id": "indeedee",
+      "nameZh": "爱管侍♂",
+      "nameEn": "Indeedee",
+      "singlesRank": 41,
+      "doublesRank": 49
+    },
+    {
+      "id": "swampert",
+      "nameZh": "巨沼怪",
+      "nameEn": "Swampert",
+      "singlesRank": 46,
+      "doublesRank": 50
     },
     {
       "id": "volcarona",
       "nameZh": "火神蛾",
       "nameEn": "Volcarona",
       "singlesRank": 56,
+      "doublesRank": 51
+    },
+    {
+      "id": "flamigo",
+      "nameZh": "缠红鹤",
+      "nameEn": "Flamigo",
+      "singlesRank": 158,
       "doublesRank": 52
     },
     {
       "id": "torkoal",
       "nameZh": "煤炭龟",
       "nameEn": "Torkoal",
-      "singlesRank": 152,
+      "singlesRank": 150,
       "doublesRank": 53
     },
     {
@@ -410,7 +410,7 @@
       "id": "basculegionf",
       "nameZh": "幽尾玄鱼♀",
       "nameEn": "Basculegion-F",
-      "singlesRank": 127,
+      "singlesRank": 126,
       "doublesRank": 55
     },
     {
@@ -421,136 +421,136 @@
       "doublesRank": 56
     },
     {
+      "id": "politoed",
+      "nameZh": "蚊香蛙皇",
+      "nameEn": "Politoed",
+      "singlesRank": 131,
+      "doublesRank": 57
+    },
+    {
       "id": "tatsugiridroopy",
       "nameZh": "米立龙（下垂姿势）",
       "nameEn": "Tatsugiri-Droopy",
-      "singlesRank": 105,
-      "doublesRank": 57
+      "singlesRank": 108,
+      "doublesRank": 58
     },
     {
       "id": "registeel",
       "nameZh": "雷吉斯奇鲁",
       "nameEn": "Registeel",
-      "singlesRank": 68,
-      "doublesRank": 58
-    },
-    {
-      "id": "politoed",
-      "nameZh": "蚊香蛙皇",
-      "nameEn": "Politoed",
-      "singlesRank": 130,
+      "singlesRank": 65,
       "doublesRank": 59
     },
     {
       "id": "regigigas",
       "nameZh": "雷吉奇卡斯",
       "nameEn": "Regigigas",
-      "singlesRank": 153,
+      "singlesRank": 156,
       "doublesRank": 60
     },
     {
       "id": "aerodactyl",
       "nameZh": "化石翼龙",
       "nameEn": "Aerodactyl",
-      "singlesRank": 194,
+      "singlesRank": 191,
       "doublesRank": 61
-    },
-    {
-      "id": "greninjabond",
-      "nameZh": "甲贺忍蛙（特性“牵绊变身”）",
-      "nameEn": "Greninja-Bond",
-      "singlesRank": 22,
-      "doublesRank": 62
     },
     {
       "id": "meowscarada",
       "nameZh": "魔幻假面喵",
       "nameEn": "Meowscarada",
       "singlesRank": 8,
+      "doublesRank": 62
+    },
+    {
+      "id": "greninjabond",
+      "nameZh": "甲贺忍蛙（特性“牵绊变身”）",
+      "nameEn": "Greninja-Bond",
+      "singlesRank": 24,
       "doublesRank": 63
     },
     {
       "id": "tsareena",
       "nameZh": "甜冷美后",
       "nameEn": "Tsareena",
-      "singlesRank": 196,
+      "singlesRank": 198,
       "doublesRank": 64
     },
     {
       "id": "regirock",
       "nameZh": "雷吉洛克",
       "nameEn": "Regirock",
-      "singlesRank": 108,
+      "singlesRank": 106,
       "doublesRank": 65
     },
     {
       "id": "meganium",
       "nameZh": "大竺葵",
       "nameEn": "Meganium",
-      "singlesRank": 32,
+      "singlesRank": 31,
       "doublesRank": 66
     },
     {
       "id": "mawile",
       "nameZh": "大嘴娃",
       "nameEn": "Mawile",
-      "singlesRank": 33,
+      "singlesRank": 32,
       "doublesRank": 67
     },
     {
       "id": "blaziken",
       "nameZh": "火焰鸡",
       "nameEn": "Blaziken",
-      "singlesRank": 28,
+      "singlesRank": 29,
       "doublesRank": 68
-    },
-    {
-      "id": "baxcalibur",
-      "nameZh": "戟脊龙",
-      "nameEn": "Baxcalibur",
-      "singlesRank": 26,
-      "doublesRank": 69
-    },
-    {
-      "id": "gliscor",
-      "nameZh": "天蝎王",
-      "nameEn": "Gliscor",
-      "singlesRank": 17,
-      "doublesRank": 70
-    },
-    {
-      "id": "arcaninehisui",
-      "nameZh": "风速狗（洗翠的样子）",
-      "nameEn": "Arcanine-Hisui",
-      "singlesRank": 110,
-      "doublesRank": 71
     },
     {
       "id": "mausholdfour",
       "nameZh": "一家鼠（四只家庭）",
       "nameEn": "Maushold-Four",
-      "singlesRank": 147,
-      "doublesRank": 72
+      "singlesRank": 145,
+      "doublesRank": 69
+    },
+    {
+      "id": "baxcalibur",
+      "nameZh": "戟脊龙",
+      "nameEn": "Baxcalibur",
+      "singlesRank": 25,
+      "doublesRank": 70
+    },
+    {
+      "id": "gliscor",
+      "nameZh": "天蝎王",
+      "nameEn": "Gliscor",
+      "singlesRank": 18,
+      "doublesRank": 71
     },
     {
       "id": "blastoise",
       "nameZh": "水箭龟",
       "nameEn": "Blastoise",
       "singlesRank": 81,
-      "doublesRank": 73
+      "doublesRank": 72
     },
     {
-      "id": "mamoswine",
-      "nameZh": "象牙猪",
-      "nameEn": "Mamoswine",
-      "singlesRank": 62,
-      "doublesRank": 74
+      "id": "arcaninehisui",
+      "nameZh": "风速狗（洗翠的样子）",
+      "nameEn": "Arcanine-Hisui",
+      "singlesRank": 110,
+      "doublesRank": 73
     },
     {
       "id": "lucario",
       "nameZh": "路卡利欧",
       "nameEn": "Lucario",
-      "singlesRank": 18,
+      "singlesRank": 17,
+      "doublesRank": 74
+    },
+    {
+      "id": "scizor",
+      "nameZh": "巨钳螳螂",
+      "nameEn": "Scizor",
+      "singlesRank": 40,
       "doublesRank": 75
     },
     {
@@ -561,45 +561,45 @@
       "doublesRank": 76
     },
     {
-      "id": "scizor",
-      "nameZh": "巨钳螳螂",
-      "nameEn": "Scizor",
-      "singlesRank": 40,
+      "id": "mamoswine",
+      "nameZh": "象牙猪",
+      "nameEn": "Mamoswine",
+      "singlesRank": 62,
       "doublesRank": 77
     },
     {
       "id": "typhlosionhisui",
       "nameZh": "火暴兽（洗翠的样子）",
       "nameEn": "Typhlosion-Hisui",
-      "singlesRank": 184,
+      "singlesRank": 182,
       "doublesRank": 78
-    },
-    {
-      "id": "cobalion",
-      "nameZh": "勾帕路翁",
-      "nameEn": "Cobalion",
-      "singlesRank": 94,
-      "doublesRank": 79
     },
     {
       "id": "hatterene",
       "nameZh": "布莉姆温",
       "nameEn": "Hatterene",
-      "singlesRank": 88,
-      "doublesRank": 80
+      "singlesRank": 89,
+      "doublesRank": 79
     },
     {
-      "id": "tatsugiristretchy",
-      "nameZh": "米立龙（平挺姿势）",
-      "nameEn": "Tatsugiri-Stretchy",
-      "singlesRank": 114,
-      "doublesRank": 81
+      "id": "cobalion",
+      "nameZh": "勾帕路翁",
+      "nameEn": "Cobalion",
+      "singlesRank": 93,
+      "doublesRank": 80
     },
     {
       "id": "zoroarkhisui",
       "nameZh": "索罗亚克（洗翠的样子）",
       "nameEn": "Zoroark-Hisui",
-      "singlesRank": 83,
+      "singlesRank": 82,
+      "doublesRank": 81
+    },
+    {
+      "id": "mimikyu",
+      "nameZh": "谜拟丘",
+      "nameEn": "Mimikyu",
+      "singlesRank": 12,
       "doublesRank": 82
     },
     {
@@ -610,52 +610,52 @@
       "doublesRank": 83
     },
     {
-      "id": "mimikyu",
-      "nameZh": "谜拟丘",
-      "nameEn": "Mimikyu",
-      "singlesRank": 12,
-      "doublesRank": 84
-    },
-    {
-      "id": "porygonz",
-      "nameZh": "多边兽乙型",
-      "nameEn": "Porygon-Z",
-      "singlesRank": 46,
-      "doublesRank": 85
-    },
-    {
       "id": "ceruledge",
       "nameZh": "苍炎刃鬼",
       "nameEn": "Ceruledge",
       "singlesRank": 45,
-      "doublesRank": 86
+      "doublesRank": 84
+    },
+    {
+      "id": "tatsugiristretchy",
+      "nameZh": "米立龙（平挺姿势）",
+      "nameEn": "Tatsugiri-Stretchy",
+      "singlesRank": 117,
+      "doublesRank": 85
     },
     {
       "id": "sceptile",
       "nameZh": "蜥蜴王",
       "nameEn": "Sceptile",
       "singlesRank": 115,
+      "doublesRank": 86
+    },
+    {
+      "id": "porygonz",
+      "nameZh": "多边兽乙型",
+      "nameEn": "Porygon-Z",
+      "singlesRank": 47,
       "doublesRank": 87
     },
     {
       "id": "absol",
       "nameZh": "阿勃梭鲁",
       "nameEn": "Absol",
-      "singlesRank": 93,
+      "singlesRank": 94,
       "doublesRank": 88
-    },
-    {
-      "id": "scovillain",
-      "nameZh": "狠辣椒",
-      "nameEn": "Scovillain",
-      "singlesRank": 75,
-      "doublesRank": 89
     },
     {
       "id": "starmie",
       "nameZh": "宝石海星",
       "nameEn": "Starmie",
       "singlesRank": 63,
+      "doublesRank": 89
+    },
+    {
+      "id": "scovillain",
+      "nameZh": "狠辣椒",
+      "nameEn": "Scovillain",
+      "singlesRank": 74,
       "doublesRank": 90
     },
     {
@@ -666,38 +666,38 @@
       "doublesRank": 91
     },
     {
-      "id": "hydreigon",
-      "nameZh": "三首恶龙",
-      "nameEn": "Hydreigon",
-      "singlesRank": 59,
-      "doublesRank": 92
-    },
-    {
       "id": "weavile",
       "nameZh": "玛狃拉",
       "nameEn": "Weavile",
-      "singlesRank": 139,
-      "doublesRank": 93
-    },
-    {
-      "id": "toxapex",
-      "nameZh": "超坏星",
-      "nameEn": "Toxapex",
-      "singlesRank": 60,
-      "doublesRank": 94
+      "singlesRank": 137,
+      "doublesRank": 92
     },
     {
       "id": "malamar",
       "nameZh": "乌贼王",
       "nameEn": "Malamar",
       "singlesRank": 210,
-      "doublesRank": 95
+      "doublesRank": 93
     },
     {
       "id": "kangaskhan",
       "nameZh": "袋兽",
       "nameEn": "Kangaskhan",
-      "singlesRank": 95,
+      "singlesRank": 97,
+      "doublesRank": 94
+    },
+    {
+      "id": "hydreigon",
+      "nameZh": "三首恶龙",
+      "nameEn": "Hydreigon",
+      "singlesRank": 59,
+      "doublesRank": 95
+    },
+    {
+      "id": "toxapex",
+      "nameZh": "超坏星",
+      "nameEn": "Toxapex",
+      "singlesRank": 60,
       "doublesRank": 96
     },
     {
@@ -711,7 +711,7 @@
       "id": "tinkaton",
       "nameZh": "巨锻匠",
       "nameEn": "Tinkaton",
-      "singlesRank": 124,
+      "singlesRank": 122,
       "doublesRank": 98
     },
     {
@@ -722,45 +722,45 @@
       "doublesRank": 99
     },
     {
-      "id": "chandelure",
-      "nameZh": "水晶灯火灵",
-      "nameEn": "Chandelure",
-      "singlesRank": 120,
+      "id": "snorlax",
+      "nameZh": "卡比兽",
+      "nameEn": "Snorlax",
+      "singlesRank": 66,
       "doublesRank": 100
     },
     {
-      "id": "kommoo",
-      "nameZh": "杖尾鳞甲龙",
-      "nameEn": "Kommo-o",
-      "singlesRank": 160,
+      "id": "chandelure",
+      "nameZh": "水晶灯火灵",
+      "nameEn": "Chandelure",
+      "singlesRank": 118,
       "doublesRank": 101
-    },
-    {
-      "id": "pawmot",
-      "nameZh": "巴布土拨",
-      "nameEn": "Pawmot",
-      "singlesRank": 64,
-      "doublesRank": 102
     },
     {
       "id": "lopunny",
       "nameZh": "长耳兔",
       "nameEn": "Lopunny",
       "singlesRank": 61,
-      "doublesRank": 103
-    },
-    {
-      "id": "snorlax",
-      "nameZh": "卡比兽",
-      "nameEn": "Snorlax",
-      "singlesRank": 65,
-      "doublesRank": 104
+      "doublesRank": 102
     },
     {
       "id": "araquanid",
       "nameZh": "滴蛛霸",
       "nameEn": "Araquanid",
-      "singlesRank": 97,
+      "singlesRank": 99,
+      "doublesRank": 103
+    },
+    {
+      "id": "kommoo",
+      "nameZh": "杖尾鳞甲龙",
+      "nameEn": "Kommo-o",
+      "singlesRank": 160,
+      "doublesRank": 104
+    },
+    {
+      "id": "pawmot",
+      "nameZh": "巴布土拨",
+      "nameEn": "Pawmot",
+      "singlesRank": 64,
       "doublesRank": 105
     },
     {
@@ -774,581 +774,581 @@
       "id": "grafaiai",
       "nameZh": "涂标客",
       "nameEn": "Grafaiai",
-      "singlesRank": 113,
+      "singlesRank": 111,
       "doublesRank": 107
-    },
-    {
-      "id": "greninja",
-      "nameZh": "甲贺忍蛙",
-      "nameEn": "Greninja",
-      "singlesRank": 57,
-      "doublesRank": 108
-    },
-    {
-      "id": "rotomheat",
-      "nameZh": "加热洛托姆",
-      "nameEn": "Rotom-Heat",
-      "singlesRank": 35,
-      "doublesRank": 109
-    },
-    {
-      "id": "oranguru",
-      "nameZh": "智挥猩",
-      "nameEn": "Oranguru",
-      "singlesRank": 270,
-      "doublesRank": 110
     },
     {
       "id": "overqwil",
       "nameZh": "万针鱼",
       "nameEn": "Overqwil",
       "singlesRank": 132,
-      "doublesRank": 111
+      "doublesRank": 108
     },
     {
-      "id": "espathra",
-      "nameZh": "超能艳鸵",
-      "nameEn": "Espathra",
-      "singlesRank": 98,
-      "doublesRank": 112
+      "id": "oranguru",
+      "nameZh": "智挥猩",
+      "nameEn": "Oranguru",
+      "singlesRank": 275,
+      "doublesRank": 109
     },
     {
       "id": "scrafty",
       "nameZh": "头巾混混",
       "nameEn": "Scrafty",
-      "singlesRank": 154,
-      "doublesRank": 113
+      "singlesRank": 153,
+      "doublesRank": 110
+    },
+    {
+      "id": "rotomheat",
+      "nameZh": "加热洛托姆",
+      "nameEn": "Rotom-Heat",
+      "singlesRank": 35,
+      "doublesRank": 111
     },
     {
       "id": "kleavor",
       "nameZh": "劈斧螳螂",
       "nameEn": "Kleavor",
       "singlesRank": 92,
-      "doublesRank": 114
+      "doublesRank": 112
+    },
+    {
+      "id": "greninja",
+      "nameZh": "甲贺忍蛙",
+      "nameEn": "Greninja",
+      "singlesRank": 57,
+      "doublesRank": 113
     },
     {
       "id": "gyarados",
       "nameZh": "暴鲤龙",
       "nameEn": "Gyarados",
-      "singlesRank": 20,
-      "doublesRank": 115
+      "singlesRank": 19,
+      "doublesRank": 114
     },
     {
-      "id": "altaria",
-      "nameZh": "七夕青鸟",
-      "nameEn": "Altaria",
-      "singlesRank": 157,
-      "doublesRank": 116
+      "id": "espathra",
+      "nameZh": "超能艳鸵",
+      "nameEn": "Espathra",
+      "singlesRank": 96,
+      "doublesRank": 115
     },
     {
       "id": "spiritomb",
       "nameZh": "花岩怪",
       "nameEn": "Spiritomb",
-      "singlesRank": 185,
-      "doublesRank": 117
+      "singlesRank": 184,
+      "doublesRank": 116
     },
     {
       "id": "grapploct",
       "nameZh": "八爪武师",
       "nameEn": "Grapploct",
-      "singlesRank": 136,
+      "singlesRank": 139,
+      "doublesRank": 117
+    },
+    {
+      "id": "alakazam",
+      "nameZh": "胡地",
+      "nameEn": "Alakazam",
+      "singlesRank": 195,
       "doublesRank": 118
+    },
+    {
+      "id": "altaria",
+      "nameZh": "七夕青鸟",
+      "nameEn": "Altaria",
+      "singlesRank": 154,
+      "doublesRank": 119
     },
     {
       "id": "vivillonfancy",
       "nameZh": "彩粉蝶（幻彩花纹）",
       "nameEn": "Vivillon-Fancy",
-      "singlesRank": 118,
-      "doublesRank": 119
-    },
-    {
-      "id": "virizion",
-      "nameZh": "毕力吉翁",
-      "nameEn": "Virizion",
-      "singlesRank": 140,
+      "singlesRank": 120,
       "doublesRank": 120
     },
     {
       "id": "audino",
       "nameZh": "差不多娃娃",
       "nameEn": "Audino",
-      "singlesRank": 200,
+      "singlesRank": 207,
       "doublesRank": 121
     },
     {
-      "id": "alakazam",
-      "nameZh": "胡地",
-      "nameEn": "Alakazam",
-      "singlesRank": 197,
+      "id": "virizion",
+      "nameZh": "毕力吉翁",
+      "nameEn": "Virizion",
+      "singlesRank": 142,
       "doublesRank": 122
-    },
-    {
-      "id": "drampa",
-      "nameZh": "老翁龙",
-      "nameEn": "Drampa",
-      "singlesRank": 232,
-      "doublesRank": 123
     },
     {
       "id": "azumarill",
       "nameZh": "玛力露丽",
       "nameEn": "Azumarill",
       "singlesRank": 80,
+      "doublesRank": 123
+    },
+    {
+      "id": "drampa",
+      "nameZh": "老翁龙",
+      "nameEn": "Drampa",
+      "singlesRank": 237,
       "doublesRank": 124
-    },
-    {
-      "id": "golurk",
-      "nameZh": "泥偶巨人",
-      "nameEn": "Golurk",
-      "singlesRank": 205,
-      "doublesRank": 125
-    },
-    {
-      "id": "rhyperior",
-      "nameZh": "超甲狂犀",
-      "nameEn": "Rhyperior",
-      "singlesRank": 175,
-      "doublesRank": 126
-    },
-    {
-      "id": "palafin",
-      "nameZh": "海豚侠",
-      "nameEn": "Palafin",
-      "singlesRank": 129,
-      "doublesRank": 127
     },
     {
       "id": "goodrahisui",
       "nameZh": "黏美龙（洗翠的样子）",
       "nameEn": "Goodra-Hisui",
       "singlesRank": 38,
-      "doublesRank": 128
-    },
-    {
-      "id": "mudsdale",
-      "nameZh": "重泥挽马",
-      "nameEn": "Mudsdale",
-      "singlesRank": 180,
-      "doublesRank": 129
+      "doublesRank": 125
     },
     {
       "id": "empoleon",
       "nameZh": "帝王拿波",
       "nameEn": "Empoleon",
-      "singlesRank": 71,
-      "doublesRank": 130
+      "singlesRank": 67,
+      "doublesRank": 126
     },
     {
-      "id": "klefki",
-      "nameZh": "钥圈儿",
-      "nameEn": "Klefki",
-      "singlesRank": 165,
-      "doublesRank": 131
+      "id": "golurk",
+      "nameZh": "泥偶巨人",
+      "nameEn": "Golurk",
+      "singlesRank": 203,
+      "doublesRank": 127
+    },
+    {
+      "id": "rhyperior",
+      "nameZh": "超甲狂犀",
+      "nameEn": "Rhyperior",
+      "singlesRank": 175,
+      "doublesRank": 128
+    },
+    {
+      "id": "palafin",
+      "nameZh": "海豚侠",
+      "nameEn": "Palafin",
+      "singlesRank": 128,
+      "doublesRank": 129
     },
     {
       "id": "inteleon",
       "nameZh": "千面避役",
       "nameEn": "Inteleon",
-      "singlesRank": 168,
+      "singlesRank": 163,
+      "doublesRank": 130
+    },
+    {
+      "id": "cinderace",
+      "nameZh": "闪焰王牌",
+      "nameEn": "Cinderace",
+      "singlesRank": 23,
+      "doublesRank": 131
+    },
+    {
+      "id": "mudsdale",
+      "nameZh": "重泥挽马",
+      "nameEn": "Mudsdale",
+      "singlesRank": 178,
       "doublesRank": 132
     },
     {
-      "id": "flygon",
-      "nameZh": "沙漠蜻蜓",
-      "nameEn": "Flygon",
-      "singlesRank": 111,
+      "id": "klefki",
+      "nameZh": "钥圈儿",
+      "nameEn": "Klefki",
+      "singlesRank": 168,
       "doublesRank": 133
     },
     {
       "id": "slowkinggalar",
       "nameZh": "呆呆王（伽勒尔的样子）",
       "nameEn": "Slowking-Galar",
-      "singlesRank": 43,
+      "singlesRank": 44,
       "doublesRank": 134
     },
     {
-      "id": "cinderace",
-      "nameZh": "闪焰王牌",
-      "nameEn": "Cinderace",
-      "singlesRank": 24,
+      "id": "flygon",
+      "nameZh": "沙漠蜻蜓",
+      "nameEn": "Flygon",
+      "singlesRank": 113,
       "doublesRank": 135
-    },
-    {
-      "id": "hawlucha",
-      "nameZh": "摔角鹰人",
-      "nameEn": "Hawlucha",
-      "singlesRank": 171,
-      "doublesRank": 136
-    },
-    {
-      "id": "abomasnow",
-      "nameZh": "暴雪王",
-      "nameEn": "Abomasnow",
-      "singlesRank": 193,
-      "doublesRank": 137
     },
     {
       "id": "medicham",
       "nameZh": "恰雷姆",
       "nameEn": "Medicham",
-      "singlesRank": 159,
-      "doublesRank": 138
+      "singlesRank": 161,
+      "doublesRank": 136
+    },
+    {
+      "id": "hawlucha",
+      "nameZh": "摔角鹰人",
+      "nameEn": "Hawlucha",
+      "singlesRank": 170,
+      "doublesRank": 137
     },
     {
       "id": "skarmory",
       "nameZh": "盔甲鸟",
       "nameEn": "Skarmory",
-      "singlesRank": 69,
-      "doublesRank": 139
-    },
-    {
-      "id": "hippowdon",
-      "nameZh": "河马兽",
-      "nameEn": "Hippowdon",
-      "singlesRank": 9,
-      "doublesRank": 140
+      "singlesRank": 70,
+      "doublesRank": 138
     },
     {
       "id": "meowstic",
       "nameZh": "超能妙喵（雄性的样子）",
       "nameEn": "Meowstic",
-      "singlesRank": 236,
-      "doublesRank": 141
+      "singlesRank": 238,
+      "doublesRank": 139
+    },
+    {
+      "id": "abomasnow",
+      "nameZh": "暴雪王",
+      "nameEn": "Abomasnow",
+      "singlesRank": 199,
+      "doublesRank": 140
     },
     {
       "id": "samurotthisui",
       "nameZh": "大剑鬼（洗翠的样子）",
       "nameEn": "Samurott-Hisui",
-      "singlesRank": 67,
+      "singlesRank": 68,
+      "doublesRank": 141
+    },
+    {
+      "id": "hippowdon",
+      "nameZh": "河马兽",
+      "nameEn": "Hippowdon",
+      "singlesRank": 10,
       "doublesRank": 142
     },
     {
       "id": "jolteon",
       "nameZh": "雷伊布",
       "nameEn": "Jolteon",
-      "singlesRank": 182,
+      "singlesRank": 183,
       "doublesRank": 143
-    },
-    {
-      "id": "glaceon",
-      "nameZh": "冰伊布",
-      "nameEn": "Glaceon",
-      "singlesRank": 170,
-      "doublesRank": 144
-    },
-    {
-      "id": "pyroar",
-      "nameZh": "火炎狮",
-      "nameEn": "Pyroar",
-      "singlesRank": 164,
-      "doublesRank": 145
-    },
-    {
-      "id": "vanilluxe",
-      "nameZh": "双倍多多冰",
-      "nameEn": "Vanilluxe",
-      "singlesRank": 89,
-      "doublesRank": 146
-    },
-    {
-      "id": "houndstone",
-      "nameZh": "墓扬犬",
-      "nameEn": "Houndstone",
-      "singlesRank": 135,
-      "doublesRank": 147
     },
     {
       "id": "bellibolt",
       "nameZh": "电肚蛙",
       "nameEn": "Bellibolt",
-      "singlesRank": 87,
-      "doublesRank": 148
+      "singlesRank": 88,
+      "doublesRank": 144
     },
     {
-      "id": "ditto",
-      "nameZh": "百变怪",
-      "nameEn": "Ditto",
-      "singlesRank": 76,
-      "doublesRank": 149
+      "id": "glaceon",
+      "nameZh": "冰伊布",
+      "nameEn": "Glaceon",
+      "singlesRank": 172,
+      "doublesRank": 145
+    },
+    {
+      "id": "houndstone",
+      "nameZh": "墓扬犬",
+      "nameEn": "Houndstone",
+      "singlesRank": 133,
+      "doublesRank": 146
     },
     {
       "id": "steelix",
       "nameZh": "大钢蛇",
       "nameEn": "Steelix",
-      "singlesRank": 209,
-      "doublesRank": 150
+      "singlesRank": 204,
+      "doublesRank": 147
     },
     {
-      "id": "krookodile",
-      "nameZh": "流氓鳄",
-      "nameEn": "Krookodile",
-      "singlesRank": 173,
-      "doublesRank": 151
+      "id": "ditto",
+      "nameZh": "百变怪",
+      "nameEn": "Ditto",
+      "singlesRank": 75,
+      "doublesRank": 148
     },
     {
       "id": "umbreon",
       "nameZh": "月亮伊布",
       "nameEn": "Umbreon",
       "singlesRank": 39,
-      "doublesRank": 152
+      "doublesRank": 149
+    },
+    {
+      "id": "pyroar",
+      "nameZh": "火炎狮",
+      "nameEn": "Pyroar",
+      "singlesRank": 166,
+      "doublesRank": 150
     },
     {
       "id": "eelektross",
       "nameZh": "麻麻鳗鱼王",
       "nameEn": "Eelektross",
-      "singlesRank": 142,
-      "doublesRank": 153
+      "singlesRank": 138,
+      "doublesRank": 151
     },
     {
-      "id": "alcremie",
-      "nameZh": "霜奶仙",
-      "nameEn": "Alcremie",
-      "singlesRank": 228,
-      "doublesRank": 154
+      "id": "vanilluxe",
+      "nameZh": "双倍多多冰",
+      "nameEn": "Vanilluxe",
+      "singlesRank": 87,
+      "doublesRank": 152
+    },
+    {
+      "id": "krookodile",
+      "nameZh": "流氓鳄",
+      "nameEn": "Krookodile",
+      "singlesRank": 173,
+      "doublesRank": 153
     },
     {
       "id": "pincurchin",
       "nameZh": "啪嚓海胆",
       "nameEn": "Pincurchin",
       "singlesRank": 216,
-      "doublesRank": 155
-    },
-    {
-      "id": "liepard",
-      "nameZh": "酷豹",
-      "nameEn": "Liepard",
-      "singlesRank": 234,
-      "doublesRank": 156
+      "doublesRank": 154
     },
     {
       "id": "infernape",
       "nameZh": "烈焰猴",
       "nameEn": "Infernape",
-      "singlesRank": 144,
-      "doublesRank": 157
+      "singlesRank": 147,
+      "doublesRank": 155
+    },
+    {
+      "id": "alcremie",
+      "nameZh": "霜奶仙",
+      "nameEn": "Alcremie",
+      "singlesRank": 224,
+      "doublesRank": 156
     },
     {
       "id": "glalie",
       "nameZh": "冰鬼护",
       "nameEn": "Glalie",
-      "singlesRank": 176,
-      "doublesRank": 158
+      "singlesRank": 177,
+      "doublesRank": 157
     },
     {
       "id": "sirfetchd",
       "nameZh": "葱游兵",
       "nameEn": "Sirfetch’d",
-      "singlesRank": 155,
+      "singlesRank": 152,
+      "doublesRank": 158
+    },
+    {
+      "id": "liepard",
+      "nameZh": "酷豹",
+      "nameEn": "Liepard",
+      "singlesRank": 231,
       "doublesRank": 159
     },
     {
       "id": "slowbro",
       "nameZh": "呆壳兽",
       "nameEn": "Slowbro",
-      "singlesRank": 126,
+      "singlesRank": 124,
       "doublesRank": 160
     },
     {
-      "id": "arcanine",
-      "nameZh": "风速狗",
-      "nameEn": "Arcanine",
-      "singlesRank": 137,
+      "id": "lycanrocdusk",
+      "nameZh": "鬃岩狼人（黄昏的样子）",
+      "nameEn": "Lycanroc-Dusk",
+      "singlesRank": 179,
       "doublesRank": 161
     },
     {
       "id": "serperior",
       "nameZh": "君主蛇",
       "nameEn": "Serperior",
-      "singlesRank": 133,
+      "singlesRank": 130,
       "doublesRank": 162
     },
     {
-      "id": "lycanrocdusk",
-      "nameZh": "鬃岩狼人（黄昏的样子）",
-      "nameEn": "Lycanroc-Dusk",
-      "singlesRank": 178,
+      "id": "arcanine",
+      "nameZh": "风速狗",
+      "nameEn": "Arcanine",
+      "singlesRank": 140,
       "doublesRank": 163
+    },
+    {
+      "id": "grumpig",
+      "nameZh": "噗噗猪",
+      "nameEn": "Grumpig",
+      "singlesRank": 219,
+      "doublesRank": 164
+    },
+    {
+      "id": "kecleon",
+      "nameZh": "变隐龙",
+      "nameEn": "Kecleon",
+      "singlesRank": 107,
+      "doublesRank": 165
     },
     {
       "id": "heracross",
       "nameZh": "赫拉克罗斯",
       "nameEn": "Heracross",
       "singlesRank": 121,
-      "doublesRank": 164
-    },
-    {
-      "id": "banette",
-      "nameZh": "诅咒娃娃",
-      "nameEn": "Banette",
-      "singlesRank": 86,
-      "doublesRank": 165
+      "doublesRank": 166
     },
     {
       "id": "skeledirge",
       "nameZh": "骨纹巨声鳄",
       "nameEn": "Skeledirge",
-      "singlesRank": 54,
-      "doublesRank": 166
-    },
-    {
-      "id": "chimecho",
-      "nameZh": "风铃铃",
-      "nameEn": "Chimecho",
-      "singlesRank": 156,
+      "singlesRank": 53,
       "doublesRank": 167
     },
     {
       "id": "manectric",
       "nameZh": "雷电兽",
       "nameEn": "Manectric",
-      "singlesRank": 191,
+      "singlesRank": 193,
       "doublesRank": 168
-    },
-    {
-      "id": "wyrdeer",
-      "nameZh": "诡角鹿",
-      "nameEn": "Wyrdeer",
-      "singlesRank": 262,
-      "doublesRank": 169
-    },
-    {
-      "id": "cofagrigus",
-      "nameZh": "迭失棺",
-      "nameEn": "Cofagrigus",
-      "singlesRank": 161,
-      "doublesRank": 170
-    },
-    {
-      "id": "aromatisse",
-      "nameZh": "芳香精",
-      "nameEn": "Aromatisse",
-      "singlesRank": 279,
-      "doublesRank": 171
-    },
-    {
-      "id": "crabominable",
-      "nameZh": "好胜毛蟹",
-      "nameEn": "Crabominable",
-      "singlesRank": 224,
-      "doublesRank": 172
-    },
-    {
-      "id": "feraligatr",
-      "nameZh": "大力鳄",
-      "nameEn": "Feraligatr",
-      "singlesRank": 188,
-      "doublesRank": 173
-    },
-    {
-      "id": "grumpig",
-      "nameZh": "噗噗猪",
-      "nameEn": "Grumpig",
-      "singlesRank": 217,
-      "doublesRank": 174
     },
     {
       "id": "beedrill",
       "nameZh": "大针蜂",
       "nameEn": "Beedrill",
       "singlesRank": 143,
-      "doublesRank": 175
+      "doublesRank": 169
     },
     {
-      "id": "kecleon",
-      "nameZh": "变隐龙",
-      "nameEn": "Kecleon",
-      "singlesRank": 109,
-      "doublesRank": 176
-    },
-    {
-      "id": "cryogonal",
-      "nameZh": "几何雪花",
-      "nameEn": "Cryogonal",
-      "singlesRank": 145,
-      "doublesRank": 177
+      "id": "banette",
+      "nameZh": "诅咒娃娃",
+      "nameEn": "Banette",
+      "singlesRank": 85,
+      "doublesRank": 170
     },
     {
       "id": "ampharos",
       "nameZh": "电龙",
       "nameEn": "Ampharos",
-      "singlesRank": 201,
-      "doublesRank": 178
+      "singlesRank": 194,
+      "doublesRank": 171
     },
     {
-      "id": "dragalge",
-      "nameZh": "毒藻龙",
-      "nameEn": "Dragalge",
-      "singlesRank": 77,
-      "doublesRank": 179
+      "id": "aromatisse",
+      "nameZh": "芳香精",
+      "nameEn": "Aromatisse",
+      "singlesRank": 276,
+      "doublesRank": 172
     },
     {
       "id": "ninetales",
       "nameZh": "九尾",
       "nameEn": "Ninetales",
-      "singlesRank": 202,
-      "doublesRank": 180
+      "singlesRank": 201,
+      "doublesRank": 173
+    },
+    {
+      "id": "wyrdeer",
+      "nameZh": "诡角鹿",
+      "nameEn": "Wyrdeer",
+      "singlesRank": 265,
+      "doublesRank": 174
     },
     {
       "id": "runerigus",
       "nameZh": "迭失板",
       "nameEn": "Runerigus",
       "singlesRank": 148,
-      "doublesRank": 181
+      "doublesRank": 175
+    },
+    {
+      "id": "cofagrigus",
+      "nameZh": "迭失棺",
+      "nameEn": "Cofagrigus",
+      "singlesRank": 159,
+      "doublesRank": 176
+    },
+    {
+      "id": "aggron",
+      "nameZh": "波士可多拉",
+      "nameEn": "Aggron",
+      "singlesRank": 135,
+      "doublesRank": 177
+    },
+    {
+      "id": "dragalge",
+      "nameZh": "毒藻龙",
+      "nameEn": "Dragalge",
+      "singlesRank": 77,
+      "doublesRank": 178
+    },
+    {
+      "id": "feraligatr",
+      "nameZh": "大力鳄",
+      "nameEn": "Feraligatr",
+      "singlesRank": 188,
+      "doublesRank": 179
+    },
+    {
+      "id": "crabominable",
+      "nameZh": "好胜毛蟹",
+      "nameEn": "Crabominable",
+      "singlesRank": 228,
+      "doublesRank": 180
     },
     {
       "id": "decidueyehisui",
       "nameZh": "狙射树枭（洗翠的样子）",
       "nameEn": "Decidueye-Hisui",
-      "singlesRank": 179,
-      "doublesRank": 182
+      "singlesRank": 176,
+      "doublesRank": 181
     },
     {
-      "id": "machamp",
-      "nameZh": "怪力",
-      "nameEn": "Machamp",
-      "singlesRank": 211,
-      "doublesRank": 183
+      "id": "cryogonal",
+      "nameZh": "几何雪花",
+      "nameEn": "Cryogonal",
+      "singlesRank": 146,
+      "doublesRank": 182
     },
     {
       "id": "chesnaught",
       "nameZh": "布里卡隆",
       "nameEn": "Chesnaught",
-      "singlesRank": 166,
+      "singlesRank": 167,
+      "doublesRank": 183
+    },
+    {
+      "id": "chimecho",
+      "nameZh": "风铃铃",
+      "nameEn": "Chimecho",
+      "singlesRank": 157,
       "doublesRank": 184
     },
     {
-      "id": "mrmime",
-      "nameZh": "魔墙人偶",
-      "nameEn": "Mr. Mime",
-      "singlesRank": 266,
+      "id": "slowbrogalar",
+      "nameZh": "呆壳兽（伽勒尔的样子）",
+      "nameEn": "Slowbro-Galar",
+      "singlesRank": 144,
       "doublesRank": 185
     },
     {
-      "id": "mrrime",
-      "nameZh": "踏冰人偶",
-      "nameEn": "Mr. Rime",
-      "singlesRank": 244,
+      "id": "machamp",
+      "nameZh": "怪力",
+      "nameEn": "Machamp",
+      "singlesRank": 213,
       "doublesRank": 186
     },
     {
       "id": "taurospaldeablaze",
       "nameZh": "肯泰罗（帕底亚的样子·火炽种）",
       "nameEn": "Tauros-Paldea-Blaze",
-      "singlesRank": 101,
+      "singlesRank": 98,
       "doublesRank": 187
     },
     {
-      "id": "aggron",
-      "nameZh": "波士可多拉",
-      "nameEn": "Aggron",
-      "singlesRank": 134,
+      "id": "toxtricity",
+      "nameZh": "颤弦蝾螈（高调的样子）",
+      "nameEn": "Toxtricity",
+      "singlesRank": 141,
       "doublesRank": 188
     },
     {
-      "id": "slowbrogalar",
-      "nameZh": "呆壳兽（伽勒尔的样子）",
-      "nameEn": "Slowbro-Galar",
-      "singlesRank": 146,
+      "id": "mrmime",
+      "nameZh": "魔墙人偶",
+      "nameEn": "Mr. Mime",
+      "singlesRank": 266,
       "doublesRank": 189
     },
     {
@@ -1359,108 +1359,108 @@
       "doublesRank": 190
     },
     {
-      "id": "heliolisk",
-      "nameZh": "光电伞蜥",
-      "nameEn": "Heliolisk",
-      "singlesRank": 167,
+      "id": "mrrime",
+      "nameZh": "踏冰人偶",
+      "nameEn": "Mr. Rime",
+      "singlesRank": 249,
       "doublesRank": 191
     },
     {
-      "id": "clawitzer",
-      "nameZh": "钢炮臂虾",
-      "nameEn": "Clawitzer",
-      "singlesRank": 219,
+      "id": "houndoom",
+      "nameZh": "黑鲁加",
+      "nameEn": "Houndoom",
+      "singlesRank": 200,
       "doublesRank": 192
     },
     {
-      "id": "toxtricity",
-      "nameZh": "颤弦蝾螈（高调的样子）",
-      "nameEn": "Toxtricity",
-      "singlesRank": 138,
+      "id": "heliolisk",
+      "nameZh": "光电伞蜥",
+      "nameEn": "Heliolisk",
+      "singlesRank": 165,
       "doublesRank": 193
     },
     {
       "id": "salazzle",
       "nameZh": "焰后蜥",
       "nameEn": "Salazzle",
-      "singlesRank": 141,
+      "singlesRank": 136,
       "doublesRank": 194
+    },
+    {
+      "id": "clawitzer",
+      "nameZh": "钢炮臂虾",
+      "nameEn": "Clawitzer",
+      "singlesRank": 215,
+      "doublesRank": 195
     },
     {
       "id": "torterra",
       "nameZh": "土台龟",
       "nameEn": "Torterra",
       "singlesRank": 220,
-      "doublesRank": 195
-    },
-    {
-      "id": "houndoom",
-      "nameZh": "黑鲁加",
-      "nameEn": "Houndoom",
-      "singlesRank": 199,
       "doublesRank": 196
     },
     {
-      "id": "meowsticf",
-      "nameZh": "超能妙喵（雌性的样子）",
-      "nameEn": "Meowstic-F",
-      "singlesRank": 256,
+      "id": "noivern",
+      "nameZh": "音波龙",
+      "nameEn": "Noivern",
+      "singlesRank": 180,
       "doublesRank": 197
     },
     {
       "id": "emolga",
       "nameZh": "电飞鼠",
       "nameEn": "Emolga",
-      "singlesRank": 206,
+      "singlesRank": 205,
       "doublesRank": 198
     },
     {
-      "id": "toxicroak",
-      "nameZh": "毒骷蛙",
-      "nameEn": "Toxicroak",
-      "singlesRank": 241,
+      "id": "meowsticf",
+      "nameZh": "超能妙喵（雌性的样子）",
+      "nameEn": "Meowstic-F",
+      "singlesRank": 252,
       "doublesRank": 199
-    },
-    {
-      "id": "noivern",
-      "nameZh": "音波龙",
-      "nameEn": "Noivern",
-      "singlesRank": 177,
-      "doublesRank": 200
-    },
-    {
-      "id": "taurospaldeaaqua",
-      "nameZh": "肯泰罗（帕底亚的样子·水澜种）",
-      "nameEn": "Tauros-Paldea-Aqua",
-      "singlesRank": 233,
-      "doublesRank": 201
     },
     {
       "id": "vaporeon",
       "nameZh": "水伊布",
       "nameEn": "Vaporeon",
-      "singlesRank": 122,
-      "doublesRank": 202
+      "singlesRank": 125,
+      "doublesRank": 200
     },
     {
-      "id": "orthworm",
-      "nameZh": "拖拖蚓",
-      "nameEn": "Orthworm",
-      "singlesRank": 125,
-      "doublesRank": 203
+      "id": "toxicroak",
+      "nameZh": "毒骷蛙",
+      "nameEn": "Toxicroak",
+      "singlesRank": 239,
+      "doublesRank": 201
+    },
+    {
+      "id": "taurospaldeaaqua",
+      "nameZh": "肯泰罗（帕底亚的样子·水澜种）",
+      "nameEn": "Tauros-Paldea-Aqua",
+      "singlesRank": 234,
+      "doublesRank": 202
     },
     {
       "id": "emboar",
       "nameZh": "炎武王",
       "nameEn": "Emboar",
-      "singlesRank": 100,
+      "singlesRank": 104,
+      "doublesRank": 203
+    },
+    {
+      "id": "slowking",
+      "nameZh": "呆呆王",
+      "nameEn": "Slowking",
+      "singlesRank": 129,
       "doublesRank": 204
     },
     {
       "id": "scolipede",
       "nameZh": "蜈蚣王",
       "nameEn": "Scolipede",
-      "singlesRank": 102,
+      "singlesRank": 101,
       "doublesRank": 205
     },
     {
@@ -1471,584 +1471,584 @@
       "doublesRank": 206
     },
     {
-      "id": "reuniclus",
-      "nameZh": "人造细胞卵",
-      "nameEn": "Reuniclus",
-      "singlesRank": 149,
+      "id": "hydrapple",
+      "nameZh": "蜜集大蛇",
+      "nameEn": "Hydrapple",
+      "singlesRank": 214,
       "doublesRank": 207
     },
     {
       "id": "pikachu",
       "nameZh": "皮卡丘",
       "nameEn": "Pikachu",
-      "singlesRank": 198,
+      "singlesRank": 202,
       "doublesRank": 208
     },
     {
-      "id": "slowking",
-      "nameZh": "呆呆王",
-      "nameEn": "Slowking",
-      "singlesRank": 128,
+      "id": "orthworm",
+      "nameZh": "拖拖蚓",
+      "nameEn": "Orthworm",
+      "singlesRank": 127,
       "doublesRank": 209
     },
     {
-      "id": "hydrapple",
-      "nameZh": "蜜集大蛇",
-      "nameEn": "Hydrapple",
-      "singlesRank": 218,
+      "id": "reuniclus",
+      "nameZh": "人造细胞卵",
+      "nameEn": "Reuniclus",
+      "singlesRank": 155,
       "doublesRank": 210
     },
     {
       "id": "leafeon",
       "nameZh": "叶伊布",
       "nameEn": "Leafeon",
-      "singlesRank": 221,
+      "singlesRank": 222,
       "doublesRank": 211
-    },
-    {
-      "id": "florges",
-      "nameZh": "花洁夫人",
-      "nameEn": "Florges",
-      "singlesRank": 215,
-      "doublesRank": 212
     },
     {
       "id": "toxtricitylowkey",
       "nameZh": "颤弦蝾螈（低调的样子）",
       "nameEn": "Toxtricity-Low-Key",
       "singlesRank": 169,
+      "doublesRank": 212
+    },
+    {
+      "id": "espeon",
+      "nameZh": "太阳伊布",
+      "nameEn": "Espeon",
+      "singlesRank": 149,
       "doublesRank": 213
     },
     {
-      "id": "victreebel",
-      "nameZh": "大食花",
-      "nameEn": "Victreebel",
-      "singlesRank": 106,
+      "id": "persianalola",
+      "nameZh": "猫老大（阿罗拉的样子）",
+      "nameEn": "Persian-Alola",
+      "singlesRank": 196,
       "doublesRank": 214
     },
     {
       "id": "beartic",
       "nameZh": "冻原熊",
       "nameEn": "Beartic",
-      "singlesRank": 248,
+      "singlesRank": 246,
       "doublesRank": 215
-    },
-    {
-      "id": "espeon",
-      "nameZh": "太阳伊布",
-      "nameEn": "Espeon",
-      "singlesRank": 150,
-      "doublesRank": 216
-    },
-    {
-      "id": "trevenant",
-      "nameZh": "朽木妖",
-      "nameEn": "Trevenant",
-      "singlesRank": 235,
-      "doublesRank": 217
-    },
-    {
-      "id": "typhlosion",
-      "nameZh": "火暴兽",
-      "nameEn": "Typhlosion",
-      "singlesRank": 222,
-      "doublesRank": 218
     },
     {
       "id": "gourgeistsuper",
       "nameZh": "南瓜怪人（巨颗种）",
       "nameEn": "Gourgeist-Super",
-      "singlesRank": 249,
-      "doublesRank": 219
+      "singlesRank": 248,
+      "doublesRank": 216
     },
     {
-      "id": "luxray",
-      "nameZh": "伦琴猫",
-      "nameEn": "Luxray",
-      "singlesRank": 230,
-      "doublesRank": 220
+      "id": "florges",
+      "nameZh": "花洁夫人",
+      "nameEn": "Florges",
+      "singlesRank": 218,
+      "doublesRank": 217
     },
     {
-      "id": "persianalola",
-      "nameZh": "猫老大（阿罗拉的样子）",
-      "nameEn": "Persian-Alola",
-      "singlesRank": 192,
-      "doublesRank": 221
+      "id": "victreebel",
+      "nameZh": "大食花",
+      "nameEn": "Victreebel",
+      "singlesRank": 105,
+      "doublesRank": 218
     },
     {
       "id": "raichualola",
       "nameZh": "雷丘（阿罗拉的样子）",
       "nameEn": "Raichu-Alola",
-      "singlesRank": 261,
-      "doublesRank": 222
-    },
-    {
-      "id": "rampardos",
-      "nameZh": "战槌龙",
-      "nameEn": "Rampardos",
-      "singlesRank": 247,
-      "doublesRank": 223
-    },
-    {
-      "id": "lycanroc",
-      "nameZh": "鬃岩狼人",
-      "nameEn": "Lycanroc",
-      "singlesRank": 283,
-      "doublesRank": 224
-    },
-    {
-      "id": "flareon",
-      "nameZh": "火伊布",
-      "nameEn": "Flareon",
-      "singlesRank": 207,
-      "doublesRank": 225
-    },
-    {
-      "id": "perrserker",
-      "nameZh": "喵头目",
-      "nameEn": "Perrserker",
-      "singlesRank": 264,
-      "doublesRank": 226
+      "singlesRank": 262,
+      "doublesRank": 219
     },
     {
       "id": "avalugghisui",
       "nameZh": "冰岩怪（洗翠的样子）",
       "nameEn": "Avalugg-Hisui",
       "singlesRank": 226,
+      "doublesRank": 220
+    },
+    {
+      "id": "trevenant",
+      "nameZh": "朽木妖",
+      "nameEn": "Trevenant",
+      "singlesRank": 232,
+      "doublesRank": 221
+    },
+    {
+      "id": "luxray",
+      "nameZh": "伦琴猫",
+      "nameEn": "Luxray",
+      "singlesRank": 229,
+      "doublesRank": 222
+    },
+    {
+      "id": "typhlosion",
+      "nameZh": "火暴兽",
+      "nameEn": "Typhlosion",
+      "singlesRank": 221,
+      "doublesRank": 223
+    },
+    {
+      "id": "rampardos",
+      "nameZh": "战槌龙",
+      "nameEn": "Rampardos",
+      "singlesRank": 245,
+      "doublesRank": 224
+    },
+    {
+      "id": "flareon",
+      "nameZh": "火伊布",
+      "nameEn": "Flareon",
+      "singlesRank": 208,
+      "doublesRank": 225
+    },
+    {
+      "id": "rotomfrost",
+      "nameZh": "结冰洛托姆",
+      "nameEn": "Rotom-Frost",
+      "singlesRank": 223,
+      "doublesRank": 226
+    },
+    {
+      "id": "perrserker",
+      "nameZh": "喵头目",
+      "nameEn": "Perrserker",
+      "singlesRank": 258,
       "doublesRank": 227
     },
     {
-      "id": "garganacl",
-      "nameZh": "盐石巨灵",
-      "nameEn": "Garganacl",
-      "singlesRank": 214,
+      "id": "lycanroc",
+      "nameZh": "鬃岩狼人",
+      "nameEn": "Lycanroc",
+      "singlesRank": 279,
       "doublesRank": 228
     },
     {
       "id": "pinsir",
       "nameZh": "凯罗斯",
       "nameEn": "Pinsir",
-      "singlesRank": 195,
+      "singlesRank": 192,
       "doublesRank": 229
     },
     {
-      "id": "rotomfrost",
-      "nameZh": "结冰洛托姆",
-      "nameEn": "Rotom-Frost",
-      "singlesRank": 225,
+      "id": "pangoro",
+      "nameZh": "霸道熊猫",
+      "nameEn": "Pangoro",
+      "singlesRank": 233,
       "doublesRank": 230
+    },
+    {
+      "id": "quaquaval",
+      "nameZh": "狂欢浪舞鸭",
+      "nameEn": "Quaquaval",
+      "singlesRank": 171,
+      "doublesRank": 231
+    },
+    {
+      "id": "gourgeistsmall",
+      "nameZh": "南瓜怪人（小颗种）",
+      "nameEn": "Gourgeist-Small",
+      "singlesRank": 277,
+      "doublesRank": 232
+    },
+    {
+      "id": "garganacl",
+      "nameZh": "盐石巨灵",
+      "nameEn": "Garganacl",
+      "singlesRank": 217,
+      "doublesRank": 233
     },
     {
       "id": "sharpedo",
       "nameZh": "巨牙鲨",
       "nameEn": "Sharpedo",
       "singlesRank": 162,
-      "doublesRank": 231
-    },
-    {
-      "id": "quaquaval",
-      "nameZh": "狂欢浪舞鸭",
-      "nameEn": "Quaquaval",
-      "singlesRank": 172,
-      "doublesRank": 232
-    },
-    {
-      "id": "seviper",
-      "nameZh": "饭匙蛇",
-      "nameEn": "Seviper",
-      "singlesRank": 187,
-      "doublesRank": 233
-    },
-    {
-      "id": "pangoro",
-      "nameZh": "霸道熊猫",
-      "nameEn": "Pangoro",
-      "singlesRank": 231,
       "doublesRank": 234
-    },
-    {
-      "id": "gourgeistsmall",
-      "nameZh": "南瓜怪人（小颗种）",
-      "nameEn": "Gourgeist-Small",
-      "singlesRank": 275,
-      "doublesRank": 235
-    },
-    {
-      "id": "pidgeot",
-      "nameZh": "大比鸟",
-      "nameEn": "Pidgeot",
-      "singlesRank": 186,
-      "doublesRank": 236
     },
     {
       "id": "vileplume",
       "nameZh": "霸王花",
       "nameEn": "Vileplume",
       "singlesRank": 174,
-      "doublesRank": 237
+      "doublesRank": 235
     },
     {
-      "id": "zoroark",
-      "nameZh": "索罗亚克",
-      "nameEn": "Zoroark",
-      "singlesRank": 213,
-      "doublesRank": 238
+      "id": "morpeko",
+      "nameZh": "莫鲁贝可",
+      "nameEn": "Morpeko",
+      "singlesRank": 197,
+      "doublesRank": 236
+    },
+    {
+      "id": "pidgeot",
+      "nameZh": "大比鸟",
+      "nameEn": "Pidgeot",
+      "singlesRank": 190,
+      "doublesRank": 237
     },
     {
       "id": "falinks",
       "nameZh": "列阵兵",
       "nameEn": "Falinks",
-      "singlesRank": 257,
+      "singlesRank": 254,
+      "doublesRank": 238
+    },
+    {
+      "id": "zoroark",
+      "nameZh": "索罗亚克",
+      "nameEn": "Zoroark",
+      "singlesRank": 211,
       "doublesRank": 239
     },
     {
-      "id": "arbok",
-      "nameZh": "阿柏怪",
-      "nameEn": "Arbok",
-      "singlesRank": 246,
+      "id": "seviper",
+      "nameZh": "饭匙蛇",
+      "nameEn": "Seviper",
+      "singlesRank": 185,
       "doublesRank": 240
-    },
-    {
-      "id": "goodra",
-      "nameZh": "黏美龙",
-      "nameEn": "Goodra",
-      "singlesRank": 190,
-      "doublesRank": 241
     },
     {
       "id": "toucannon",
       "nameZh": "铳嘴大鸟",
       "nameEn": "Toucannon",
       "singlesRank": 112,
-      "doublesRank": 242
-    },
-    {
-      "id": "wigglytuff",
-      "nameZh": "胖可丁",
-      "nameEn": "Wigglytuff",
-      "singlesRank": 238,
-      "doublesRank": 243
-    },
-    {
-      "id": "slurpuff",
-      "nameZh": "胖甜妮",
-      "nameEn": "Slurpuff",
-      "singlesRank": 131,
-      "doublesRank": 244
+      "doublesRank": 241
     },
     {
       "id": "roserade",
       "nameZh": "罗丝雷朵",
       "nameEn": "Roserade",
       "singlesRank": 181,
-      "doublesRank": 245
+      "doublesRank": 242
     },
     {
-      "id": "morpeko",
-      "nameZh": "莫鲁贝可",
-      "nameEn": "Morpeko",
-      "singlesRank": 204,
-      "doublesRank": 246
+      "id": "goodra",
+      "nameZh": "黏美龙",
+      "nameEn": "Goodra",
+      "singlesRank": 187,
+      "doublesRank": 243
     },
     {
-      "id": "polteageist",
-      "nameZh": "怖思壶",
-      "nameEn": "Polteageist",
-      "singlesRank": 107,
-      "doublesRank": 247
+      "id": "arbok",
+      "nameZh": "阿柏怪",
+      "nameEn": "Arbok",
+      "singlesRank": 247,
+      "doublesRank": 244
     },
     {
       "id": "diggersby",
       "nameZh": "掘地兔",
       "nameEn": "Diggersby",
       "singlesRank": 123,
+      "doublesRank": 245
+    },
+    {
+      "id": "polteageist",
+      "nameZh": "怖思壶",
+      "nameEn": "Polteageist",
+      "singlesRank": 109,
+      "doublesRank": 246
+    },
+    {
+      "id": "slurpuff",
+      "nameZh": "胖甜妮",
+      "nameEn": "Slurpuff",
+      "singlesRank": 134,
+      "doublesRank": 247
+    },
+    {
+      "id": "wigglytuff",
+      "nameZh": "胖可丁",
+      "nameEn": "Wigglytuff",
+      "singlesRank": 241,
       "doublesRank": 248
+    },
+    {
+      "id": "musharna",
+      "nameZh": "梦梦蚀",
+      "nameEn": "Musharna",
+      "singlesRank": 257,
+      "doublesRank": 249
     },
     {
       "id": "gourgeist",
       "nameZh": "南瓜怪人（中颗种）",
       "nameEn": "Gourgeist",
-      "singlesRank": 280,
-      "doublesRank": 249
+      "singlesRank": 283,
+      "doublesRank": 250
     },
     {
       "id": "dedenne",
       "nameZh": "咚咚鼠",
       "nameEn": "Dedenne",
       "singlesRank": 259,
-      "doublesRank": 250
+      "doublesRank": 251
     },
     {
       "id": "squawkabilly",
       "nameZh": "怒鹦哥",
       "nameEn": "Squawkabilly",
-      "singlesRank": 253,
-      "doublesRank": 251
-    },
-    {
-      "id": "musharna",
-      "nameZh": "梦梦蚀",
-      "nameEn": "Musharna",
-      "singlesRank": 258,
+      "singlesRank": 251,
       "doublesRank": 252
-    },
-    {
-      "id": "sandaconda",
-      "nameZh": "沙螺蟒",
-      "nameEn": "Sandaconda",
-      "singlesRank": 237,
-      "doublesRank": 253
     },
     {
       "id": "tyrantrum",
       "nameZh": "怪颚龙",
       "nameEn": "Tyrantrum",
-      "singlesRank": 245,
+      "singlesRank": 243,
+      "doublesRank": 253
+    },
+    {
+      "id": "sandaconda",
+      "nameZh": "沙螺蟒",
+      "nameEn": "Sandaconda",
+      "singlesRank": 235,
       "doublesRank": 254
-    },
-    {
-      "id": "swalot",
-      "nameZh": "吞食兽",
-      "nameEn": "Swalot",
-      "singlesRank": 255,
-      "doublesRank": 255
-    },
-    {
-      "id": "furfrou",
-      "nameZh": "多丽米亚",
-      "nameEn": "Furfrou",
-      "singlesRank": 251,
-      "doublesRank": 256
-    },
-    {
-      "id": "squawkabillyyellow",
-      "nameZh": "怒鹦哥（黄羽毛）",
-      "nameEn": "Squawkabilly-Yellow",
-      "singlesRank": 252,
-      "doublesRank": 257
-    },
-    {
-      "id": "decidueye",
-      "nameZh": "狙射树枭",
-      "nameEn": "Decidueye",
-      "singlesRank": 227,
-      "doublesRank": 258
-    },
-    {
-      "id": "bastiodon",
-      "nameZh": "护城龙",
-      "nameEn": "Bastiodon",
-      "singlesRank": 239,
-      "doublesRank": 259
     },
     {
       "id": "ariados",
       "nameZh": "阿利多斯",
       "nameEn": "Ariados",
-      "singlesRank": 208,
-      "doublesRank": 260
+      "singlesRank": 209,
+      "doublesRank": 255
     },
     {
       "id": "rotommow",
       "nameZh": "切割洛托姆",
       "nameEn": "Rotom-Mow",
-      "singlesRank": 203,
-      "doublesRank": 261
+      "singlesRank": 206,
+      "doublesRank": 256
     },
     {
-      "id": "gogoat",
-      "nameZh": "坐骑山羊",
-      "nameEn": "Gogoat",
-      "singlesRank": 276,
-      "doublesRank": 262
+      "id": "decidueye",
+      "nameZh": "狙射树枭",
+      "nameEn": "Decidueye",
+      "singlesRank": 230,
+      "doublesRank": 257
+    },
+    {
+      "id": "bastiodon",
+      "nameZh": "护城龙",
+      "nameEn": "Bastiodon",
+      "singlesRank": 236,
+      "doublesRank": 258
+    },
+    {
+      "id": "squawkabillyyellow",
+      "nameZh": "怒鹦哥（黄羽毛）",
+      "nameEn": "Squawkabilly-Yellow",
+      "singlesRank": 256,
+      "doublesRank": 259
     },
     {
       "id": "barbaracle",
       "nameZh": "龟足巨铠",
       "nameEn": "Barbaracle",
-      "singlesRank": 183,
-      "doublesRank": 263
-    },
-    {
-      "id": "passimian",
-      "nameZh": "投掷猴",
-      "nameEn": "Passimian",
-      "singlesRank": 263,
-      "doublesRank": 264
+      "singlesRank": 186,
+      "doublesRank": 260
     },
     {
       "id": "avalugg",
       "nameZh": "冰岩怪",
       "nameEn": "Avalugg",
-      "singlesRank": 229,
-      "doublesRank": 265
+      "singlesRank": 227,
+      "doublesRank": 261
     },
     {
-      "id": "persian",
-      "nameZh": "猫老大",
-      "nameEn": "Persian",
-      "singlesRank": 286,
-      "doublesRank": 266
-    },
-    {
-      "id": "stunfisk",
-      "nameZh": "泥巴鱼",
-      "nameEn": "Stunfisk",
-      "singlesRank": 243,
-      "doublesRank": 267
-    },
-    {
-      "id": "thievul",
-      "nameZh": "猾大狐",
-      "nameEn": "Thievul",
-      "singlesRank": 268,
-      "doublesRank": 268
+      "id": "swalot",
+      "nameZh": "吞食兽",
+      "nameEn": "Swalot",
+      "singlesRank": 260,
+      "doublesRank": 262
     },
     {
       "id": "flapple",
       "nameZh": "苹裹龙",
       "nameEn": "Flapple",
-      "singlesRank": 281,
-      "doublesRank": 269
+      "singlesRank": 282,
+      "doublesRank": 263
     },
     {
-      "id": "lycanrocmidnight",
-      "nameZh": "鬃岩狼人（黑夜的样子）",
-      "nameEn": "Lycanroc-Midnight",
-      "singlesRank": 265,
-      "doublesRank": 270
+      "id": "thievul",
+      "nameZh": "猾大狐",
+      "nameEn": "Thievul",
+      "singlesRank": 267,
+      "doublesRank": 264
+    },
+    {
+      "id": "passimian",
+      "nameZh": "投掷猴",
+      "nameEn": "Passimian",
+      "singlesRank": 264,
+      "doublesRank": 265
+    },
+    {
+      "id": "gogoat",
+      "nameZh": "坐骑山羊",
+      "nameEn": "Gogoat",
+      "singlesRank": 278,
+      "doublesRank": 266
+    },
+    {
+      "id": "furfrou",
+      "nameZh": "多丽米亚",
+      "nameEn": "Furfrou",
+      "singlesRank": 253,
+      "doublesRank": 267
+    },
+    {
+      "id": "stunfisk",
+      "nameZh": "泥巴鱼",
+      "nameEn": "Stunfisk",
+      "singlesRank": 244,
+      "doublesRank": 268
     },
     {
       "id": "gourgeistlarge",
       "nameZh": "南瓜怪人（大颗种）",
       "nameEn": "Gourgeist-Large",
-      "singlesRank": 287,
-      "doublesRank": 271
+      "singlesRank": 286,
+      "doublesRank": 269
     },
     {
       "id": "farfetchd",
       "nameZh": "大葱鸭",
       "nameEn": "Farfetch’d",
-      "singlesRank": 277,
-      "doublesRank": 272
+      "singlesRank": 273,
+      "doublesRank": 270
     },
     {
-      "id": "watchog",
-      "nameZh": "步哨鼠",
-      "nameEn": "Watchog",
-      "singlesRank": 267,
-      "doublesRank": 273
+      "id": "persian",
+      "nameZh": "猫老大",
+      "nameEn": "Persian",
+      "singlesRank": 287,
+      "doublesRank": 271
     },
     {
       "id": "rotomfan",
       "nameZh": "旋转洛托姆",
       "nameEn": "Rotom-Fan",
-      "singlesRank": 223,
-      "doublesRank": 274
-    },
-    {
-      "id": "qwilfish",
-      "nameZh": "千针鱼",
-      "nameEn": "Qwilfish",
-      "singlesRank": 250,
-      "doublesRank": 275
+      "singlesRank": 225,
+      "doublesRank": 272
     },
     {
       "id": "appletun",
       "nameZh": "丰蜜龙",
       "nameEn": "Appletun",
-      "singlesRank": 272,
-      "doublesRank": 276
+      "singlesRank": 271,
+      "doublesRank": 273
+    },
+    {
+      "id": "lycanrocmidnight",
+      "nameZh": "鬃岩狼人（黑夜的样子）",
+      "nameEn": "Lycanroc-Midnight",
+      "singlesRank": 263,
+      "doublesRank": 274
+    },
+    {
+      "id": "watchog",
+      "nameZh": "步哨鼠",
+      "nameEn": "Watchog",
+      "singlesRank": 274,
+      "doublesRank": 275
     },
     {
       "id": "tauros",
       "nameZh": "肯泰罗",
       "nameEn": "Tauros",
-      "singlesRank": 274,
-      "doublesRank": 277
-    },
-    {
-      "id": "garbodor",
-      "nameZh": "灰尘山",
-      "nameEn": "Garbodor",
-      "singlesRank": 273,
-      "doublesRank": 278
-    },
-    {
-      "id": "taurospaldeacombat",
-      "nameZh": "肯泰罗（帕底亚的样子·斗战种）",
-      "nameEn": "Tauros-Paldea-Combat",
-      "singlesRank": 288,
-      "doublesRank": 279
-    },
-    {
-      "id": "samurott",
-      "nameZh": "大剑鬼",
-      "nameEn": "Samurott",
-      "singlesRank": 260,
-      "doublesRank": 280
-    },
-    {
-      "id": "simipour",
-      "nameZh": "冷水猿",
-      "nameEn": "Simipour",
-      "singlesRank": 269,
-      "doublesRank": 281
+      "singlesRank": 268,
+      "doublesRank": 276
     },
     {
       "id": "rotom",
       "nameZh": "洛托姆",
       "nameEn": "Rotom",
       "singlesRank": 284,
-      "doublesRank": 282
+      "doublesRank": 277
     },
     {
-      "id": "simisage",
-      "nameZh": "花椰猿",
-      "nameEn": "Simisage",
-      "singlesRank": 278,
-      "doublesRank": 283
+      "id": "qwilfish",
+      "nameZh": "千针鱼",
+      "nameEn": "Qwilfish",
+      "singlesRank": 250,
+      "doublesRank": 278
+    },
+    {
+      "id": "garbodor",
+      "nameZh": "灰尘山",
+      "nameEn": "Garbodor",
+      "singlesRank": 272,
+      "doublesRank": 279
+    },
+    {
+      "id": "simipour",
+      "nameZh": "冷水猿",
+      "nameEn": "Simipour",
+      "singlesRank": 270,
+      "doublesRank": 280
+    },
+    {
+      "id": "samurott",
+      "nameZh": "大剑鬼",
+      "nameEn": "Samurott",
+      "singlesRank": 261,
+      "doublesRank": 281
     },
     {
       "id": "mabosstiff",
       "nameZh": "獒教父",
       "nameEn": "Mabosstiff",
-      "singlesRank": 271,
-      "doublesRank": 284
-    },
-    {
-      "id": "simisear",
-      "nameZh": "爆香猿",
-      "nameEn": "Simisear",
-      "singlesRank": 282,
-      "doublesRank": 285
-    },
-    {
-      "id": "castform",
-      "nameZh": "飘浮泡泡",
-      "nameEn": "Castform",
-      "singlesRank": 285,
-      "doublesRank": 286
+      "singlesRank": 269,
+      "doublesRank": 282
     },
     {
       "id": "forretress",
       "nameZh": "佛烈托斯",
       "nameEn": "Forretress",
       "singlesRank": 189,
+      "doublesRank": 283
+    },
+    {
+      "id": "taurospaldeacombat",
+      "nameZh": "肯泰罗（帕底亚的样子·斗战种）",
+      "nameEn": "Tauros-Paldea-Combat",
+      "singlesRank": 288,
+      "doublesRank": 284
+    },
+    {
+      "id": "castform",
+      "nameZh": "飘浮泡泡",
+      "nameEn": "Castform",
+      "singlesRank": 285,
+      "doublesRank": 285
+    },
+    {
+      "id": "simisear",
+      "nameZh": "爆香猿",
+      "nameEn": "Simisear",
+      "singlesRank": 281,
+      "doublesRank": 286
+    },
+    {
+      "id": "simisage",
+      "nameZh": "花椰猿",
+      "nameEn": "Simisage",
+      "singlesRank": 280,
       "doublesRank": 287
     },
     {
       "id": "stunfiskgalar",
       "nameZh": "泥巴鱼（伽勒尔的样子）",
       "nameEn": "Stunfisk-Galar",
-      "singlesRank": 254,
+      "singlesRank": 255,
       "doublesRank": 288
     }
   ],
   "pureRankings": {
     "season": "M-9",
     "regulation": "M-D",
-    "generatedAt": "2026-12-09T23:39:07.614Z",
+    "generatedAt": "2026-12-11T12:21:50.656Z",
     "singles": [
       {
         "id": "primarina",
@@ -2099,16 +2099,16 @@
         "nameZh": "魔幻假面喵"
       },
       {
-        "id": "hippowdon",
-        "position": 9,
-        "nameEn": "Hippowdon",
-        "nameZh": "河马兽"
-      },
-      {
         "id": "dragonite",
-        "position": 10,
+        "position": 9,
         "nameEn": "Dragonite",
         "nameZh": "快龙"
+      },
+      {
+        "id": "hippowdon",
+        "position": 10,
+        "nameEn": "Hippowdon",
+        "nameZh": "河马兽"
       },
       {
         "id": "latias",
@@ -2135,40 +2135,40 @@
         "nameZh": "钢铠鸦"
       },
       {
-        "id": "basculegion",
-        "position": 15,
-        "nameEn": "Basculegion",
-        "nameZh": "幽尾玄鱼♂"
-      },
-      {
         "id": "charizard",
-        "position": 16,
+        "position": 15,
         "nameEn": "Charizard",
         "nameZh": "喷火龙"
       },
       {
-        "id": "gliscor",
-        "position": 17,
-        "nameEn": "Gliscor",
-        "nameZh": "天蝎王"
+        "id": "basculegion",
+        "position": 16,
+        "nameEn": "Basculegion",
+        "nameZh": "幽尾玄鱼♂"
       },
       {
         "id": "lucario",
-        "position": 18,
+        "position": 17,
         "nameEn": "Lucario",
         "nameZh": "路卡利欧"
       },
       {
-        "id": "regieleki",
-        "position": 19,
-        "nameEn": "Regieleki",
-        "nameZh": "雷吉艾勒奇"
+        "id": "gliscor",
+        "position": 18,
+        "nameEn": "Gliscor",
+        "nameZh": "天蝎王"
       },
       {
         "id": "gyarados",
-        "position": 20,
+        "position": 19,
         "nameEn": "Gyarados",
         "nameZh": "暴鲤龙"
+      },
+      {
+        "id": "regieleki",
+        "position": 20,
+        "nameEn": "Regieleki",
+        "nameZh": "雷吉艾勒奇"
       },
       {
         "id": "gholdengo",
@@ -2177,34 +2177,34 @@
         "nameZh": "赛富豪"
       },
       {
-        "id": "greninjabond",
-        "position": 22,
-        "nameEn": "Greninja-Bond",
-        "nameZh": "甲贺忍蛙（特性“牵绊变身”）"
-      },
-      {
         "id": "metagross",
-        "position": 23,
+        "position": 22,
         "nameEn": "Metagross",
         "nameZh": "巨金怪"
       },
       {
         "id": "cinderace",
-        "position": 24,
+        "position": 23,
         "nameEn": "Cinderace",
         "nameZh": "闪焰王牌"
       },
       {
-        "id": "zangoose",
-        "position": 25,
-        "nameEn": "Zangoose",
-        "nameZh": "猫鼬斩"
+        "id": "greninjabond",
+        "position": 24,
+        "nameEn": "Greninja-Bond",
+        "nameZh": "甲贺忍蛙（特性“牵绊变身”）"
       },
       {
         "id": "baxcalibur",
-        "position": 26,
+        "position": 25,
         "nameEn": "Baxcalibur",
         "nameZh": "戟脊龙"
+      },
+      {
+        "id": "gengar",
+        "position": 26,
+        "nameEn": "Gengar",
+        "nameZh": "耿鬼"
       },
       {
         "id": "aegislash",
@@ -2213,16 +2213,16 @@
         "nameZh": "坚盾剑怪"
       },
       {
-        "id": "blaziken",
+        "id": "zangoose",
         "position": 28,
-        "nameEn": "Blaziken",
-        "nameZh": "火焰鸡"
+        "nameEn": "Zangoose",
+        "nameZh": "猫鼬斩"
       },
       {
-        "id": "gengar",
+        "id": "blaziken",
         "position": 29,
-        "nameEn": "Gengar",
-        "nameZh": "耿鬼"
+        "nameEn": "Blaziken",
+        "nameZh": "火焰鸡"
       },
       {
         "id": "dondozo",
@@ -2231,22 +2231,22 @@
         "nameZh": "吃吼霸"
       },
       {
-        "id": "tyranitar",
-        "position": 31,
-        "nameEn": "Tyranitar",
-        "nameZh": "班基拉斯"
-      },
-      {
         "id": "meganium",
-        "position": 32,
+        "position": 31,
         "nameEn": "Meganium",
         "nameZh": "大竺葵"
       },
       {
         "id": "mawile",
-        "position": 33,
+        "position": 32,
         "nameEn": "Mawile",
         "nameZh": "大嘴娃"
+      },
+      {
+        "id": "tyranitar",
+        "position": 33,
+        "nameEn": "Tyranitar",
+        "nameZh": "班基拉斯"
       },
       {
         "id": "rotomwash",
@@ -2303,16 +2303,16 @@
         "nameZh": "晶光花"
       },
       {
-        "id": "slowkinggalar",
-        "position": 43,
-        "nameEn": "Slowking-Galar",
-        "nameZh": "呆呆王（伽勒尔的样子）"
-      },
-      {
         "id": "sneasler",
-        "position": 44,
+        "position": 43,
         "nameEn": "Sneasler",
         "nameZh": "大狃拉"
+      },
+      {
+        "id": "slowkinggalar",
+        "position": 44,
+        "nameEn": "Slowking-Galar",
+        "nameZh": "呆呆王（伽勒尔的样子）"
       },
       {
         "id": "ceruledge",
@@ -2321,40 +2321,40 @@
         "nameZh": "苍炎刃鬼"
       },
       {
-        "id": "porygonz",
-        "position": 46,
-        "nameEn": "Porygon-Z",
-        "nameZh": "多边兽乙型"
-      },
-      {
-        "id": "grimmsnarl",
-        "position": 47,
-        "nameEn": "Grimmsnarl",
-        "nameZh": "长毛巨魔"
-      },
-      {
         "id": "swampert",
-        "position": 48,
+        "position": 46,
         "nameEn": "Swampert",
         "nameZh": "巨沼怪"
       },
       {
+        "id": "porygonz",
+        "position": 47,
+        "nameEn": "Porygon-Z",
+        "nameZh": "多边兽乙型"
+      },
+      {
         "id": "staraptor",
-        "position": 49,
+        "position": 48,
         "nameEn": "Staraptor",
         "nameZh": "姆克鹰"
       },
       {
-        "id": "floetteeternal",
-        "position": 50,
-        "nameEn": "Floette-Eternal",
-        "nameZh": "花叶蒂（永恒之花）"
+        "id": "grimmsnarl",
+        "position": 49,
+        "nameEn": "Grimmsnarl",
+        "nameZh": "长毛巨魔"
       },
       {
         "id": "milotic",
-        "position": 51,
+        "position": 50,
         "nameEn": "Milotic",
         "nameZh": "美纳斯"
+      },
+      {
+        "id": "floetteeternal",
+        "position": 51,
+        "nameEn": "Floette-Eternal",
+        "nameZh": "花叶蒂（永恒之花）"
       },
       {
         "id": "clefable",
@@ -2363,16 +2363,16 @@
         "nameZh": "皮可西"
       },
       {
-        "id": "raichu",
-        "position": 53,
-        "nameEn": "Raichu",
-        "nameZh": "雷丘"
-      },
-      {
         "id": "skeledirge",
-        "position": 54,
+        "position": 53,
         "nameEn": "Skeledirge",
         "nameZh": "骨纹巨声鳄"
+      },
+      {
+        "id": "raichu",
+        "position": 54,
+        "nameEn": "Raichu",
+        "nameZh": "雷丘"
       },
       {
         "id": "dragapult",
@@ -2435,46 +2435,46 @@
         "nameZh": "巴布土拨"
       },
       {
-        "id": "snorlax",
-        "position": 65,
-        "nameEn": "Snorlax",
-        "nameZh": "卡比兽"
-      },
-      {
-        "id": "terrakion",
-        "position": 66,
-        "nameEn": "Terrakion",
-        "nameZh": "代拉基翁"
-      },
-      {
-        "id": "samurotthisui",
-        "position": 67,
-        "nameEn": "Samurott-Hisui",
-        "nameZh": "大剑鬼（洗翠的样子）"
-      },
-      {
         "id": "registeel",
-        "position": 68,
+        "position": 65,
         "nameEn": "Registeel",
         "nameZh": "雷吉斯奇鲁"
       },
       {
-        "id": "skarmory",
+        "id": "snorlax",
+        "position": 66,
+        "nameEn": "Snorlax",
+        "nameZh": "卡比兽"
+      },
+      {
+        "id": "empoleon",
+        "position": 67,
+        "nameEn": "Empoleon",
+        "nameZh": "帝王拿波"
+      },
+      {
+        "id": "samurotthisui",
+        "position": 68,
+        "nameEn": "Samurott-Hisui",
+        "nameZh": "大剑鬼（洗翠的样子）"
+      },
+      {
+        "id": "terrakion",
         "position": 69,
+        "nameEn": "Terrakion",
+        "nameZh": "代拉基翁"
+      },
+      {
+        "id": "skarmory",
+        "position": 70,
         "nameEn": "Skarmory",
         "nameZh": "盔甲鸟"
       },
       {
         "id": "sylveon",
-        "position": 70,
+        "position": 71,
         "nameEn": "Sylveon",
         "nameZh": "仙子伊布"
-      },
-      {
-        "id": "empoleon",
-        "position": 71,
-        "nameEn": "Empoleon",
-        "nameZh": "帝王拿波"
       },
       {
         "id": "pelipper",
@@ -2489,22 +2489,22 @@
         "nameZh": "雷吉艾斯"
       },
       {
-        "id": "tatsugiri",
-        "position": 74,
-        "nameEn": "Tatsugiri",
-        "nameZh": "米立龙（上弓姿势）"
-      },
-      {
         "id": "scovillain",
-        "position": 75,
+        "position": 74,
         "nameEn": "Scovillain",
         "nameZh": "狠辣椒"
       },
       {
         "id": "ditto",
-        "position": 76,
+        "position": 75,
         "nameEn": "Ditto",
         "nameZh": "百变怪"
+      },
+      {
+        "id": "tatsugiri",
+        "position": 76,
+        "nameEn": "Tatsugiri",
+        "nameZh": "米立龙（上弓姿势）"
       },
       {
         "id": "dragalge",
@@ -2513,16 +2513,16 @@
         "nameZh": "毒藻龙"
       },
       {
-        "id": "regidrago",
-        "position": 78,
-        "nameEn": "Regidrago",
-        "nameZh": "雷吉铎拉戈"
-      },
-      {
         "id": "annihilape",
-        "position": 79,
+        "position": 78,
         "nameEn": "Annihilape",
         "nameZh": "弃世猴"
+      },
+      {
+        "id": "regidrago",
+        "position": 79,
+        "nameEn": "Regidrago",
+        "nameZh": "雷吉铎拉戈"
       },
       {
         "id": "azumarill",
@@ -2537,16 +2537,16 @@
         "nameZh": "水箭龟"
       },
       {
-        "id": "excadrill",
-        "position": 82,
-        "nameEn": "Excadrill",
-        "nameZh": "龙头地鼠"
-      },
-      {
         "id": "zoroarkhisui",
-        "position": 83,
+        "position": 82,
         "nameEn": "Zoroark-Hisui",
         "nameZh": "索罗亚克（洗翠的样子）"
+      },
+      {
+        "id": "excadrill",
+        "position": 83,
+        "nameEn": "Excadrill",
+        "nameZh": "龙头地鼠"
       },
       {
         "id": "delphox",
@@ -2555,34 +2555,34 @@
         "nameZh": "妖火红狐"
       },
       {
-        "id": "sableye",
-        "position": 85,
-        "nameEn": "Sableye",
-        "nameZh": "勾魂眼"
-      },
-      {
         "id": "banette",
-        "position": 86,
+        "position": 85,
         "nameEn": "Banette",
         "nameZh": "诅咒娃娃"
       },
       {
-        "id": "bellibolt",
+        "id": "sableye",
+        "position": 86,
+        "nameEn": "Sableye",
+        "nameZh": "勾魂眼"
+      },
+      {
+        "id": "vanilluxe",
         "position": 87,
+        "nameEn": "Vanilluxe",
+        "nameZh": "双倍多多冰"
+      },
+      {
+        "id": "bellibolt",
+        "position": 88,
         "nameEn": "Bellibolt",
         "nameZh": "电肚蛙"
       },
       {
         "id": "hatterene",
-        "position": 88,
+        "position": 89,
         "nameEn": "Hatterene",
         "nameZh": "布莉姆温"
-      },
-      {
-        "id": "vanilluxe",
-        "position": 89,
-        "nameEn": "Vanilluxe",
-        "nameZh": "双倍多多冰"
       },
       {
         "id": "gallade",
@@ -2603,64 +2603,64 @@
         "nameZh": "劈斧螳螂"
       },
       {
-        "id": "absol",
-        "position": 93,
-        "nameEn": "Absol",
-        "nameZh": "阿勃梭鲁"
-      },
-      {
         "id": "cobalion",
-        "position": 94,
+        "position": 93,
         "nameEn": "Cobalion",
         "nameZh": "勾帕路翁"
       },
       {
-        "id": "kangaskhan",
-        "position": 95,
-        "nameEn": "Kangaskhan",
-        "nameZh": "袋兽"
+        "id": "absol",
+        "position": 94,
+        "nameEn": "Absol",
+        "nameZh": "阿勃梭鲁"
       },
       {
         "id": "froslass",
-        "position": 96,
+        "position": 95,
         "nameEn": "Froslass",
         "nameZh": "雪妖女"
       },
       {
-        "id": "araquanid",
-        "position": 97,
-        "nameEn": "Araquanid",
-        "nameZh": "滴蛛霸"
-      },
-      {
         "id": "espathra",
-        "position": 98,
+        "position": 96,
         "nameEn": "Espathra",
         "nameZh": "超能艳鸵"
       },
       {
-        "id": "whimsicott",
-        "position": 99,
-        "nameEn": "Whimsicott",
-        "nameZh": "风妖精"
-      },
-      {
-        "id": "emboar",
-        "position": 100,
-        "nameEn": "Emboar",
-        "nameZh": "炎武王"
+        "id": "kangaskhan",
+        "position": 97,
+        "nameEn": "Kangaskhan",
+        "nameZh": "袋兽"
       },
       {
         "id": "taurospaldeablaze",
-        "position": 101,
+        "position": 98,
         "nameEn": "Tauros-Paldea-Blaze",
         "nameZh": "肯泰罗（帕底亚的样子·火炽种）"
       },
       {
+        "id": "araquanid",
+        "position": 99,
+        "nameEn": "Araquanid",
+        "nameZh": "滴蛛霸"
+      },
+      {
+        "id": "whimsicott",
+        "position": 100,
+        "nameEn": "Whimsicott",
+        "nameZh": "风妖精"
+      },
+      {
         "id": "scolipede",
-        "position": 102,
+        "position": 101,
         "nameEn": "Scolipede",
         "nameZh": "蜈蚣王"
+      },
+      {
+        "id": "incineroar",
+        "position": 102,
+        "nameEn": "Incineroar",
+        "nameZh": "炽焰咆哮虎"
       },
       {
         "id": "conkeldurr",
@@ -2669,40 +2669,40 @@
         "nameZh": "修建老匠"
       },
       {
-        "id": "incineroar",
+        "id": "emboar",
         "position": 104,
-        "nameEn": "Incineroar",
-        "nameZh": "炽焰咆哮虎"
-      },
-      {
-        "id": "tatsugiridroopy",
-        "position": 105,
-        "nameEn": "Tatsugiri-Droopy",
-        "nameZh": "米立龙（下垂姿势）"
+        "nameEn": "Emboar",
+        "nameZh": "炎武王"
       },
       {
         "id": "victreebel",
-        "position": 106,
+        "position": 105,
         "nameEn": "Victreebel",
         "nameZh": "大食花"
       },
       {
-        "id": "polteageist",
-        "position": 107,
-        "nameEn": "Polteageist",
-        "nameZh": "怖思壶"
-      },
-      {
         "id": "regirock",
-        "position": 108,
+        "position": 106,
         "nameEn": "Regirock",
         "nameZh": "雷吉洛克"
       },
       {
         "id": "kecleon",
-        "position": 109,
+        "position": 107,
         "nameEn": "Kecleon",
         "nameZh": "变隐龙"
+      },
+      {
+        "id": "tatsugiridroopy",
+        "position": 108,
+        "nameEn": "Tatsugiri-Droopy",
+        "nameZh": "米立龙（下垂姿势）"
+      },
+      {
+        "id": "polteageist",
+        "position": 109,
+        "nameEn": "Polteageist",
+        "nameZh": "怖思壶"
       },
       {
         "id": "arcaninehisui",
@@ -2711,10 +2711,10 @@
         "nameZh": "风速狗（洗翠的样子）"
       },
       {
-        "id": "flygon",
+        "id": "grafaiai",
         "position": 111,
-        "nameEn": "Flygon",
-        "nameZh": "沙漠蜻蜓"
+        "nameEn": "Grafaiai",
+        "nameZh": "涂标客"
       },
       {
         "id": "toucannon",
@@ -2723,16 +2723,16 @@
         "nameZh": "铳嘴大鸟"
       },
       {
-        "id": "grafaiai",
+        "id": "flygon",
         "position": 113,
-        "nameEn": "Grafaiai",
-        "nameZh": "涂标客"
+        "nameEn": "Flygon",
+        "nameZh": "沙漠蜻蜓"
       },
       {
-        "id": "tatsugiristretchy",
+        "id": "sinistcha",
         "position": 114,
-        "nameEn": "Tatsugiri-Stretchy",
-        "nameZh": "米立龙（平挺姿势）"
+        "nameEn": "Sinistcha",
+        "nameZh": "来悲粗茶"
       },
       {
         "id": "sceptile",
@@ -2747,16 +2747,16 @@
         "nameZh": "奥利瓦"
       },
       {
-        "id": "sinistcha",
+        "id": "tatsugiristretchy",
         "position": 117,
-        "nameEn": "Sinistcha",
-        "nameZh": "来悲粗茶"
+        "nameEn": "Tatsugiri-Stretchy",
+        "nameZh": "米立龙（平挺姿势）"
       },
       {
-        "id": "vivillonfancy",
+        "id": "chandelure",
         "position": 118,
-        "nameEn": "Vivillon-Fancy",
-        "nameZh": "彩粉蝶（幻彩花纹）"
+        "nameEn": "Chandelure",
+        "nameZh": "水晶灯火灵"
       },
       {
         "id": "armarouge",
@@ -2765,10 +2765,10 @@
         "nameZh": "红莲铠骑"
       },
       {
-        "id": "chandelure",
+        "id": "vivillonfancy",
         "position": 120,
-        "nameEn": "Chandelure",
-        "nameZh": "水晶灯火灵"
+        "nameEn": "Vivillon-Fancy",
+        "nameZh": "彩粉蝶（幻彩花纹）"
       },
       {
         "id": "heracross",
@@ -2777,10 +2777,10 @@
         "nameZh": "赫拉克罗斯"
       },
       {
-        "id": "vaporeon",
+        "id": "tinkaton",
         "position": 122,
-        "nameEn": "Vaporeon",
-        "nameZh": "水伊布"
+        "nameEn": "Tinkaton",
+        "nameZh": "巨锻匠"
       },
       {
         "id": "diggersby",
@@ -2789,52 +2789,52 @@
         "nameZh": "掘地兔"
       },
       {
-        "id": "tinkaton",
-        "position": 124,
-        "nameEn": "Tinkaton",
-        "nameZh": "巨锻匠"
-      },
-      {
-        "id": "orthworm",
-        "position": 125,
-        "nameEn": "Orthworm",
-        "nameZh": "拖拖蚓"
-      },
-      {
         "id": "slowbro",
-        "position": 126,
+        "position": 124,
         "nameEn": "Slowbro",
         "nameZh": "呆壳兽"
       },
       {
+        "id": "vaporeon",
+        "position": 125,
+        "nameEn": "Vaporeon",
+        "nameZh": "水伊布"
+      },
+      {
         "id": "basculegionf",
-        "position": 127,
+        "position": 126,
         "nameEn": "Basculegion-F",
         "nameZh": "幽尾玄鱼♀"
       },
       {
-        "id": "slowking",
-        "position": 128,
-        "nameEn": "Slowking",
-        "nameZh": "呆呆王"
+        "id": "orthworm",
+        "position": 127,
+        "nameEn": "Orthworm",
+        "nameZh": "拖拖蚓"
       },
       {
         "id": "palafin",
-        "position": 129,
+        "position": 128,
         "nameEn": "Palafin",
         "nameZh": "海豚侠"
       },
       {
-        "id": "politoed",
-        "position": 130,
-        "nameEn": "Politoed",
-        "nameZh": "蚊香蛙皇"
+        "id": "slowking",
+        "position": 129,
+        "nameEn": "Slowking",
+        "nameZh": "呆呆王"
       },
       {
-        "id": "slurpuff",
+        "id": "serperior",
+        "position": 130,
+        "nameEn": "Serperior",
+        "nameZh": "君主蛇"
+      },
+      {
+        "id": "politoed",
         "position": 131,
-        "nameEn": "Slurpuff",
-        "nameZh": "胖甜妮"
+        "nameEn": "Politoed",
+        "nameZh": "蚊香蛙皇"
       },
       {
         "id": "overqwil",
@@ -2843,64 +2843,64 @@
         "nameZh": "万针鱼"
       },
       {
-        "id": "serperior",
-        "position": 133,
-        "nameEn": "Serperior",
-        "nameZh": "君主蛇"
-      },
-      {
-        "id": "aggron",
-        "position": 134,
-        "nameEn": "Aggron",
-        "nameZh": "波士可多拉"
-      },
-      {
         "id": "houndstone",
-        "position": 135,
+        "position": 133,
         "nameEn": "Houndstone",
         "nameZh": "墓扬犬"
       },
       {
-        "id": "grapploct",
+        "id": "slurpuff",
+        "position": 134,
+        "nameEn": "Slurpuff",
+        "nameZh": "胖甜妮"
+      },
+      {
+        "id": "aggron",
+        "position": 135,
+        "nameEn": "Aggron",
+        "nameZh": "波士可多拉"
+      },
+      {
+        "id": "salazzle",
         "position": 136,
+        "nameEn": "Salazzle",
+        "nameZh": "焰后蜥"
+      },
+      {
+        "id": "weavile",
+        "position": 137,
+        "nameEn": "Weavile",
+        "nameZh": "玛狃拉"
+      },
+      {
+        "id": "eelektross",
+        "position": 138,
+        "nameEn": "Eelektross",
+        "nameZh": "麻麻鳗鱼王"
+      },
+      {
+        "id": "grapploct",
+        "position": 139,
         "nameEn": "Grapploct",
         "nameZh": "八爪武师"
       },
       {
         "id": "arcanine",
-        "position": 137,
+        "position": 140,
         "nameEn": "Arcanine",
         "nameZh": "风速狗"
       },
       {
         "id": "toxtricity",
-        "position": 138,
+        "position": 141,
         "nameEn": "Toxtricity",
         "nameZh": "颤弦蝾螈（高调的样子）"
       },
       {
-        "id": "weavile",
-        "position": 139,
-        "nameEn": "Weavile",
-        "nameZh": "玛狃拉"
-      },
-      {
         "id": "virizion",
-        "position": 140,
+        "position": 142,
         "nameEn": "Virizion",
         "nameZh": "毕力吉翁"
-      },
-      {
-        "id": "salazzle",
-        "position": 141,
-        "nameEn": "Salazzle",
-        "nameZh": "焰后蜥"
-      },
-      {
-        "id": "eelektross",
-        "position": 142,
-        "nameEn": "Eelektross",
-        "nameZh": "麻麻鳗鱼王"
       },
       {
         "id": "beedrill",
@@ -2909,28 +2909,28 @@
         "nameZh": "大针蜂"
       },
       {
-        "id": "infernape",
-        "position": 144,
-        "nameEn": "Infernape",
-        "nameZh": "烈焰猴"
-      },
-      {
-        "id": "cryogonal",
-        "position": 145,
-        "nameEn": "Cryogonal",
-        "nameZh": "几何雪花"
-      },
-      {
         "id": "slowbrogalar",
-        "position": 146,
+        "position": 144,
         "nameEn": "Slowbro-Galar",
         "nameZh": "呆壳兽（伽勒尔的样子）"
       },
       {
         "id": "mausholdfour",
-        "position": 147,
+        "position": 145,
         "nameEn": "Maushold-Four",
         "nameZh": "一家鼠（四只家庭）"
+      },
+      {
+        "id": "cryogonal",
+        "position": 146,
+        "nameEn": "Cryogonal",
+        "nameZh": "几何雪花"
+      },
+      {
+        "id": "infernape",
+        "position": 147,
+        "nameEn": "Infernape",
+        "nameZh": "烈焰猴"
       },
       {
         "id": "runerigus",
@@ -2939,16 +2939,16 @@
         "nameZh": "迭失板"
       },
       {
-        "id": "reuniclus",
-        "position": 149,
-        "nameEn": "Reuniclus",
-        "nameZh": "人造细胞卵"
-      },
-      {
         "id": "espeon",
-        "position": 150,
+        "position": 149,
         "nameEn": "Espeon",
         "nameZh": "太阳伊布"
+      },
+      {
+        "id": "torkoal",
+        "position": 150,
+        "nameEn": "Torkoal",
+        "nameZh": "煤炭龟"
       },
       {
         "id": "talonflame",
@@ -2957,40 +2957,40 @@
         "nameZh": "烈箭鹰"
       },
       {
-        "id": "torkoal",
-        "position": 152,
-        "nameEn": "Torkoal",
-        "nameZh": "煤炭龟"
-      },
-      {
-        "id": "regigigas",
-        "position": 153,
-        "nameEn": "Regigigas",
-        "nameZh": "雷吉奇卡斯"
-      },
-      {
-        "id": "scrafty",
-        "position": 154,
-        "nameEn": "Scrafty",
-        "nameZh": "头巾混混"
-      },
-      {
         "id": "sirfetchd",
-        "position": 155,
+        "position": 152,
         "nameEn": "Sirfetch’d",
         "nameZh": "葱游兵"
       },
       {
-        "id": "chimecho",
-        "position": 156,
-        "nameEn": "Chimecho",
-        "nameZh": "风铃铃"
+        "id": "scrafty",
+        "position": 153,
+        "nameEn": "Scrafty",
+        "nameZh": "头巾混混"
       },
       {
         "id": "altaria",
-        "position": 157,
+        "position": 154,
         "nameEn": "Altaria",
         "nameZh": "七夕青鸟"
+      },
+      {
+        "id": "reuniclus",
+        "position": 155,
+        "nameEn": "Reuniclus",
+        "nameZh": "人造细胞卵"
+      },
+      {
+        "id": "regigigas",
+        "position": 156,
+        "nameEn": "Regigigas",
+        "nameZh": "雷吉奇卡斯"
+      },
+      {
+        "id": "chimecho",
+        "position": 157,
+        "nameEn": "Chimecho",
+        "nameZh": "风铃铃"
       },
       {
         "id": "flamigo",
@@ -2999,10 +2999,10 @@
         "nameZh": "缠红鹤"
       },
       {
-        "id": "medicham",
+        "id": "cofagrigus",
         "position": 159,
-        "nameEn": "Medicham",
-        "nameZh": "恰雷姆"
+        "nameEn": "Cofagrigus",
+        "nameZh": "迭失棺"
       },
       {
         "id": "kommoo",
@@ -3011,10 +3011,10 @@
         "nameZh": "杖尾鳞甲龙"
       },
       {
-        "id": "cofagrigus",
+        "id": "medicham",
         "position": 161,
-        "nameEn": "Cofagrigus",
-        "nameZh": "迭失棺"
+        "nameEn": "Medicham",
+        "nameZh": "恰雷姆"
       },
       {
         "id": "sharpedo",
@@ -3023,40 +3023,40 @@
         "nameZh": "巨牙鲨"
       },
       {
-        "id": "indeedeef",
+        "id": "inteleon",
         "position": 163,
+        "nameEn": "Inteleon",
+        "nameZh": "千面避役"
+      },
+      {
+        "id": "indeedeef",
+        "position": 164,
         "nameEn": "Indeedee-F",
         "nameZh": "爱管侍♀"
       },
       {
-        "id": "pyroar",
-        "position": 164,
-        "nameEn": "Pyroar",
-        "nameZh": "火炎狮"
-      },
-      {
-        "id": "klefki",
-        "position": 165,
-        "nameEn": "Klefki",
-        "nameZh": "钥圈儿"
-      },
-      {
-        "id": "chesnaught",
-        "position": 166,
-        "nameEn": "Chesnaught",
-        "nameZh": "布里卡隆"
-      },
-      {
         "id": "heliolisk",
-        "position": 167,
+        "position": 165,
         "nameEn": "Heliolisk",
         "nameZh": "光电伞蜥"
       },
       {
-        "id": "inteleon",
+        "id": "pyroar",
+        "position": 166,
+        "nameEn": "Pyroar",
+        "nameZh": "火炎狮"
+      },
+      {
+        "id": "chesnaught",
+        "position": 167,
+        "nameEn": "Chesnaught",
+        "nameZh": "布里卡隆"
+      },
+      {
+        "id": "klefki",
         "position": 168,
-        "nameEn": "Inteleon",
-        "nameZh": "千面避役"
+        "nameEn": "Klefki",
+        "nameZh": "钥圈儿"
       },
       {
         "id": "toxtricitylowkey",
@@ -3065,22 +3065,22 @@
         "nameZh": "颤弦蝾螈（低调的样子）"
       },
       {
-        "id": "glaceon",
-        "position": 170,
-        "nameEn": "Glaceon",
-        "nameZh": "冰伊布"
-      },
-      {
         "id": "hawlucha",
-        "position": 171,
+        "position": 170,
         "nameEn": "Hawlucha",
         "nameZh": "摔角鹰人"
       },
       {
         "id": "quaquaval",
-        "position": 172,
+        "position": 171,
         "nameEn": "Quaquaval",
         "nameZh": "狂欢浪舞鸭"
+      },
+      {
+        "id": "glaceon",
+        "position": 172,
+        "nameEn": "Glaceon",
+        "nameZh": "冰伊布"
       },
       {
         "id": "krookodile",
@@ -3101,34 +3101,34 @@
         "nameZh": "超甲狂犀"
       },
       {
-        "id": "glalie",
-        "position": 176,
-        "nameEn": "Glalie",
-        "nameZh": "冰鬼护"
-      },
-      {
-        "id": "noivern",
-        "position": 177,
-        "nameEn": "Noivern",
-        "nameZh": "音波龙"
-      },
-      {
-        "id": "lycanrocdusk",
-        "position": 178,
-        "nameEn": "Lycanroc-Dusk",
-        "nameZh": "鬃岩狼人（黄昏的样子）"
-      },
-      {
         "id": "decidueyehisui",
-        "position": 179,
+        "position": 176,
         "nameEn": "Decidueye-Hisui",
         "nameZh": "狙射树枭（洗翠的样子）"
       },
       {
+        "id": "glalie",
+        "position": 177,
+        "nameEn": "Glalie",
+        "nameZh": "冰鬼护"
+      },
+      {
         "id": "mudsdale",
-        "position": 180,
+        "position": 178,
         "nameEn": "Mudsdale",
         "nameZh": "重泥挽马"
+      },
+      {
+        "id": "lycanrocdusk",
+        "position": 179,
+        "nameEn": "Lycanroc-Dusk",
+        "nameZh": "鬃岩狼人（黄昏的样子）"
+      },
+      {
+        "id": "noivern",
+        "position": 180,
+        "nameEn": "Noivern",
+        "nameZh": "音波龙"
       },
       {
         "id": "roserade",
@@ -3137,40 +3137,40 @@
         "nameZh": "罗丝雷朵"
       },
       {
-        "id": "jolteon",
-        "position": 182,
-        "nameEn": "Jolteon",
-        "nameZh": "雷伊布"
-      },
-      {
-        "id": "barbaracle",
-        "position": 183,
-        "nameEn": "Barbaracle",
-        "nameZh": "龟足巨铠"
-      },
-      {
         "id": "typhlosionhisui",
-        "position": 184,
+        "position": 182,
         "nameEn": "Typhlosion-Hisui",
         "nameZh": "火暴兽（洗翠的样子）"
       },
       {
+        "id": "jolteon",
+        "position": 183,
+        "nameEn": "Jolteon",
+        "nameZh": "雷伊布"
+      },
+      {
         "id": "spiritomb",
-        "position": 185,
+        "position": 184,
         "nameEn": "Spiritomb",
         "nameZh": "花岩怪"
       },
       {
-        "id": "pidgeot",
-        "position": 186,
-        "nameEn": "Pidgeot",
-        "nameZh": "大比鸟"
-      },
-      {
         "id": "seviper",
-        "position": 187,
+        "position": 185,
         "nameEn": "Seviper",
         "nameZh": "饭匙蛇"
+      },
+      {
+        "id": "barbaracle",
+        "position": 186,
+        "nameEn": "Barbaracle",
+        "nameZh": "龟足巨铠"
+      },
+      {
+        "id": "goodra",
+        "position": 187,
+        "nameEn": "Goodra",
+        "nameZh": "黏美龙"
       },
       {
         "id": "feraligatr",
@@ -3185,124 +3185,124 @@
         "nameZh": "佛烈托斯"
       },
       {
-        "id": "goodra",
+        "id": "pidgeot",
         "position": 190,
-        "nameEn": "Goodra",
-        "nameZh": "黏美龙"
-      },
-      {
-        "id": "manectric",
-        "position": 191,
-        "nameEn": "Manectric",
-        "nameZh": "雷电兽"
-      },
-      {
-        "id": "persianalola",
-        "position": 192,
-        "nameEn": "Persian-Alola",
-        "nameZh": "猫老大（阿罗拉的样子）"
-      },
-      {
-        "id": "abomasnow",
-        "position": 193,
-        "nameEn": "Abomasnow",
-        "nameZh": "暴雪王"
+        "nameEn": "Pidgeot",
+        "nameZh": "大比鸟"
       },
       {
         "id": "aerodactyl",
-        "position": 194,
+        "position": 191,
         "nameEn": "Aerodactyl",
         "nameZh": "化石翼龙"
       },
       {
         "id": "pinsir",
-        "position": 195,
+        "position": 192,
         "nameEn": "Pinsir",
         "nameZh": "凯罗斯"
       },
       {
-        "id": "tsareena",
-        "position": 196,
-        "nameEn": "Tsareena",
-        "nameZh": "甜冷美后"
-      },
-      {
-        "id": "alakazam",
-        "position": 197,
-        "nameEn": "Alakazam",
-        "nameZh": "胡地"
-      },
-      {
-        "id": "pikachu",
-        "position": 198,
-        "nameEn": "Pikachu",
-        "nameZh": "皮卡丘"
-      },
-      {
-        "id": "houndoom",
-        "position": 199,
-        "nameEn": "Houndoom",
-        "nameZh": "黑鲁加"
-      },
-      {
-        "id": "audino",
-        "position": 200,
-        "nameEn": "Audino",
-        "nameZh": "差不多娃娃"
+        "id": "manectric",
+        "position": 193,
+        "nameEn": "Manectric",
+        "nameZh": "雷电兽"
       },
       {
         "id": "ampharos",
-        "position": 201,
+        "position": 194,
         "nameEn": "Ampharos",
         "nameZh": "电龙"
       },
       {
-        "id": "ninetales",
-        "position": 202,
-        "nameEn": "Ninetales",
-        "nameZh": "九尾"
+        "id": "alakazam",
+        "position": 195,
+        "nameEn": "Alakazam",
+        "nameZh": "胡地"
       },
       {
-        "id": "rotommow",
-        "position": 203,
-        "nameEn": "Rotom-Mow",
-        "nameZh": "切割洛托姆"
+        "id": "persianalola",
+        "position": 196,
+        "nameEn": "Persian-Alola",
+        "nameZh": "猫老大（阿罗拉的样子）"
       },
       {
         "id": "morpeko",
-        "position": 204,
+        "position": 197,
         "nameEn": "Morpeko",
         "nameZh": "莫鲁贝可"
       },
       {
+        "id": "tsareena",
+        "position": 198,
+        "nameEn": "Tsareena",
+        "nameZh": "甜冷美后"
+      },
+      {
+        "id": "abomasnow",
+        "position": 199,
+        "nameEn": "Abomasnow",
+        "nameZh": "暴雪王"
+      },
+      {
+        "id": "houndoom",
+        "position": 200,
+        "nameEn": "Houndoom",
+        "nameZh": "黑鲁加"
+      },
+      {
+        "id": "ninetales",
+        "position": 201,
+        "nameEn": "Ninetales",
+        "nameZh": "九尾"
+      },
+      {
+        "id": "pikachu",
+        "position": 202,
+        "nameEn": "Pikachu",
+        "nameZh": "皮卡丘"
+      },
+      {
         "id": "golurk",
-        "position": 205,
+        "position": 203,
         "nameEn": "Golurk",
         "nameZh": "泥偶巨人"
       },
       {
+        "id": "steelix",
+        "position": 204,
+        "nameEn": "Steelix",
+        "nameZh": "大钢蛇"
+      },
+      {
         "id": "emolga",
-        "position": 206,
+        "position": 205,
         "nameEn": "Emolga",
         "nameZh": "电飞鼠"
       },
       {
-        "id": "flareon",
+        "id": "rotommow",
+        "position": 206,
+        "nameEn": "Rotom-Mow",
+        "nameZh": "切割洛托姆"
+      },
+      {
+        "id": "audino",
         "position": 207,
+        "nameEn": "Audino",
+        "nameZh": "差不多娃娃"
+      },
+      {
+        "id": "flareon",
+        "position": 208,
         "nameEn": "Flareon",
         "nameZh": "火伊布"
       },
       {
         "id": "ariados",
-        "position": 208,
+        "position": 209,
         "nameEn": "Ariados",
         "nameZh": "阿利多斯"
-      },
-      {
-        "id": "steelix",
-        "position": 209,
-        "nameEn": "Steelix",
-        "nameZh": "大钢蛇"
       },
       {
         "id": "malamar",
@@ -3311,10 +3311,10 @@
         "nameZh": "乌贼王"
       },
       {
-        "id": "machamp",
+        "id": "zoroark",
         "position": 211,
-        "nameEn": "Machamp",
-        "nameZh": "怪力"
+        "nameEn": "Zoroark",
+        "nameZh": "索罗亚克"
       },
       {
         "id": "aurorus",
@@ -3323,22 +3323,22 @@
         "nameZh": "冰雪巨龙"
       },
       {
-        "id": "zoroark",
+        "id": "machamp",
         "position": 213,
-        "nameEn": "Zoroark",
-        "nameZh": "索罗亚克"
+        "nameEn": "Machamp",
+        "nameZh": "怪力"
       },
       {
-        "id": "garganacl",
+        "id": "hydrapple",
         "position": 214,
-        "nameEn": "Garganacl",
-        "nameZh": "盐石巨灵"
+        "nameEn": "Hydrapple",
+        "nameZh": "蜜集大蛇"
       },
       {
-        "id": "florges",
+        "id": "clawitzer",
         "position": 215,
-        "nameEn": "Florges",
-        "nameZh": "花洁夫人"
+        "nameEn": "Clawitzer",
+        "nameZh": "钢炮臂虾"
       },
       {
         "id": "pincurchin",
@@ -3347,22 +3347,22 @@
         "nameZh": "啪嚓海胆"
       },
       {
-        "id": "grumpig",
+        "id": "garganacl",
         "position": 217,
+        "nameEn": "Garganacl",
+        "nameZh": "盐石巨灵"
+      },
+      {
+        "id": "florges",
+        "position": 218,
+        "nameEn": "Florges",
+        "nameZh": "花洁夫人"
+      },
+      {
+        "id": "grumpig",
+        "position": 219,
         "nameEn": "Grumpig",
         "nameZh": "噗噗猪"
-      },
-      {
-        "id": "hydrapple",
-        "position": 218,
-        "nameEn": "Hydrapple",
-        "nameZh": "蜜集大蛇"
-      },
-      {
-        "id": "clawitzer",
-        "position": 219,
-        "nameEn": "Clawitzer",
-        "nameZh": "钢炮臂虾"
       },
       {
         "id": "torterra",
@@ -3371,34 +3371,34 @@
         "nameZh": "土台龟"
       },
       {
-        "id": "leafeon",
-        "position": 221,
-        "nameEn": "Leafeon",
-        "nameZh": "叶伊布"
-      },
-      {
         "id": "typhlosion",
-        "position": 222,
+        "position": 221,
         "nameEn": "Typhlosion",
         "nameZh": "火暴兽"
       },
       {
-        "id": "rotomfan",
-        "position": 223,
-        "nameEn": "Rotom-Fan",
-        "nameZh": "旋转洛托姆"
-      },
-      {
-        "id": "crabominable",
-        "position": 224,
-        "nameEn": "Crabominable",
-        "nameZh": "好胜毛蟹"
+        "id": "leafeon",
+        "position": 222,
+        "nameEn": "Leafeon",
+        "nameZh": "叶伊布"
       },
       {
         "id": "rotomfrost",
-        "position": 225,
+        "position": 223,
         "nameEn": "Rotom-Frost",
         "nameZh": "结冰洛托姆"
+      },
+      {
+        "id": "alcremie",
+        "position": 224,
+        "nameEn": "Alcremie",
+        "nameZh": "霜奶仙"
+      },
+      {
+        "id": "rotomfan",
+        "position": 225,
+        "nameEn": "Rotom-Fan",
+        "nameZh": "旋转洛托姆"
       },
       {
         "id": "avalugghisui",
@@ -3407,82 +3407,82 @@
         "nameZh": "冰岩怪（洗翠的样子）"
       },
       {
-        "id": "decidueye",
-        "position": 227,
-        "nameEn": "Decidueye",
-        "nameZh": "狙射树枭"
-      },
-      {
-        "id": "alcremie",
-        "position": 228,
-        "nameEn": "Alcremie",
-        "nameZh": "霜奶仙"
-      },
-      {
         "id": "avalugg",
-        "position": 229,
+        "position": 227,
         "nameEn": "Avalugg",
         "nameZh": "冰岩怪"
       },
       {
+        "id": "crabominable",
+        "position": 228,
+        "nameEn": "Crabominable",
+        "nameZh": "好胜毛蟹"
+      },
+      {
         "id": "luxray",
-        "position": 230,
+        "position": 229,
         "nameEn": "Luxray",
         "nameZh": "伦琴猫"
       },
       {
-        "id": "pangoro",
-        "position": 231,
-        "nameEn": "Pangoro",
-        "nameZh": "霸道熊猫"
-      },
-      {
-        "id": "drampa",
-        "position": 232,
-        "nameEn": "Drampa",
-        "nameZh": "老翁龙"
-      },
-      {
-        "id": "taurospaldeaaqua",
-        "position": 233,
-        "nameEn": "Tauros-Paldea-Aqua",
-        "nameZh": "肯泰罗（帕底亚的样子·水澜种）"
+        "id": "decidueye",
+        "position": 230,
+        "nameEn": "Decidueye",
+        "nameZh": "狙射树枭"
       },
       {
         "id": "liepard",
-        "position": 234,
+        "position": 231,
         "nameEn": "Liepard",
         "nameZh": "酷豹"
       },
       {
         "id": "trevenant",
-        "position": 235,
+        "position": 232,
         "nameEn": "Trevenant",
         "nameZh": "朽木妖"
       },
       {
-        "id": "meowstic",
-        "position": 236,
-        "nameEn": "Meowstic",
-        "nameZh": "超能妙喵（雄性的样子）"
+        "id": "pangoro",
+        "position": 233,
+        "nameEn": "Pangoro",
+        "nameZh": "霸道熊猫"
+      },
+      {
+        "id": "taurospaldeaaqua",
+        "position": 234,
+        "nameEn": "Tauros-Paldea-Aqua",
+        "nameZh": "肯泰罗（帕底亚的样子·水澜种）"
       },
       {
         "id": "sandaconda",
-        "position": 237,
+        "position": 235,
         "nameEn": "Sandaconda",
         "nameZh": "沙螺蟒"
       },
       {
-        "id": "wigglytuff",
-        "position": 238,
-        "nameEn": "Wigglytuff",
-        "nameZh": "胖可丁"
-      },
-      {
         "id": "bastiodon",
-        "position": 239,
+        "position": 236,
         "nameEn": "Bastiodon",
         "nameZh": "护城龙"
+      },
+      {
+        "id": "drampa",
+        "position": 237,
+        "nameEn": "Drampa",
+        "nameZh": "老翁龙"
+      },
+      {
+        "id": "meowstic",
+        "position": 238,
+        "nameEn": "Meowstic",
+        "nameZh": "超能妙喵（雄性的样子）"
+      },
+      {
+        "id": "toxicroak",
+        "position": 239,
+        "nameEn": "Toxicroak",
+        "nameZh": "毒骷蛙"
       },
       {
         "id": "farigiraf",
@@ -3491,10 +3491,10 @@
         "nameZh": "奇麒麟"
       },
       {
-        "id": "toxicroak",
+        "id": "wigglytuff",
         "position": 241,
-        "nameEn": "Toxicroak",
-        "nameZh": "毒骷蛙"
+        "nameEn": "Wigglytuff",
+        "nameZh": "胖可丁"
       },
       {
         "id": "camerupt",
@@ -3503,46 +3503,46 @@
         "nameZh": "喷火驼"
       },
       {
-        "id": "stunfisk",
-        "position": 243,
-        "nameEn": "Stunfisk",
-        "nameZh": "泥巴鱼"
-      },
-      {
-        "id": "mrrime",
-        "position": 244,
-        "nameEn": "Mr. Rime",
-        "nameZh": "踏冰人偶"
-      },
-      {
         "id": "tyrantrum",
-        "position": 245,
+        "position": 243,
         "nameEn": "Tyrantrum",
         "nameZh": "怪颚龙"
       },
       {
-        "id": "arbok",
-        "position": 246,
-        "nameEn": "Arbok",
-        "nameZh": "阿柏怪"
+        "id": "stunfisk",
+        "position": 244,
+        "nameEn": "Stunfisk",
+        "nameZh": "泥巴鱼"
       },
       {
         "id": "rampardos",
-        "position": 247,
+        "position": 245,
         "nameEn": "Rampardos",
         "nameZh": "战槌龙"
       },
       {
         "id": "beartic",
-        "position": 248,
+        "position": 246,
         "nameEn": "Beartic",
         "nameZh": "冻原熊"
       },
       {
+        "id": "arbok",
+        "position": 247,
+        "nameEn": "Arbok",
+        "nameZh": "阿柏怪"
+      },
+      {
         "id": "gourgeistsuper",
-        "position": 249,
+        "position": 248,
         "nameEn": "Gourgeist-Super",
         "nameZh": "南瓜怪人（巨颗种）"
+      },
+      {
+        "id": "mrrime",
+        "position": 249,
+        "nameEn": "Mr. Rime",
+        "nameZh": "踏冰人偶"
       },
       {
         "id": "qwilfish",
@@ -3551,52 +3551,52 @@
         "nameZh": "千针鱼"
       },
       {
-        "id": "furfrou",
-        "position": 251,
-        "nameEn": "Furfrou",
-        "nameZh": "多丽米亚"
-      },
-      {
-        "id": "squawkabillyyellow",
-        "position": 252,
-        "nameEn": "Squawkabilly-Yellow",
-        "nameZh": "怒鹦哥（黄羽毛）"
-      },
-      {
         "id": "squawkabilly",
-        "position": 253,
+        "position": 251,
         "nameEn": "Squawkabilly",
         "nameZh": "怒鹦哥"
       },
       {
-        "id": "stunfiskgalar",
-        "position": 254,
-        "nameEn": "Stunfisk-Galar",
-        "nameZh": "泥巴鱼（伽勒尔的样子）"
-      },
-      {
-        "id": "swalot",
-        "position": 255,
-        "nameEn": "Swalot",
-        "nameZh": "吞食兽"
-      },
-      {
         "id": "meowsticf",
-        "position": 256,
+        "position": 252,
         "nameEn": "Meowstic-F",
         "nameZh": "超能妙喵（雌性的样子）"
       },
       {
+        "id": "furfrou",
+        "position": 253,
+        "nameEn": "Furfrou",
+        "nameZh": "多丽米亚"
+      },
+      {
         "id": "falinks",
-        "position": 257,
+        "position": 254,
         "nameEn": "Falinks",
         "nameZh": "列阵兵"
       },
       {
+        "id": "stunfiskgalar",
+        "position": 255,
+        "nameEn": "Stunfisk-Galar",
+        "nameZh": "泥巴鱼（伽勒尔的样子）"
+      },
+      {
+        "id": "squawkabillyyellow",
+        "position": 256,
+        "nameEn": "Squawkabilly-Yellow",
+        "nameZh": "怒鹦哥（黄羽毛）"
+      },
+      {
         "id": "musharna",
-        "position": 258,
+        "position": 257,
         "nameEn": "Musharna",
         "nameZh": "梦梦蚀"
+      },
+      {
+        "id": "perrserker",
+        "position": 258,
+        "nameEn": "Perrserker",
+        "nameZh": "喵头目"
       },
       {
         "id": "dedenne",
@@ -3605,40 +3605,40 @@
         "nameZh": "咚咚鼠"
       },
       {
-        "id": "samurott",
+        "id": "swalot",
         "position": 260,
+        "nameEn": "Swalot",
+        "nameZh": "吞食兽"
+      },
+      {
+        "id": "samurott",
+        "position": 261,
         "nameEn": "Samurott",
         "nameZh": "大剑鬼"
       },
       {
         "id": "raichualola",
-        "position": 261,
+        "position": 262,
         "nameEn": "Raichu-Alola",
         "nameZh": "雷丘（阿罗拉的样子）"
       },
       {
-        "id": "wyrdeer",
-        "position": 262,
-        "nameEn": "Wyrdeer",
-        "nameZh": "诡角鹿"
+        "id": "lycanrocmidnight",
+        "position": 263,
+        "nameEn": "Lycanroc-Midnight",
+        "nameZh": "鬃岩狼人（黑夜的样子）"
       },
       {
         "id": "passimian",
-        "position": 263,
+        "position": 264,
         "nameEn": "Passimian",
         "nameZh": "投掷猴"
       },
       {
-        "id": "perrserker",
-        "position": 264,
-        "nameEn": "Perrserker",
-        "nameZh": "喵头目"
-      },
-      {
-        "id": "lycanrocmidnight",
+        "id": "wyrdeer",
         "position": 265,
-        "nameEn": "Lycanroc-Midnight",
-        "nameZh": "鬃岩狼人（黑夜的样子）"
+        "nameEn": "Wyrdeer",
+        "nameZh": "诡角鹿"
       },
       {
         "id": "mrmime",
@@ -3647,106 +3647,106 @@
         "nameZh": "魔墙人偶"
       },
       {
-        "id": "watchog",
-        "position": 267,
-        "nameEn": "Watchog",
-        "nameZh": "步哨鼠"
-      },
-      {
         "id": "thievul",
-        "position": 268,
+        "position": 267,
         "nameEn": "Thievul",
         "nameZh": "猾大狐"
       },
       {
-        "id": "simipour",
-        "position": 269,
-        "nameEn": "Simipour",
-        "nameZh": "冷水猿"
-      },
-      {
-        "id": "oranguru",
-        "position": 270,
-        "nameEn": "Oranguru",
-        "nameZh": "智挥猩"
+        "id": "tauros",
+        "position": 268,
+        "nameEn": "Tauros",
+        "nameZh": "肯泰罗"
       },
       {
         "id": "mabosstiff",
-        "position": 271,
+        "position": 269,
         "nameEn": "Mabosstiff",
         "nameZh": "獒教父"
       },
       {
+        "id": "simipour",
+        "position": 270,
+        "nameEn": "Simipour",
+        "nameZh": "冷水猿"
+      },
+      {
         "id": "appletun",
-        "position": 272,
+        "position": 271,
         "nameEn": "Appletun",
         "nameZh": "丰蜜龙"
       },
       {
         "id": "garbodor",
-        "position": 273,
+        "position": 272,
         "nameEn": "Garbodor",
         "nameZh": "灰尘山"
       },
       {
-        "id": "tauros",
+        "id": "farfetchd",
+        "position": 273,
+        "nameEn": "Farfetch’d",
+        "nameZh": "大葱鸭"
+      },
+      {
+        "id": "watchog",
         "position": 274,
-        "nameEn": "Tauros",
-        "nameZh": "肯泰罗"
+        "nameEn": "Watchog",
+        "nameZh": "步哨鼠"
+      },
+      {
+        "id": "oranguru",
+        "position": 275,
+        "nameEn": "Oranguru",
+        "nameZh": "智挥猩"
+      },
+      {
+        "id": "aromatisse",
+        "position": 276,
+        "nameEn": "Aromatisse",
+        "nameZh": "芳香精"
       },
       {
         "id": "gourgeistsmall",
-        "position": 275,
+        "position": 277,
         "nameEn": "Gourgeist-Small",
         "nameZh": "南瓜怪人（小颗种）"
       },
       {
         "id": "gogoat",
-        "position": 276,
+        "position": 278,
         "nameEn": "Gogoat",
         "nameZh": "坐骑山羊"
       },
       {
-        "id": "farfetchd",
-        "position": 277,
-        "nameEn": "Farfetch’d",
-        "nameZh": "大葱鸭"
+        "id": "lycanroc",
+        "position": 279,
+        "nameEn": "Lycanroc",
+        "nameZh": "鬃岩狼人"
       },
       {
         "id": "simisage",
-        "position": 278,
+        "position": 280,
         "nameEn": "Simisage",
         "nameZh": "花椰猿"
       },
       {
-        "id": "aromatisse",
-        "position": 279,
-        "nameEn": "Aromatisse",
-        "nameZh": "芳香精"
-      },
-      {
-        "id": "gourgeist",
-        "position": 280,
-        "nameEn": "Gourgeist",
-        "nameZh": "南瓜怪人（中颗种）"
-      },
-      {
-        "id": "flapple",
-        "position": 281,
-        "nameEn": "Flapple",
-        "nameZh": "苹裹龙"
-      },
-      {
         "id": "simisear",
-        "position": 282,
+        "position": 281,
         "nameEn": "Simisear",
         "nameZh": "爆香猿"
       },
       {
-        "id": "lycanroc",
+        "id": "flapple",
+        "position": 282,
+        "nameEn": "Flapple",
+        "nameZh": "苹裹龙"
+      },
+      {
+        "id": "gourgeist",
         "position": 283,
-        "nameEn": "Lycanroc",
-        "nameZh": "鬃岩狼人"
+        "nameEn": "Gourgeist",
+        "nameZh": "南瓜怪人（中颗种）"
       },
       {
         "id": "rotom",
@@ -3761,16 +3761,16 @@
         "nameZh": "飘浮泡泡"
       },
       {
-        "id": "persian",
-        "position": 286,
-        "nameEn": "Persian",
-        "nameZh": "猫老大"
-      },
-      {
         "id": "gourgeistlarge",
-        "position": 287,
+        "position": 286,
         "nameEn": "Gourgeist-Large",
         "nameZh": "南瓜怪人（大颗种）"
+      },
+      {
+        "id": "persian",
+        "position": 287,
+        "nameEn": "Persian",
+        "nameZh": "猫老大"
       },
       {
         "id": "taurospaldeacombat",
@@ -3787,16 +3787,16 @@
         "nameZh": "轰擂金刚猩"
       },
       {
-        "id": "heatran",
-        "position": 2,
-        "nameEn": "Heatran",
-        "nameZh": "席多蓝恩"
-      },
-      {
         "id": "sneasler",
-        "position": 3,
+        "position": 2,
         "nameEn": "Sneasler",
         "nameZh": "大狃拉"
+      },
+      {
+        "id": "heatran",
+        "position": 3,
+        "nameEn": "Heatran",
+        "nameZh": "席多蓝恩"
       },
       {
         "id": "whimsicott",
@@ -3871,16 +3871,16 @@
         "nameZh": "爱管侍♀"
       },
       {
-        "id": "gholdengo",
-        "position": 16,
-        "nameEn": "Gholdengo",
-        "nameZh": "赛富豪"
-      },
-      {
         "id": "kingambit",
-        "position": 17,
+        "position": 16,
         "nameEn": "Kingambit",
         "nameZh": "仆刀将军"
+      },
+      {
+        "id": "gholdengo",
+        "position": 17,
+        "nameEn": "Gholdengo",
+        "nameZh": "赛富豪"
       },
       {
         "id": "salamence",
@@ -3913,40 +3913,40 @@
         "nameZh": "吃吼霸"
       },
       {
-        "id": "sylveon",
-        "position": 23,
-        "nameEn": "Sylveon",
-        "nameZh": "仙子伊布"
-      },
-      {
         "id": "archaludon",
-        "position": 24,
+        "position": 23,
         "nameEn": "Archaludon",
         "nameZh": "铝钢桥龙"
       },
       {
         "id": "metagross",
-        "position": 25,
+        "position": 24,
         "nameEn": "Metagross",
         "nameZh": "巨金怪"
       },
       {
         "id": "pelipper",
-        "position": 26,
+        "position": 25,
         "nameEn": "Pelipper",
         "nameZh": "大嘴鸥"
       },
       {
-        "id": "tatsugiri",
-        "position": 27,
-        "nameEn": "Tatsugiri",
-        "nameZh": "米立龙（上弓姿势）"
+        "id": "sylveon",
+        "position": 26,
+        "nameEn": "Sylveon",
+        "nameZh": "仙子伊布"
       },
       {
         "id": "tyranitar",
-        "position": 28,
+        "position": 27,
         "nameEn": "Tyranitar",
         "nameZh": "班基拉斯"
+      },
+      {
+        "id": "golisopod",
+        "position": 28,
+        "nameEn": "Golisopod",
+        "nameZh": "具甲武者"
       },
       {
         "id": "latias",
@@ -3955,10 +3955,10 @@
         "nameZh": "拉帝亚斯"
       },
       {
-        "id": "golisopod",
+        "id": "tatsugiri",
         "position": 30,
-        "nameEn": "Golisopod",
-        "nameZh": "具甲武者"
+        "nameEn": "Tatsugiri",
+        "nameZh": "米立龙（上弓姿势）"
       },
       {
         "id": "latios",
@@ -3979,28 +3979,28 @@
         "nameZh": "红莲铠骑"
       },
       {
-        "id": "gardevoir",
-        "position": 34,
-        "nameEn": "Gardevoir",
-        "nameZh": "沙奈朵"
-      },
-      {
         "id": "milotic",
-        "position": 35,
+        "position": 34,
         "nameEn": "Milotic",
         "nameZh": "美纳斯"
       },
       {
-        "id": "terrakion",
-        "position": 36,
-        "nameEn": "Terrakion",
-        "nameZh": "代拉基翁"
+        "id": "gardevoir",
+        "position": 35,
+        "nameEn": "Gardevoir",
+        "nameZh": "沙奈朵"
       },
       {
         "id": "excadrill",
-        "position": 37,
+        "position": 36,
         "nameEn": "Excadrill",
         "nameZh": "龙头地鼠"
+      },
+      {
+        "id": "terrakion",
+        "position": 37,
+        "nameEn": "Terrakion",
+        "nameZh": "代拉基翁"
       },
       {
         "id": "gengar",
@@ -4015,22 +4015,22 @@
         "nameZh": "烈箭鹰"
       },
       {
-        "id": "zangoose",
-        "position": 40,
-        "nameEn": "Zangoose",
-        "nameZh": "猫鼬斩"
-      },
-      {
         "id": "grimmsnarl",
-        "position": 41,
+        "position": 40,
         "nameEn": "Grimmsnarl",
         "nameZh": "长毛巨魔"
       },
       {
         "id": "glimmora",
-        "position": 42,
+        "position": 41,
         "nameEn": "Glimmora",
         "nameZh": "晶光花"
+      },
+      {
+        "id": "zangoose",
+        "position": 42,
+        "nameEn": "Zangoose",
+        "nameZh": "猫鼬斩"
       },
       {
         "id": "camerupt",
@@ -4063,34 +4063,34 @@
         "nameZh": "勾魂眼"
       },
       {
-        "id": "indeedee",
+        "id": "dragapult",
         "position": 48,
+        "nameEn": "Dragapult",
+        "nameZh": "多龙巴鲁托"
+      },
+      {
+        "id": "indeedee",
+        "position": 49,
         "nameEn": "Indeedee",
         "nameZh": "爱管侍♂"
       },
       {
         "id": "swampert",
-        "position": 49,
+        "position": 50,
         "nameEn": "Swampert",
         "nameZh": "巨沼怪"
       },
       {
-        "id": "dragapult",
-        "position": 50,
-        "nameEn": "Dragapult",
-        "nameZh": "多龙巴鲁托"
+        "id": "volcarona",
+        "position": 51,
+        "nameEn": "Volcarona",
+        "nameZh": "火神蛾"
       },
       {
         "id": "flamigo",
-        "position": 51,
+        "position": 52,
         "nameEn": "Flamigo",
         "nameZh": "缠红鹤"
-      },
-      {
-        "id": "volcarona",
-        "position": 52,
-        "nameEn": "Volcarona",
-        "nameZh": "火神蛾"
       },
       {
         "id": "torkoal",
@@ -4117,22 +4117,22 @@
         "nameZh": "雷吉艾斯"
       },
       {
-        "id": "tatsugiridroopy",
+        "id": "politoed",
         "position": 57,
+        "nameEn": "Politoed",
+        "nameZh": "蚊香蛙皇"
+      },
+      {
+        "id": "tatsugiridroopy",
+        "position": 58,
         "nameEn": "Tatsugiri-Droopy",
         "nameZh": "米立龙（下垂姿势）"
       },
       {
         "id": "registeel",
-        "position": 58,
+        "position": 59,
         "nameEn": "Registeel",
         "nameZh": "雷吉斯奇鲁"
-      },
-      {
-        "id": "politoed",
-        "position": 59,
-        "nameEn": "Politoed",
-        "nameZh": "蚊香蛙皇"
       },
       {
         "id": "regigigas",
@@ -4147,16 +4147,16 @@
         "nameZh": "化石翼龙"
       },
       {
-        "id": "greninjabond",
-        "position": 62,
-        "nameEn": "Greninja-Bond",
-        "nameZh": "甲贺忍蛙（特性“牵绊变身”）"
-      },
-      {
         "id": "meowscarada",
-        "position": 63,
+        "position": 62,
         "nameEn": "Meowscarada",
         "nameZh": "魔幻假面喵"
+      },
+      {
+        "id": "greninjabond",
+        "position": 63,
+        "nameEn": "Greninja-Bond",
+        "nameZh": "甲贺忍蛙（特性“牵绊变身”）"
       },
       {
         "id": "tsareena",
@@ -4189,46 +4189,46 @@
         "nameZh": "火焰鸡"
       },
       {
-        "id": "baxcalibur",
+        "id": "mausholdfour",
         "position": 69,
+        "nameEn": "Maushold-Four",
+        "nameZh": "一家鼠（四只家庭）"
+      },
+      {
+        "id": "baxcalibur",
+        "position": 70,
         "nameEn": "Baxcalibur",
         "nameZh": "戟脊龙"
       },
       {
         "id": "gliscor",
-        "position": 70,
+        "position": 71,
         "nameEn": "Gliscor",
         "nameZh": "天蝎王"
       },
       {
-        "id": "arcaninehisui",
-        "position": 71,
-        "nameEn": "Arcanine-Hisui",
-        "nameZh": "风速狗（洗翠的样子）"
-      },
-      {
-        "id": "mausholdfour",
-        "position": 72,
-        "nameEn": "Maushold-Four",
-        "nameZh": "一家鼠（四只家庭）"
-      },
-      {
         "id": "blastoise",
-        "position": 73,
+        "position": 72,
         "nameEn": "Blastoise",
         "nameZh": "水箭龟"
       },
       {
-        "id": "mamoswine",
-        "position": 74,
-        "nameEn": "Mamoswine",
-        "nameZh": "象牙猪"
+        "id": "arcaninehisui",
+        "position": 73,
+        "nameEn": "Arcanine-Hisui",
+        "nameZh": "风速狗（洗翠的样子）"
       },
       {
         "id": "lucario",
-        "position": 75,
+        "position": 74,
         "nameEn": "Lucario",
         "nameZh": "路卡利欧"
+      },
+      {
+        "id": "scizor",
+        "position": 75,
+        "nameEn": "Scizor",
+        "nameZh": "巨钳螳螂"
       },
       {
         "id": "gallade",
@@ -4237,10 +4237,10 @@
         "nameZh": "艾路雷朵"
       },
       {
-        "id": "scizor",
+        "id": "mamoswine",
         "position": 77,
-        "nameEn": "Scizor",
-        "nameZh": "巨钳螳螂"
+        "nameEn": "Mamoswine",
+        "nameZh": "象牙猪"
       },
       {
         "id": "typhlosionhisui",
@@ -4249,28 +4249,28 @@
         "nameZh": "火暴兽（洗翠的样子）"
       },
       {
-        "id": "cobalion",
-        "position": 79,
-        "nameEn": "Cobalion",
-        "nameZh": "勾帕路翁"
-      },
-      {
         "id": "hatterene",
-        "position": 80,
+        "position": 79,
         "nameEn": "Hatterene",
         "nameZh": "布莉姆温"
       },
       {
-        "id": "tatsugiristretchy",
-        "position": 81,
-        "nameEn": "Tatsugiri-Stretchy",
-        "nameZh": "米立龙（平挺姿势）"
+        "id": "cobalion",
+        "position": 80,
+        "nameEn": "Cobalion",
+        "nameZh": "勾帕路翁"
       },
       {
         "id": "zoroarkhisui",
-        "position": 82,
+        "position": 81,
         "nameEn": "Zoroark-Hisui",
         "nameZh": "索罗亚克（洗翠的样子）"
+      },
+      {
+        "id": "mimikyu",
+        "position": 82,
+        "nameEn": "Mimikyu",
+        "nameZh": "谜拟丘"
       },
       {
         "id": "clefable",
@@ -4279,28 +4279,28 @@
         "nameZh": "皮可西"
       },
       {
-        "id": "mimikyu",
-        "position": 84,
-        "nameEn": "Mimikyu",
-        "nameZh": "谜拟丘"
-      },
-      {
-        "id": "porygonz",
-        "position": 85,
-        "nameEn": "Porygon-Z",
-        "nameZh": "多边兽乙型"
-      },
-      {
         "id": "ceruledge",
-        "position": 86,
+        "position": 84,
         "nameEn": "Ceruledge",
         "nameZh": "苍炎刃鬼"
       },
       {
+        "id": "tatsugiristretchy",
+        "position": 85,
+        "nameEn": "Tatsugiri-Stretchy",
+        "nameZh": "米立龙（平挺姿势）"
+      },
+      {
         "id": "sceptile",
-        "position": 87,
+        "position": 86,
         "nameEn": "Sceptile",
         "nameZh": "蜥蜴王"
+      },
+      {
+        "id": "porygonz",
+        "position": 87,
+        "nameEn": "Porygon-Z",
+        "nameZh": "多边兽乙型"
       },
       {
         "id": "absol",
@@ -4309,16 +4309,16 @@
         "nameZh": "阿勃梭鲁"
       },
       {
-        "id": "scovillain",
-        "position": 89,
-        "nameEn": "Scovillain",
-        "nameZh": "狠辣椒"
-      },
-      {
         "id": "starmie",
-        "position": 90,
+        "position": 89,
         "nameEn": "Starmie",
         "nameZh": "宝石海星"
+      },
+      {
+        "id": "scovillain",
+        "position": 90,
+        "nameEn": "Scovillain",
+        "nameZh": "狠辣椒"
       },
       {
         "id": "conkeldurr",
@@ -4327,34 +4327,34 @@
         "nameZh": "修建老匠"
       },
       {
-        "id": "hydreigon",
-        "position": 92,
-        "nameEn": "Hydreigon",
-        "nameZh": "三首恶龙"
-      },
-      {
         "id": "weavile",
-        "position": 93,
+        "position": 92,
         "nameEn": "Weavile",
         "nameZh": "玛狃拉"
       },
       {
-        "id": "toxapex",
-        "position": 94,
-        "nameEn": "Toxapex",
-        "nameZh": "超坏星"
-      },
-      {
         "id": "malamar",
-        "position": 95,
+        "position": 93,
         "nameEn": "Malamar",
         "nameZh": "乌贼王"
       },
       {
         "id": "kangaskhan",
-        "position": 96,
+        "position": 94,
         "nameEn": "Kangaskhan",
         "nameZh": "袋兽"
+      },
+      {
+        "id": "hydreigon",
+        "position": 95,
+        "nameEn": "Hydreigon",
+        "nameZh": "三首恶龙"
+      },
+      {
+        "id": "toxapex",
+        "position": 96,
+        "nameEn": "Toxapex",
+        "nameZh": "超坏星"
       },
       {
         "id": "rotomwash",
@@ -4375,40 +4375,40 @@
         "nameZh": "钢铠鸦"
       },
       {
-        "id": "chandelure",
+        "id": "snorlax",
         "position": 100,
+        "nameEn": "Snorlax",
+        "nameZh": "卡比兽"
+      },
+      {
+        "id": "chandelure",
+        "position": 101,
         "nameEn": "Chandelure",
         "nameZh": "水晶灯火灵"
       },
       {
+        "id": "lopunny",
+        "position": 102,
+        "nameEn": "Lopunny",
+        "nameZh": "长耳兔"
+      },
+      {
+        "id": "araquanid",
+        "position": 103,
+        "nameEn": "Araquanid",
+        "nameZh": "滴蛛霸"
+      },
+      {
         "id": "kommoo",
-        "position": 101,
+        "position": 104,
         "nameEn": "Kommo-o",
         "nameZh": "杖尾鳞甲龙"
       },
       {
         "id": "pawmot",
-        "position": 102,
+        "position": 105,
         "nameEn": "Pawmot",
         "nameZh": "巴布土拨"
-      },
-      {
-        "id": "lopunny",
-        "position": 103,
-        "nameEn": "Lopunny",
-        "nameZh": "长耳兔"
-      },
-      {
-        "id": "snorlax",
-        "position": 104,
-        "nameEn": "Snorlax",
-        "nameZh": "卡比兽"
-      },
-      {
-        "id": "araquanid",
-        "position": 105,
-        "nameEn": "Araquanid",
-        "nameZh": "滴蛛霸"
       },
       {
         "id": "aegislash",
@@ -4423,82 +4423,82 @@
         "nameZh": "涂标客"
       },
       {
-        "id": "greninja",
-        "position": 108,
-        "nameEn": "Greninja",
-        "nameZh": "甲贺忍蛙"
-      },
-      {
-        "id": "rotomheat",
-        "position": 109,
-        "nameEn": "Rotom-Heat",
-        "nameZh": "加热洛托姆"
-      },
-      {
-        "id": "oranguru",
-        "position": 110,
-        "nameEn": "Oranguru",
-        "nameZh": "智挥猩"
-      },
-      {
         "id": "overqwil",
-        "position": 111,
+        "position": 108,
         "nameEn": "Overqwil",
         "nameZh": "万针鱼"
       },
       {
-        "id": "espathra",
-        "position": 112,
-        "nameEn": "Espathra",
-        "nameZh": "超能艳鸵"
+        "id": "oranguru",
+        "position": 109,
+        "nameEn": "Oranguru",
+        "nameZh": "智挥猩"
       },
       {
         "id": "scrafty",
-        "position": 113,
+        "position": 110,
         "nameEn": "Scrafty",
         "nameZh": "头巾混混"
       },
       {
+        "id": "rotomheat",
+        "position": 111,
+        "nameEn": "Rotom-Heat",
+        "nameZh": "加热洛托姆"
+      },
+      {
         "id": "kleavor",
-        "position": 114,
+        "position": 112,
         "nameEn": "Kleavor",
         "nameZh": "劈斧螳螂"
       },
       {
+        "id": "greninja",
+        "position": 113,
+        "nameEn": "Greninja",
+        "nameZh": "甲贺忍蛙"
+      },
+      {
         "id": "gyarados",
-        "position": 115,
+        "position": 114,
         "nameEn": "Gyarados",
         "nameZh": "暴鲤龙"
       },
       {
-        "id": "altaria",
-        "position": 116,
-        "nameEn": "Altaria",
-        "nameZh": "七夕青鸟"
+        "id": "espathra",
+        "position": 115,
+        "nameEn": "Espathra",
+        "nameZh": "超能艳鸵"
       },
       {
         "id": "spiritomb",
-        "position": 117,
+        "position": 116,
         "nameEn": "Spiritomb",
         "nameZh": "花岩怪"
       },
       {
         "id": "grapploct",
-        "position": 118,
+        "position": 117,
         "nameEn": "Grapploct",
         "nameZh": "八爪武师"
       },
       {
-        "id": "vivillonfancy",
-        "position": 119,
-        "nameEn": "Vivillon-Fancy",
-        "nameZh": "彩粉蝶（幻彩花纹）"
+        "id": "alakazam",
+        "position": 118,
+        "nameEn": "Alakazam",
+        "nameZh": "胡地"
       },
       {
-        "id": "virizion",
+        "id": "altaria",
+        "position": 119,
+        "nameEn": "Altaria",
+        "nameZh": "七夕青鸟"
+      },
+      {
+        "id": "vivillonfancy",
         "position": 120,
-        "nameEn": "Virizion",
-        "nameZh": "毕力吉翁"
+        "nameEn": "Vivillon-Fancy",
+        "nameZh": "彩粉蝶（幻彩花纹）"
       },
       {
         "id": "audino",
@@ -4507,76 +4507,76 @@
         "nameZh": "差不多娃娃"
       },
       {
-        "id": "alakazam",
+        "id": "virizion",
         "position": 122,
-        "nameEn": "Alakazam",
-        "nameZh": "胡地"
-      },
-      {
-        "id": "drampa",
-        "position": 123,
-        "nameEn": "Drampa",
-        "nameZh": "老翁龙"
+        "nameEn": "Virizion",
+        "nameZh": "毕力吉翁"
       },
       {
         "id": "azumarill",
-        "position": 124,
+        "position": 123,
         "nameEn": "Azumarill",
         "nameZh": "玛力露丽"
       },
       {
-        "id": "golurk",
+        "id": "drampa",
+        "position": 124,
+        "nameEn": "Drampa",
+        "nameZh": "老翁龙"
+      },
+      {
+        "id": "goodrahisui",
         "position": 125,
+        "nameEn": "Goodra-Hisui",
+        "nameZh": "黏美龙（洗翠的样子）"
+      },
+      {
+        "id": "empoleon",
+        "position": 126,
+        "nameEn": "Empoleon",
+        "nameZh": "帝王拿波"
+      },
+      {
+        "id": "golurk",
+        "position": 127,
         "nameEn": "Golurk",
         "nameZh": "泥偶巨人"
       },
       {
         "id": "rhyperior",
-        "position": 126,
+        "position": 128,
         "nameEn": "Rhyperior",
         "nameZh": "超甲狂犀"
       },
       {
         "id": "palafin",
-        "position": 127,
+        "position": 129,
         "nameEn": "Palafin",
         "nameZh": "海豚侠"
       },
       {
-        "id": "goodrahisui",
-        "position": 128,
-        "nameEn": "Goodra-Hisui",
-        "nameZh": "黏美龙（洗翠的样子）"
-      },
-      {
-        "id": "mudsdale",
-        "position": 129,
-        "nameEn": "Mudsdale",
-        "nameZh": "重泥挽马"
-      },
-      {
-        "id": "empoleon",
-        "position": 130,
-        "nameEn": "Empoleon",
-        "nameZh": "帝王拿波"
-      },
-      {
-        "id": "klefki",
-        "position": 131,
-        "nameEn": "Klefki",
-        "nameZh": "钥圈儿"
-      },
-      {
         "id": "inteleon",
-        "position": 132,
+        "position": 130,
         "nameEn": "Inteleon",
         "nameZh": "千面避役"
       },
       {
-        "id": "flygon",
+        "id": "cinderace",
+        "position": 131,
+        "nameEn": "Cinderace",
+        "nameZh": "闪焰王牌"
+      },
+      {
+        "id": "mudsdale",
+        "position": 132,
+        "nameEn": "Mudsdale",
+        "nameZh": "重泥挽马"
+      },
+      {
+        "id": "klefki",
         "position": 133,
-        "nameEn": "Flygon",
-        "nameZh": "沙漠蜻蜓"
+        "nameEn": "Klefki",
+        "nameZh": "钥圈儿"
       },
       {
         "id": "slowkinggalar",
@@ -4585,52 +4585,52 @@
         "nameZh": "呆呆王（伽勒尔的样子）"
       },
       {
-        "id": "cinderace",
+        "id": "flygon",
         "position": 135,
-        "nameEn": "Cinderace",
-        "nameZh": "闪焰王牌"
-      },
-      {
-        "id": "hawlucha",
-        "position": 136,
-        "nameEn": "Hawlucha",
-        "nameZh": "摔角鹰人"
-      },
-      {
-        "id": "abomasnow",
-        "position": 137,
-        "nameEn": "Abomasnow",
-        "nameZh": "暴雪王"
+        "nameEn": "Flygon",
+        "nameZh": "沙漠蜻蜓"
       },
       {
         "id": "medicham",
-        "position": 138,
+        "position": 136,
         "nameEn": "Medicham",
         "nameZh": "恰雷姆"
       },
       {
+        "id": "hawlucha",
+        "position": 137,
+        "nameEn": "Hawlucha",
+        "nameZh": "摔角鹰人"
+      },
+      {
         "id": "skarmory",
-        "position": 139,
+        "position": 138,
         "nameEn": "Skarmory",
         "nameZh": "盔甲鸟"
       },
       {
-        "id": "hippowdon",
-        "position": 140,
-        "nameEn": "Hippowdon",
-        "nameZh": "河马兽"
-      },
-      {
         "id": "meowstic",
-        "position": 141,
+        "position": 139,
         "nameEn": "Meowstic",
         "nameZh": "超能妙喵（雄性的样子）"
       },
       {
+        "id": "abomasnow",
+        "position": 140,
+        "nameEn": "Abomasnow",
+        "nameZh": "暴雪王"
+      },
+      {
         "id": "samurotthisui",
-        "position": 142,
+        "position": 141,
         "nameEn": "Samurott-Hisui",
         "nameZh": "大剑鬼（洗翠的样子）"
+      },
+      {
+        "id": "hippowdon",
+        "position": 142,
+        "nameEn": "Hippowdon",
+        "nameZh": "河马兽"
       },
       {
         "id": "jolteon",
@@ -4639,100 +4639,100 @@
         "nameZh": "雷伊布"
       },
       {
-        "id": "glaceon",
-        "position": 144,
-        "nameEn": "Glaceon",
-        "nameZh": "冰伊布"
-      },
-      {
-        "id": "pyroar",
-        "position": 145,
-        "nameEn": "Pyroar",
-        "nameZh": "火炎狮"
-      },
-      {
-        "id": "vanilluxe",
-        "position": 146,
-        "nameEn": "Vanilluxe",
-        "nameZh": "双倍多多冰"
-      },
-      {
-        "id": "houndstone",
-        "position": 147,
-        "nameEn": "Houndstone",
-        "nameZh": "墓扬犬"
-      },
-      {
         "id": "bellibolt",
-        "position": 148,
+        "position": 144,
         "nameEn": "Bellibolt",
         "nameZh": "电肚蛙"
       },
       {
-        "id": "ditto",
-        "position": 149,
-        "nameEn": "Ditto",
-        "nameZh": "百变怪"
+        "id": "glaceon",
+        "position": 145,
+        "nameEn": "Glaceon",
+        "nameZh": "冰伊布"
+      },
+      {
+        "id": "houndstone",
+        "position": 146,
+        "nameEn": "Houndstone",
+        "nameZh": "墓扬犬"
       },
       {
         "id": "steelix",
-        "position": 150,
+        "position": 147,
         "nameEn": "Steelix",
         "nameZh": "大钢蛇"
       },
       {
-        "id": "krookodile",
-        "position": 151,
-        "nameEn": "Krookodile",
-        "nameZh": "流氓鳄"
+        "id": "ditto",
+        "position": 148,
+        "nameEn": "Ditto",
+        "nameZh": "百变怪"
       },
       {
         "id": "umbreon",
-        "position": 152,
+        "position": 149,
         "nameEn": "Umbreon",
         "nameZh": "月亮伊布"
       },
       {
+        "id": "pyroar",
+        "position": 150,
+        "nameEn": "Pyroar",
+        "nameZh": "火炎狮"
+      },
+      {
         "id": "eelektross",
-        "position": 153,
+        "position": 151,
         "nameEn": "Eelektross",
         "nameZh": "麻麻鳗鱼王"
       },
       {
-        "id": "alcremie",
-        "position": 154,
-        "nameEn": "Alcremie",
-        "nameZh": "霜奶仙"
+        "id": "vanilluxe",
+        "position": 152,
+        "nameEn": "Vanilluxe",
+        "nameZh": "双倍多多冰"
+      },
+      {
+        "id": "krookodile",
+        "position": 153,
+        "nameEn": "Krookodile",
+        "nameZh": "流氓鳄"
       },
       {
         "id": "pincurchin",
-        "position": 155,
+        "position": 154,
         "nameEn": "Pincurchin",
         "nameZh": "啪嚓海胆"
       },
       {
-        "id": "liepard",
-        "position": 156,
-        "nameEn": "Liepard",
-        "nameZh": "酷豹"
-      },
-      {
         "id": "infernape",
-        "position": 157,
+        "position": 155,
         "nameEn": "Infernape",
         "nameZh": "烈焰猴"
       },
       {
+        "id": "alcremie",
+        "position": 156,
+        "nameEn": "Alcremie",
+        "nameZh": "霜奶仙"
+      },
+      {
         "id": "glalie",
-        "position": 158,
+        "position": 157,
         "nameEn": "Glalie",
         "nameZh": "冰鬼护"
       },
       {
         "id": "sirfetchd",
-        "position": 159,
+        "position": 158,
         "nameEn": "Sirfetch’d",
         "nameZh": "葱游兵"
+      },
+      {
+        "id": "liepard",
+        "position": 159,
+        "nameEn": "Liepard",
+        "nameZh": "酷豹"
       },
       {
         "id": "slowbro",
@@ -4741,10 +4741,10 @@
         "nameZh": "呆壳兽"
       },
       {
-        "id": "arcanine",
+        "id": "lycanrocdusk",
         "position": 161,
-        "nameEn": "Arcanine",
-        "nameZh": "风速狗"
+        "nameEn": "Lycanroc-Dusk",
+        "nameZh": "鬃岩狼人（黄昏的样子）"
       },
       {
         "id": "serperior",
@@ -4753,34 +4753,34 @@
         "nameZh": "君主蛇"
       },
       {
-        "id": "lycanrocdusk",
+        "id": "arcanine",
         "position": 163,
-        "nameEn": "Lycanroc-Dusk",
-        "nameZh": "鬃岩狼人（黄昏的样子）"
+        "nameEn": "Arcanine",
+        "nameZh": "风速狗"
+      },
+      {
+        "id": "grumpig",
+        "position": 164,
+        "nameEn": "Grumpig",
+        "nameZh": "噗噗猪"
+      },
+      {
+        "id": "kecleon",
+        "position": 165,
+        "nameEn": "Kecleon",
+        "nameZh": "变隐龙"
       },
       {
         "id": "heracross",
-        "position": 164,
+        "position": 166,
         "nameEn": "Heracross",
         "nameZh": "赫拉克罗斯"
       },
       {
-        "id": "banette",
-        "position": 165,
-        "nameEn": "Banette",
-        "nameZh": "诅咒娃娃"
-      },
-      {
         "id": "skeledirge",
-        "position": 166,
+        "position": 167,
         "nameEn": "Skeledirge",
         "nameZh": "骨纹巨声鳄"
-      },
-      {
-        "id": "chimecho",
-        "position": 167,
-        "nameEn": "Chimecho",
-        "nameZh": "风铃铃"
       },
       {
         "id": "manectric",
@@ -4789,112 +4789,112 @@
         "nameZh": "雷电兽"
       },
       {
-        "id": "wyrdeer",
-        "position": 169,
-        "nameEn": "Wyrdeer",
-        "nameZh": "诡角鹿"
-      },
-      {
-        "id": "cofagrigus",
-        "position": 170,
-        "nameEn": "Cofagrigus",
-        "nameZh": "迭失棺"
-      },
-      {
-        "id": "aromatisse",
-        "position": 171,
-        "nameEn": "Aromatisse",
-        "nameZh": "芳香精"
-      },
-      {
-        "id": "crabominable",
-        "position": 172,
-        "nameEn": "Crabominable",
-        "nameZh": "好胜毛蟹"
-      },
-      {
-        "id": "feraligatr",
-        "position": 173,
-        "nameEn": "Feraligatr",
-        "nameZh": "大力鳄"
-      },
-      {
-        "id": "grumpig",
-        "position": 174,
-        "nameEn": "Grumpig",
-        "nameZh": "噗噗猪"
-      },
-      {
         "id": "beedrill",
-        "position": 175,
+        "position": 169,
         "nameEn": "Beedrill",
         "nameZh": "大针蜂"
       },
       {
-        "id": "kecleon",
-        "position": 176,
-        "nameEn": "Kecleon",
-        "nameZh": "变隐龙"
-      },
-      {
-        "id": "cryogonal",
-        "position": 177,
-        "nameEn": "Cryogonal",
-        "nameZh": "几何雪花"
+        "id": "banette",
+        "position": 170,
+        "nameEn": "Banette",
+        "nameZh": "诅咒娃娃"
       },
       {
         "id": "ampharos",
-        "position": 178,
+        "position": 171,
         "nameEn": "Ampharos",
         "nameZh": "电龙"
       },
       {
-        "id": "dragalge",
-        "position": 179,
-        "nameEn": "Dragalge",
-        "nameZh": "毒藻龙"
+        "id": "aromatisse",
+        "position": 172,
+        "nameEn": "Aromatisse",
+        "nameZh": "芳香精"
       },
       {
         "id": "ninetales",
-        "position": 180,
+        "position": 173,
         "nameEn": "Ninetales",
         "nameZh": "九尾"
       },
       {
+        "id": "wyrdeer",
+        "position": 174,
+        "nameEn": "Wyrdeer",
+        "nameZh": "诡角鹿"
+      },
+      {
         "id": "runerigus",
-        "position": 181,
+        "position": 175,
         "nameEn": "Runerigus",
         "nameZh": "迭失板"
       },
       {
+        "id": "cofagrigus",
+        "position": 176,
+        "nameEn": "Cofagrigus",
+        "nameZh": "迭失棺"
+      },
+      {
+        "id": "aggron",
+        "position": 177,
+        "nameEn": "Aggron",
+        "nameZh": "波士可多拉"
+      },
+      {
+        "id": "dragalge",
+        "position": 178,
+        "nameEn": "Dragalge",
+        "nameZh": "毒藻龙"
+      },
+      {
+        "id": "feraligatr",
+        "position": 179,
+        "nameEn": "Feraligatr",
+        "nameZh": "大力鳄"
+      },
+      {
+        "id": "crabominable",
+        "position": 180,
+        "nameEn": "Crabominable",
+        "nameZh": "好胜毛蟹"
+      },
+      {
         "id": "decidueyehisui",
-        "position": 182,
+        "position": 181,
         "nameEn": "Decidueye-Hisui",
         "nameZh": "狙射树枭（洗翠的样子）"
       },
       {
-        "id": "machamp",
-        "position": 183,
-        "nameEn": "Machamp",
-        "nameZh": "怪力"
+        "id": "cryogonal",
+        "position": 182,
+        "nameEn": "Cryogonal",
+        "nameZh": "几何雪花"
       },
       {
         "id": "chesnaught",
-        "position": 184,
+        "position": 183,
         "nameEn": "Chesnaught",
         "nameZh": "布里卡隆"
       },
       {
-        "id": "mrmime",
-        "position": 185,
-        "nameEn": "Mr. Mime",
-        "nameZh": "魔墙人偶"
+        "id": "chimecho",
+        "position": 184,
+        "nameEn": "Chimecho",
+        "nameZh": "风铃铃"
       },
       {
-        "id": "mrrime",
+        "id": "slowbrogalar",
+        "position": 185,
+        "nameEn": "Slowbro-Galar",
+        "nameZh": "呆壳兽（伽勒尔的样子）"
+      },
+      {
+        "id": "machamp",
         "position": 186,
-        "nameEn": "Mr. Rime",
-        "nameZh": "踏冰人偶"
+        "nameEn": "Machamp",
+        "nameZh": "怪力"
       },
       {
         "id": "taurospaldeablaze",
@@ -4903,16 +4903,16 @@
         "nameZh": "肯泰罗（帕底亚的样子·火炽种）"
       },
       {
-        "id": "aggron",
+        "id": "toxtricity",
         "position": 188,
-        "nameEn": "Aggron",
-        "nameZh": "波士可多拉"
+        "nameEn": "Toxtricity",
+        "nameZh": "颤弦蝾螈（高调的样子）"
       },
       {
-        "id": "slowbrogalar",
+        "id": "mrmime",
         "position": 189,
-        "nameEn": "Slowbro-Galar",
-        "nameZh": "呆壳兽（伽勒尔的样子）"
+        "nameEn": "Mr. Mime",
+        "nameZh": "魔墙人偶"
       },
       {
         "id": "aurorus",
@@ -4921,22 +4921,22 @@
         "nameZh": "冰雪巨龙"
       },
       {
-        "id": "heliolisk",
+        "id": "mrrime",
         "position": 191,
+        "nameEn": "Mr. Rime",
+        "nameZh": "踏冰人偶"
+      },
+      {
+        "id": "houndoom",
+        "position": 192,
+        "nameEn": "Houndoom",
+        "nameZh": "黑鲁加"
+      },
+      {
+        "id": "heliolisk",
+        "position": 193,
         "nameEn": "Heliolisk",
         "nameZh": "光电伞蜥"
-      },
-      {
-        "id": "clawitzer",
-        "position": 192,
-        "nameEn": "Clawitzer",
-        "nameZh": "钢炮臂虾"
-      },
-      {
-        "id": "toxtricity",
-        "position": 193,
-        "nameEn": "Toxtricity",
-        "nameZh": "颤弦蝾螈（高调的样子）"
       },
       {
         "id": "salazzle",
@@ -4945,22 +4945,22 @@
         "nameZh": "焰后蜥"
       },
       {
-        "id": "torterra",
+        "id": "clawitzer",
         "position": 195,
+        "nameEn": "Clawitzer",
+        "nameZh": "钢炮臂虾"
+      },
+      {
+        "id": "torterra",
+        "position": 196,
         "nameEn": "Torterra",
         "nameZh": "土台龟"
       },
       {
-        "id": "houndoom",
-        "position": 196,
-        "nameEn": "Houndoom",
-        "nameZh": "黑鲁加"
-      },
-      {
-        "id": "meowsticf",
+        "id": "noivern",
         "position": 197,
-        "nameEn": "Meowstic-F",
-        "nameZh": "超能妙喵（雌性的样子）"
+        "nameEn": "Noivern",
+        "nameZh": "音波龙"
       },
       {
         "id": "emolga",
@@ -4969,40 +4969,40 @@
         "nameZh": "电飞鼠"
       },
       {
-        "id": "toxicroak",
+        "id": "meowsticf",
         "position": 199,
-        "nameEn": "Toxicroak",
-        "nameZh": "毒骷蛙"
-      },
-      {
-        "id": "noivern",
-        "position": 200,
-        "nameEn": "Noivern",
-        "nameZh": "音波龙"
-      },
-      {
-        "id": "taurospaldeaaqua",
-        "position": 201,
-        "nameEn": "Tauros-Paldea-Aqua",
-        "nameZh": "肯泰罗（帕底亚的样子·水澜种）"
+        "nameEn": "Meowstic-F",
+        "nameZh": "超能妙喵（雌性的样子）"
       },
       {
         "id": "vaporeon",
-        "position": 202,
+        "position": 200,
         "nameEn": "Vaporeon",
         "nameZh": "水伊布"
       },
       {
-        "id": "orthworm",
-        "position": 203,
-        "nameEn": "Orthworm",
-        "nameZh": "拖拖蚓"
+        "id": "toxicroak",
+        "position": 201,
+        "nameEn": "Toxicroak",
+        "nameZh": "毒骷蛙"
+      },
+      {
+        "id": "taurospaldeaaqua",
+        "position": 202,
+        "nameEn": "Tauros-Paldea-Aqua",
+        "nameZh": "肯泰罗（帕底亚的样子·水澜种）"
       },
       {
         "id": "emboar",
-        "position": 204,
+        "position": 203,
         "nameEn": "Emboar",
         "nameZh": "炎武王"
+      },
+      {
+        "id": "slowking",
+        "position": 204,
+        "nameEn": "Slowking",
+        "nameZh": "呆呆王"
       },
       {
         "id": "scolipede",
@@ -5017,10 +5017,10 @@
         "nameZh": "奥利瓦"
       },
       {
-        "id": "reuniclus",
+        "id": "hydrapple",
         "position": 207,
-        "nameEn": "Reuniclus",
-        "nameZh": "人造细胞卵"
+        "nameEn": "Hydrapple",
+        "nameZh": "蜜集大蛇"
       },
       {
         "id": "pikachu",
@@ -5029,16 +5029,16 @@
         "nameZh": "皮卡丘"
       },
       {
-        "id": "slowking",
+        "id": "orthworm",
         "position": 209,
-        "nameEn": "Slowking",
-        "nameZh": "呆呆王"
+        "nameEn": "Orthworm",
+        "nameZh": "拖拖蚓"
       },
       {
-        "id": "hydrapple",
+        "id": "reuniclus",
         "position": 210,
-        "nameEn": "Hydrapple",
-        "nameZh": "蜜集大蛇"
+        "nameEn": "Reuniclus",
+        "nameZh": "人造细胞卵"
       },
       {
         "id": "leafeon",
@@ -5047,22 +5047,22 @@
         "nameZh": "叶伊布"
       },
       {
-        "id": "florges",
-        "position": 212,
-        "nameEn": "Florges",
-        "nameZh": "花洁夫人"
-      },
-      {
         "id": "toxtricitylowkey",
-        "position": 213,
+        "position": 212,
         "nameEn": "Toxtricity-Low-Key",
         "nameZh": "颤弦蝾螈（低调的样子）"
       },
       {
-        "id": "victreebel",
+        "id": "espeon",
+        "position": 213,
+        "nameEn": "Espeon",
+        "nameZh": "太阳伊布"
+      },
+      {
+        "id": "persianalola",
         "position": 214,
-        "nameEn": "Victreebel",
-        "nameZh": "大食花"
+        "nameEn": "Persian-Alola",
+        "nameZh": "猫老大（阿罗拉的样子）"
       },
       {
         "id": "beartic",
@@ -5071,58 +5071,58 @@
         "nameZh": "冻原熊"
       },
       {
-        "id": "espeon",
-        "position": 216,
-        "nameEn": "Espeon",
-        "nameZh": "太阳伊布"
-      },
-      {
-        "id": "trevenant",
-        "position": 217,
-        "nameEn": "Trevenant",
-        "nameZh": "朽木妖"
-      },
-      {
-        "id": "typhlosion",
-        "position": 218,
-        "nameEn": "Typhlosion",
-        "nameZh": "火暴兽"
-      },
-      {
         "id": "gourgeistsuper",
-        "position": 219,
+        "position": 216,
         "nameEn": "Gourgeist-Super",
         "nameZh": "南瓜怪人（巨颗种）"
       },
       {
-        "id": "luxray",
-        "position": 220,
-        "nameEn": "Luxray",
-        "nameZh": "伦琴猫"
+        "id": "florges",
+        "position": 217,
+        "nameEn": "Florges",
+        "nameZh": "花洁夫人"
       },
       {
-        "id": "persianalola",
-        "position": 221,
-        "nameEn": "Persian-Alola",
-        "nameZh": "猫老大（阿罗拉的样子）"
+        "id": "victreebel",
+        "position": 218,
+        "nameEn": "Victreebel",
+        "nameZh": "大食花"
       },
       {
         "id": "raichualola",
-        "position": 222,
+        "position": 219,
         "nameEn": "Raichu-Alola",
         "nameZh": "雷丘（阿罗拉的样子）"
       },
       {
-        "id": "rampardos",
-        "position": 223,
-        "nameEn": "Rampardos",
-        "nameZh": "战槌龙"
+        "id": "avalugghisui",
+        "position": 220,
+        "nameEn": "Avalugg-Hisui",
+        "nameZh": "冰岩怪（洗翠的样子）"
       },
       {
-        "id": "lycanroc",
+        "id": "trevenant",
+        "position": 221,
+        "nameEn": "Trevenant",
+        "nameZh": "朽木妖"
+      },
+      {
+        "id": "luxray",
+        "position": 222,
+        "nameEn": "Luxray",
+        "nameZh": "伦琴猫"
+      },
+      {
+        "id": "typhlosion",
+        "position": 223,
+        "nameEn": "Typhlosion",
+        "nameZh": "火暴兽"
+      },
+      {
+        "id": "rampardos",
         "position": 224,
-        "nameEn": "Lycanroc",
-        "nameZh": "鬃岩狼人"
+        "nameEn": "Rampardos",
+        "nameZh": "战槌龙"
       },
       {
         "id": "flareon",
@@ -5131,22 +5131,22 @@
         "nameZh": "火伊布"
       },
       {
-        "id": "perrserker",
+        "id": "rotomfrost",
         "position": 226,
+        "nameEn": "Rotom-Frost",
+        "nameZh": "结冰洛托姆"
+      },
+      {
+        "id": "perrserker",
+        "position": 227,
         "nameEn": "Perrserker",
         "nameZh": "喵头目"
       },
       {
-        "id": "avalugghisui",
-        "position": 227,
-        "nameEn": "Avalugg-Hisui",
-        "nameZh": "冰岩怪（洗翠的样子）"
-      },
-      {
-        "id": "garganacl",
+        "id": "lycanroc",
         "position": 228,
-        "nameEn": "Garganacl",
-        "nameZh": "盐石巨灵"
+        "nameEn": "Lycanroc",
+        "nameZh": "鬃岩狼人"
       },
       {
         "id": "pinsir",
@@ -5155,352 +5155,352 @@
         "nameZh": "凯罗斯"
       },
       {
-        "id": "rotomfrost",
-        "position": 230,
-        "nameEn": "Rotom-Frost",
-        "nameZh": "结冰洛托姆"
-      },
-      {
-        "id": "sharpedo",
-        "position": 231,
-        "nameEn": "Sharpedo",
-        "nameZh": "巨牙鲨"
-      },
-      {
-        "id": "quaquaval",
-        "position": 232,
-        "nameEn": "Quaquaval",
-        "nameZh": "狂欢浪舞鸭"
-      },
-      {
-        "id": "seviper",
-        "position": 233,
-        "nameEn": "Seviper",
-        "nameZh": "饭匙蛇"
-      },
-      {
         "id": "pangoro",
-        "position": 234,
+        "position": 230,
         "nameEn": "Pangoro",
         "nameZh": "霸道熊猫"
       },
       {
+        "id": "quaquaval",
+        "position": 231,
+        "nameEn": "Quaquaval",
+        "nameZh": "狂欢浪舞鸭"
+      },
+      {
         "id": "gourgeistsmall",
-        "position": 235,
+        "position": 232,
         "nameEn": "Gourgeist-Small",
         "nameZh": "南瓜怪人（小颗种）"
       },
       {
-        "id": "pidgeot",
-        "position": 236,
-        "nameEn": "Pidgeot",
-        "nameZh": "大比鸟"
+        "id": "garganacl",
+        "position": 233,
+        "nameEn": "Garganacl",
+        "nameZh": "盐石巨灵"
+      },
+      {
+        "id": "sharpedo",
+        "position": 234,
+        "nameEn": "Sharpedo",
+        "nameZh": "巨牙鲨"
       },
       {
         "id": "vileplume",
-        "position": 237,
+        "position": 235,
         "nameEn": "Vileplume",
         "nameZh": "霸王花"
       },
       {
-        "id": "zoroark",
-        "position": 238,
-        "nameEn": "Zoroark",
-        "nameZh": "索罗亚克"
-      },
-      {
-        "id": "falinks",
-        "position": 239,
-        "nameEn": "Falinks",
-        "nameZh": "列阵兵"
-      },
-      {
-        "id": "arbok",
-        "position": 240,
-        "nameEn": "Arbok",
-        "nameZh": "阿柏怪"
-      },
-      {
-        "id": "goodra",
-        "position": 241,
-        "nameEn": "Goodra",
-        "nameZh": "黏美龙"
-      },
-      {
-        "id": "toucannon",
-        "position": 242,
-        "nameEn": "Toucannon",
-        "nameZh": "铳嘴大鸟"
-      },
-      {
-        "id": "wigglytuff",
-        "position": 243,
-        "nameEn": "Wigglytuff",
-        "nameZh": "胖可丁"
-      },
-      {
-        "id": "slurpuff",
-        "position": 244,
-        "nameEn": "Slurpuff",
-        "nameZh": "胖甜妮"
-      },
-      {
-        "id": "roserade",
-        "position": 245,
-        "nameEn": "Roserade",
-        "nameZh": "罗丝雷朵"
-      },
-      {
         "id": "morpeko",
-        "position": 246,
+        "position": 236,
         "nameEn": "Morpeko",
         "nameZh": "莫鲁贝可"
       },
       {
-        "id": "polteageist",
-        "position": 247,
-        "nameEn": "Polteageist",
-        "nameZh": "怖思壶"
+        "id": "pidgeot",
+        "position": 237,
+        "nameEn": "Pidgeot",
+        "nameZh": "大比鸟"
+      },
+      {
+        "id": "falinks",
+        "position": 238,
+        "nameEn": "Falinks",
+        "nameZh": "列阵兵"
+      },
+      {
+        "id": "zoroark",
+        "position": 239,
+        "nameEn": "Zoroark",
+        "nameZh": "索罗亚克"
+      },
+      {
+        "id": "seviper",
+        "position": 240,
+        "nameEn": "Seviper",
+        "nameZh": "饭匙蛇"
+      },
+      {
+        "id": "toucannon",
+        "position": 241,
+        "nameEn": "Toucannon",
+        "nameZh": "铳嘴大鸟"
+      },
+      {
+        "id": "roserade",
+        "position": 242,
+        "nameEn": "Roserade",
+        "nameZh": "罗丝雷朵"
+      },
+      {
+        "id": "goodra",
+        "position": 243,
+        "nameEn": "Goodra",
+        "nameZh": "黏美龙"
+      },
+      {
+        "id": "arbok",
+        "position": 244,
+        "nameEn": "Arbok",
+        "nameZh": "阿柏怪"
       },
       {
         "id": "diggersby",
-        "position": 248,
+        "position": 245,
         "nameEn": "Diggersby",
         "nameZh": "掘地兔"
       },
       {
-        "id": "gourgeist",
+        "id": "polteageist",
+        "position": 246,
+        "nameEn": "Polteageist",
+        "nameZh": "怖思壶"
+      },
+      {
+        "id": "slurpuff",
+        "position": 247,
+        "nameEn": "Slurpuff",
+        "nameZh": "胖甜妮"
+      },
+      {
+        "id": "wigglytuff",
+        "position": 248,
+        "nameEn": "Wigglytuff",
+        "nameZh": "胖可丁"
+      },
+      {
+        "id": "musharna",
         "position": 249,
+        "nameEn": "Musharna",
+        "nameZh": "梦梦蚀"
+      },
+      {
+        "id": "gourgeist",
+        "position": 250,
         "nameEn": "Gourgeist",
         "nameZh": "南瓜怪人（中颗种）"
       },
       {
         "id": "dedenne",
-        "position": 250,
+        "position": 251,
         "nameEn": "Dedenne",
         "nameZh": "咚咚鼠"
       },
       {
         "id": "squawkabilly",
-        "position": 251,
+        "position": 252,
         "nameEn": "Squawkabilly",
         "nameZh": "怒鹦哥"
       },
       {
-        "id": "musharna",
-        "position": 252,
-        "nameEn": "Musharna",
-        "nameZh": "梦梦蚀"
-      },
-      {
-        "id": "sandaconda",
-        "position": 253,
-        "nameEn": "Sandaconda",
-        "nameZh": "沙螺蟒"
-      },
-      {
         "id": "tyrantrum",
-        "position": 254,
+        "position": 253,
         "nameEn": "Tyrantrum",
         "nameZh": "怪颚龙"
       },
       {
-        "id": "swalot",
-        "position": 255,
-        "nameEn": "Swalot",
-        "nameZh": "吞食兽"
-      },
-      {
-        "id": "furfrou",
-        "position": 256,
-        "nameEn": "Furfrou",
-        "nameZh": "多丽米亚"
-      },
-      {
-        "id": "squawkabillyyellow",
-        "position": 257,
-        "nameEn": "Squawkabilly-Yellow",
-        "nameZh": "怒鹦哥（黄羽毛）"
-      },
-      {
-        "id": "decidueye",
-        "position": 258,
-        "nameEn": "Decidueye",
-        "nameZh": "狙射树枭"
-      },
-      {
-        "id": "bastiodon",
-        "position": 259,
-        "nameEn": "Bastiodon",
-        "nameZh": "护城龙"
+        "id": "sandaconda",
+        "position": 254,
+        "nameEn": "Sandaconda",
+        "nameZh": "沙螺蟒"
       },
       {
         "id": "ariados",
-        "position": 260,
+        "position": 255,
         "nameEn": "Ariados",
         "nameZh": "阿利多斯"
       },
       {
         "id": "rotommow",
-        "position": 261,
+        "position": 256,
         "nameEn": "Rotom-Mow",
         "nameZh": "切割洛托姆"
       },
       {
-        "id": "gogoat",
-        "position": 262,
-        "nameEn": "Gogoat",
-        "nameZh": "坐骑山羊"
+        "id": "decidueye",
+        "position": 257,
+        "nameEn": "Decidueye",
+        "nameZh": "狙射树枭"
+      },
+      {
+        "id": "bastiodon",
+        "position": 258,
+        "nameEn": "Bastiodon",
+        "nameZh": "护城龙"
+      },
+      {
+        "id": "squawkabillyyellow",
+        "position": 259,
+        "nameEn": "Squawkabilly-Yellow",
+        "nameZh": "怒鹦哥（黄羽毛）"
       },
       {
         "id": "barbaracle",
-        "position": 263,
+        "position": 260,
         "nameEn": "Barbaracle",
         "nameZh": "龟足巨铠"
       },
       {
-        "id": "passimian",
-        "position": 264,
-        "nameEn": "Passimian",
-        "nameZh": "投掷猴"
-      },
-      {
         "id": "avalugg",
-        "position": 265,
+        "position": 261,
         "nameEn": "Avalugg",
         "nameZh": "冰岩怪"
       },
       {
-        "id": "persian",
-        "position": 266,
-        "nameEn": "Persian",
-        "nameZh": "猫老大"
-      },
-      {
-        "id": "stunfisk",
-        "position": 267,
-        "nameEn": "Stunfisk",
-        "nameZh": "泥巴鱼"
-      },
-      {
-        "id": "thievul",
-        "position": 268,
-        "nameEn": "Thievul",
-        "nameZh": "猾大狐"
+        "id": "swalot",
+        "position": 262,
+        "nameEn": "Swalot",
+        "nameZh": "吞食兽"
       },
       {
         "id": "flapple",
-        "position": 269,
+        "position": 263,
         "nameEn": "Flapple",
         "nameZh": "苹裹龙"
       },
       {
-        "id": "lycanrocmidnight",
-        "position": 270,
-        "nameEn": "Lycanroc-Midnight",
-        "nameZh": "鬃岩狼人（黑夜的样子）"
+        "id": "thievul",
+        "position": 264,
+        "nameEn": "Thievul",
+        "nameZh": "猾大狐"
+      },
+      {
+        "id": "passimian",
+        "position": 265,
+        "nameEn": "Passimian",
+        "nameZh": "投掷猴"
+      },
+      {
+        "id": "gogoat",
+        "position": 266,
+        "nameEn": "Gogoat",
+        "nameZh": "坐骑山羊"
+      },
+      {
+        "id": "furfrou",
+        "position": 267,
+        "nameEn": "Furfrou",
+        "nameZh": "多丽米亚"
+      },
+      {
+        "id": "stunfisk",
+        "position": 268,
+        "nameEn": "Stunfisk",
+        "nameZh": "泥巴鱼"
       },
       {
         "id": "gourgeistlarge",
-        "position": 271,
+        "position": 269,
         "nameEn": "Gourgeist-Large",
         "nameZh": "南瓜怪人（大颗种）"
       },
       {
         "id": "farfetchd",
-        "position": 272,
+        "position": 270,
         "nameEn": "Farfetch’d",
         "nameZh": "大葱鸭"
       },
       {
-        "id": "watchog",
-        "position": 273,
-        "nameEn": "Watchog",
-        "nameZh": "步哨鼠"
+        "id": "persian",
+        "position": 271,
+        "nameEn": "Persian",
+        "nameZh": "猫老大"
       },
       {
         "id": "rotomfan",
-        "position": 274,
+        "position": 272,
         "nameEn": "Rotom-Fan",
         "nameZh": "旋转洛托姆"
       },
       {
-        "id": "qwilfish",
-        "position": 275,
-        "nameEn": "Qwilfish",
-        "nameZh": "千针鱼"
-      },
-      {
         "id": "appletun",
-        "position": 276,
+        "position": 273,
         "nameEn": "Appletun",
         "nameZh": "丰蜜龙"
       },
       {
+        "id": "lycanrocmidnight",
+        "position": 274,
+        "nameEn": "Lycanroc-Midnight",
+        "nameZh": "鬃岩狼人（黑夜的样子）"
+      },
+      {
+        "id": "watchog",
+        "position": 275,
+        "nameEn": "Watchog",
+        "nameZh": "步哨鼠"
+      },
+      {
         "id": "tauros",
-        "position": 277,
+        "position": 276,
         "nameEn": "Tauros",
         "nameZh": "肯泰罗"
       },
       {
-        "id": "garbodor",
-        "position": 278,
-        "nameEn": "Garbodor",
-        "nameZh": "灰尘山"
-      },
-      {
-        "id": "taurospaldeacombat",
-        "position": 279,
-        "nameEn": "Tauros-Paldea-Combat",
-        "nameZh": "肯泰罗（帕底亚的样子·斗战种）"
-      },
-      {
-        "id": "samurott",
-        "position": 280,
-        "nameEn": "Samurott",
-        "nameZh": "大剑鬼"
-      },
-      {
-        "id": "simipour",
-        "position": 281,
-        "nameEn": "Simipour",
-        "nameZh": "冷水猿"
-      },
-      {
         "id": "rotom",
-        "position": 282,
+        "position": 277,
         "nameEn": "Rotom",
         "nameZh": "洛托姆"
       },
       {
-        "id": "simisage",
-        "position": 283,
-        "nameEn": "Simisage",
-        "nameZh": "花椰猿"
+        "id": "qwilfish",
+        "position": 278,
+        "nameEn": "Qwilfish",
+        "nameZh": "千针鱼"
+      },
+      {
+        "id": "garbodor",
+        "position": 279,
+        "nameEn": "Garbodor",
+        "nameZh": "灰尘山"
+      },
+      {
+        "id": "simipour",
+        "position": 280,
+        "nameEn": "Simipour",
+        "nameZh": "冷水猿"
+      },
+      {
+        "id": "samurott",
+        "position": 281,
+        "nameEn": "Samurott",
+        "nameZh": "大剑鬼"
       },
       {
         "id": "mabosstiff",
-        "position": 284,
+        "position": 282,
         "nameEn": "Mabosstiff",
         "nameZh": "獒教父"
       },
       {
-        "id": "simisear",
-        "position": 285,
-        "nameEn": "Simisear",
-        "nameZh": "爆香猿"
+        "id": "forretress",
+        "position": 283,
+        "nameEn": "Forretress",
+        "nameZh": "佛烈托斯"
+      },
+      {
+        "id": "taurospaldeacombat",
+        "position": 284,
+        "nameEn": "Tauros-Paldea-Combat",
+        "nameZh": "肯泰罗（帕底亚的样子·斗战种）"
       },
       {
         "id": "castform",
-        "position": 286,
+        "position": 285,
         "nameEn": "Castform",
         "nameZh": "飘浮泡泡"
       },
       {
-        "id": "forretress",
+        "id": "simisear",
+        "position": 286,
+        "nameEn": "Simisear",
+        "nameZh": "爆香猿"
+      },
+      {
+        "id": "simisage",
         "position": 287,
-        "nameEn": "Forretress",
-        "nameZh": "佛烈托斯"
+        "nameEn": "Simisage",
+        "nameZh": "花椰猿"
       },
       {
         "id": "stunfiskgalar",
